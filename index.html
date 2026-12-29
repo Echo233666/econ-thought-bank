@@ -36,6 +36,17 @@
   .q-no{color:var(--primary);font-weight:700;margin-right:4px;}
   .options{display:grid;grid-template-columns:1fr 1fr;gap:2px 22px;margin:4px 0 0;}
   @media(max-width:720px){.options{grid-template-columns:1fr;}}
+  html,body{width:100%;overflow-x:hidden;}
+  p,li,.q-title{overflow-wrap:anywhere;word-break:break-word;}
+  @media(max-width:600px){
+    header{padding:20px 14px;}
+    header h1{font-size:21px;}
+    nav{padding:8px 12px;gap:6px;}
+    nav a{font-size:13px;padding:5px 9px;}
+    main{padding:14px 10px 50px;}
+    .q{padding:13px 12px;}
+    .answer{padding:9px 10px;}
+  }
   .opt{padding:2px 0;}
   .opt b{color:var(--primary);margin-right:4px;}
   .answer{margin-top:12px;background:var(--ansbg);border-left:4px solid var(--ansline);
