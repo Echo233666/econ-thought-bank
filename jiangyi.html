@@ -1,0 +1,5096 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>经济思想史 · 复习讲义与思考题详解</title><style>:root{--ink:#1a3033;--muted:#546a69;--green:#14564e;--rust:#ab4825;--paper:#fffefa;--wash:#edf4ef;--line:#d9e4de;--serif:"Noto Serif SC","STSong","SimSun",serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:28px}
+body{margin:0;color:var(--ink);background:#f5f5ef;font:16px/1.88 "Microsoft YaHei","Noto Sans SC",sans-serif;letter-spacing:.012em}
+a{color:var(--green);text-underline-offset:3px}
+a:hover{color:var(--rust)}
+main{max-width:950px;margin:0 auto;padding:0 44px 36vh}
+article{padding:46px 48px 54px;margin:30px 0 0;background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere}
+h1,h2,h3,h4,h5,p,blockquote,figure,ul,ol{margin:0}
+h1,h2,h3,h4,h5{line-height:1.46;text-wrap:pretty;break-after:avoid;page-break-after:avoid}
+h1,h2{font-family:var(--serif);font-weight:750}
+h1{font-size:2.1em;letter-spacing:.025em;margin:.2em 0 .6em}
+h2{margin:1.45em 0 .55em;font-size:1.55em;color:var(--green);padding-bottom:.34em;border-bottom:1px solid #abc3ba}
+h3{margin:1.25em 0 .55em;font-size:1.2em}
+h4,h5{margin:1em 0 .38em;font-size:1.06em;color:var(--green)}
+p,ul,ol{margin:.52em 0}
+ul,ol{padding-left:1.55em} li+li{margin-top:.25em}
+li::marker{color:var(--rust);font-weight:bold}
+strong{font-weight:700;color:#133f3b}
+table{width:100%;font-size:.92em;border-collapse:collapse;line-height:1.65;overflow-wrap:break-word}
+th,td{padding:.58em .73em;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#194d47;color:white;line-height:1.46;font-weight:600}th strong{color:white}
+tbody tr:nth-child(even){background:#f1f5ef}
+tr td:first-child{font-weight:600;color:#204944;min-width:4.7em}
+tr{break-inside:avoid}
+.scroller{overflow:auto;margin:1em 0}
+em{font-style:normal}
+aside{position:fixed;top:0;left:0;width:254px;bottom:0;background:#153c39;padding:30px 18px 100px;color:white;overflow:auto}
+aside .brand{font:700 23px/1.65 var(--serif);padding:0 10px 17px}
+aside a,aside button{display:block;text-align:left;color:#eaf2ec;padding:9px 10px;text-decoration:none;font:14px/1.6 "Microsoft YaHei",sans-serif;background:none;border:0;cursor:pointer;width:100%}
+aside small{display:block;font-size:11px;letter-spacing:2px;color:#c1d6cb;border-top:1px solid #52716c;padding:14px 10px 5px;margin-top:12px}
+aside a:hover,aside button:hover,aside a.active{color:#fff;background:#28534e}
+aside a.active{box-shadow:inset 2px 0 #f1b497}
+article header{border-top:3px solid var(--green);padding-top:12px;margin-bottom:1.4em}
+.kicker{font:600 13px/1.6 "Microsoft YaHei", sans-serif;color:var(--rust);letter-spacing:.095em}
+.lede{font-size:1.08em;font-family:var(--serif);color:var(--muted);margin:0 0 .9em}
+.source{font-size:.85em;font-weight:400;color:#4c6866}
+.type{color:var(--rust);font-weight:600;font-size:.9em}
+blockquote,.memory{margin:.75em 0;padding:.6em 1em;border-left:3px solid #317269;background:var(--wash);break-inside:avoid}
+blockquote p{margin:.2em 0}
+.memory{border-color:#c57044;background:#fbf2e6}
+.label{break-after:avoid;margin:.9em 0 .25em}
+.flow{color:#194d47;padding:.45em .8em;border:1px solid #d2e4d9;font-weight:500;background:#f5f8f3;break-inside:avoid}
+hr{border:0;border-top:1px solid var(--line);margin:1.2em 0}
+pre{white-space:pre-wrap;line-height:1.5;font: .9em/1.55 "Consolas","SimSun",monospace;break-inside:avoid}
+math{font-family:"Cambria Math","Microsoft Yahei";font-size:1.06em;letter-spacing:normal}
+mtext{font-family:"Microsoft YaHei",sans-serif;font-size:.87em}
+.eq{margin:.3em 0;text-align:center;background:#f6f7f1;padding:.53em 1em;color:#153e3a;break-inside:avoid}
+figure{margin:1em 0;break-inside:avoid;background:#faf8f3;border:1px solid #eae6db}
+figcaption{font-size:.87em;color:var(--muted);line-height:1.6;padding:.6em 1em .9em}
+figcaption strong{margin-right:.5em}
+.question{margin-top:2em}
+.question h3{font-family:var(--serif);font-size:1.4em;margin:.25em 0 .75em}
+.qid{display:inline-block;font-weight:600;color:var(--rust);font-size:.95em;letter-spacing:.08em}
+button.show{cursor:pointer;float:right;font:inherit;font-size:.85em;background:#eaf3ee;border:1px solid #c1d9cc;border-radius:4px;color:#144b43;padding:.12em .8em}
+.folded .answer{display:none}
+#front{border-top:6px solid var(--green)}
+#front h1{font-size:3.5em;margin:.4em 0 .1em;letter-spacing:.05em}
+#front .intro{font-size:1.1em;line-height:1.92;max-width:33em;color:#395450;margin:1em 0 1.5em}
+.byline{font-size:.83em;color:var(--muted);margin:1em 0 0}
+.toc{padding-top:.6em;margin-top:1.4em}
+.toc>a{display:grid;grid-template-columns:42px 1fr 37px;align-items:center;border-top:1px solid #a9c2b9;padding:.7em 0;text-decoration:none;line-height:1.5}
+.toc .num,.toc .pg{color:var(--rust);font-variant-numeric:tabular-nums}
+.toc .pg{text-align:right}
+.toc .title{font-weight:bold}
+.toc small{display:block;font-weight:400;font-size:.86em;color:var(--muted);margin-top:3px}
+.toc .qindex{border-bottom:1px solid #a9c2b9}
+.qnav{display:grid;grid-template-columns:1fr 1fr;gap:4px 24px;margin:1em 0}
+.qnav a{text-decoration:none;border-bottom:1px solid var(--line);padding:.38em 0}
+.qnav b{color:var(--rust);font-size:.9em;display:inline-block;min-width:3.4em}
+#mobile{display:none}
+@media screen and (min-width:1031px){body{padding-left:254px}}
+@media screen and (max-width:1030px){
+ aside{z-index:20;top:50px;display:none}aside.open{display:block}
+ #mobile{display:flex;justify-content:space-between;position:sticky;top:0;background:#153c39;color:white;padding:8px 18px;align-items:center;height:50px;z-index:22}
+ #mobile button,#mobile a{font:inherit;text-decoration:none;border:0;color:white;cursor:pointer;background:none;padding:0}
+ html{scroll-padding-top:62px}main{padding:0 14px 16vh}article{padding:27px 22px}#front h1{font-size:2.35em}
+}
+@media screen and (max-width:620px){body{font-size:15px}article{padding:20px 16px}main{padding:0 6px}h1{font-size:1.65em}h2{font-size:1.32em}table{min-width:480px}.qnav{grid-template-columns:1fr}.toc>a{grid-template-columns:30px 1fr 29px}.eq{overflow-x:auto}article{margin:10px 0}.question h3{font-size:1.25em}}
+@page{size:A4;margin:18mm 17mm 18mm 18mm;
+ @top-left{content:"经济思想史    /    课程复习讲义";font:9pt "Microsoft YaHei";color:#31625b}
+ @top-right{content:"HISTORY   OF   ECONOMIC   THOUGHT";font:8pt Arial;letter-spacing:.7px;color:#67847c}
+ @bottom-left{content:"课件精读    ·    理论比较    ·    思考题详解";font:8pt "Microsoft YaHei";color:#617971}
+ @bottom-right{content:counter(page) "   /   " counter(pages);font:9pt Arial;color:#14564e}}
+@page:first{@top-left{content:none}@top-right{content:none}@bottom-left{content:none}@bottom-right{content:none}}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body{padding:0;background:#fff;font-size:10.45pt;line-height:1.68;letter-spacing:0}
+ aside,#mobile,button,.screenonly{display:none!important}
+ main{margin:0;max-width:none;padding:0}
+ article{padding:0;margin:0;background:#fff;border:0;border-radius:0;break-before:page;overflow-wrap:break-word}
+ article:first-child{break-before:auto}
+ .folded .answer{display:block!important}
+ .question{break-before:page;margin:0}
+ .question h3{margin:.38em 0 .9em;font-size:15pt}
+ #front{padding-top:8mm}
+ #front h1{font-size:38pt;margin-top:8mm}
+ #front .intro{margin:6mm 0;font-size:12.5pt;max-width:none}
+ .toc{margin:7mm 0}
+ .toc>a{padding:3.3mm 0;font-size:11.5pt}
+ .toc small{font-size:9pt}
+ h1{font-size:21pt;margin:.15em 0 .32em} h2{font-size:14.5pt;margin:1.1em 0 .55em}h3{font-size:12pt;margin:.98em 0 .44em}
+ h4,h5{font-size:11.1pt} .lede{font-size:11pt}
+ .kicker{font-size:9.5pt}
+ .scroller{overflow:visible;margin:.64em 0}
+ table{font-size:9.4pt;line-height:1.5;width:100%}
+ th,td{padding:.42em .55em}td{orphans:2;widows:2}
+ tr td:first-child{min-width:4.2em}
+ thead{display:table-header-group}
+ .compact table{font-size:8.95pt}
+ blockquote,.memory,.flow,.label,figure,tr{break-inside:avoid}
+ p,li{orphans:2;widows:2}
+ .qnav{margin:1.4em 0}
+ a{color:#16564e}
+ .eq{margin:.25em 0;padding:.32em 1em}
+ hr{display:none}
+ #q h2{font-size:13pt}
+}
+@media print{
+ #q08-1,#q13-1,#q13-3{line-height:1.55;font-size:10.15pt}
+ #q08-1 p,#q13-1 p,#q13-3 p{margin:.36em 0}
+ #q08-1 .scroller,#q13-1 .scroller,#q13-3 .scroller{margin:.5em 0}
+ #q13-1 table,#q13-3 table{font-size:9pt;line-height:1.43}
+ #q13-3{line-height:1.51}
+ .qid{break-after:avoid}
+ .scroller:has(tr:nth-child(2)):not(:has(tr:nth-child(4))){break-inside:avoid}
+ p:has(+.eq):not(.eq){break-after:avoid}
+}
+@media screen{
+ .eq{overflow:auto}
+}
+@media print{
+ #a p,#e p{margin:.41em 0}
+ #a,#e{line-height:1.63}
+ #a .scroller,#e .scroller{margin:.55em 0}
+ #r h3:nth-last-of-type(2){break-before:page}
+ .qnav a{display:flex;align-items:center}
+ .qnav span{color:#a94626;margin-left:auto;font-size:.85em;font-weight:600}
+}
+.qnav span{float:right;color:#a94626;font-size:.85em}
+@media print{
+ #e>h2:last-of-type{break-before:page;margin-top:0}
+ #e>h2:last-of-type~p{margin:.36em 0}
+}
+@media screen{
+ #front .toc .pg,.qnav span{font-size:0}
+ #front .toc .pg::after,.qnav span::after{content:"↗";font-size:15px}
+}
+</style></head><body><div id="mobile"><button id="nav">☰　目录</button><a href="#q">原题与答案 ↓</a></div><aside><div class="brand">经济思想史</div><a href="#front">目录与使用说明</a><a href="#a">01　导论与前古典</a><a href="#b">02　英法古典经济学</a><a href="#c">03　古典学派的演变</a><a href="#d">04　边际革命与马歇尔</a><a href="#e">05　凯恩斯与宏观争论</a><a href="#r">06　考前速记与课堂设问</a><a href="#q">07　原题与参考答案</a><small>八道原题</small><a href="#q08-1">08-1　简述边际革命</a><a href="#q08-2">08-2　古典与新古典的异同</a><a href="#q13-1">13-1　人生经历与个人评价</a><a href="#q13-2">13-2　主要著作与代表作</a><a href="#q13-3">13-3　学术思想的转折</a><a href="#q13-4">13-4　《通论》框架与宏观模型</a><a href="#q13-5">13-5　中国政策案例</a><a href="#q13-6">13-6　全球经济形势与理论边界</a><small>复习工具</small><button id="toggle">隐藏所有答案</button><button id="print">打印完整讲义</button></aside><main><article id="front"><div class="kicker">专业课复习讲义　　 / 　　HISTORY OF ECONOMIC THOUGHT</div><h1>经济思想史</h1><p class="intro">从财富的来源到失业的成因，每一代经济学家都在回答自己时代的问题。沿着历史顺序读前五篇，用第六篇对照学派与争论，最后合上笔记，独立回答八道课件原题。</p><nav class="toc"><a href="#a"><span class="num">01</span><span><span class="title">全课年表、导论与前古典</span><small>国家的财富如何衡量？从分工、公平价格读到贸易差额。</small></span><span class="pg">2</span></a><a href="#b"><span class="num">02</span><span><span class="title">英法古典与财富分配</span><small>从劳动价值到农业剩余，重算英葡贸易中的分工收益。</small></span><span class="pg">9</span></a><a href="#c"><span class="num">03</span><span><span class="title">古典学派的演变与第一次综合</span><small>普遍过剩之争、德国经济学与约翰·穆勒的综合。</small></span><span class="pg">20</span></a><a href="#d"><span class="num">04</span><span><span class="title">从边际革命到马歇尔</span><small>用五袋谷物理解边际效用，用一双鞋的价格理解消费者剩余。</small></span><span class="pg">31</span></a><a href="#e"><span class="num">05</span><span><span class="title">凯恩斯革命与宏观经济学之争</span><small>危机从何而来？比较不同经济学派对失业、通胀和政策的解释。</small></span><span class="pg">46</span></a><a href="#r"><span class="num">06</span><span><span class="title">跨章比较与考前速记</span><small>三次大综合、贸易理论的演变与课堂设问解析。</small></span><span class="pg">61</span></a><a href="#q"><span class="num">07</span><span><span class="title">课件原题与完整参考答案</span><small>边际革命与古典经济学比较两题，凯恩斯专题六题。</small></span><span class="pg">68</span></a></nav><div class="byline">资料范围　12 份课件，共 465 页。引用中的编号对应文件名前缀，封面计为第 1 页。<br>本讲义由 DeepTutor 分篇生成，合订时核对并补充了课件末页、图表和算例。<br>复习顺序依据课堂提问与理论联系安排，不代表考试范围。</div></article><article id="a"><header><div class="kicker">第 01 篇　　 / 　　课件 01、02</div><h1>全课年表、导论与前古典</h1><p class="lede">国家的财富如何衡量？从分工、公平价格读到贸易差额。</p></header><h2>一、全课演变年表与学习脉络</h2>
+<p>经济思想史的核心，是理解不同时代的经济学家如何解释和解决当时的现实问题。随着社会经济条件变化，经济学的研究重心逐渐从富国裕民扩展到收入分配、资源配置、失业与经济波动。新的理论解决了旧理论难以解释的问题，同时又产生新的争论，这构成了整门课程的演进动力。</p>
+<h3>1. 全课纵向演变年表</h3>
+<p><span class="type">【课件】</span>依据<span class="source">【01·第18–30页】</span>整理。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>历史阶段</th>
+<th>时间与关键节点</th>
+<th>代表人物及理论</th>
+<th>研究重心与理论变化</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前古典时期</td>
+<td>公元前至1775年</td>
+<td>古希腊、古罗马、经院学派、重商主义</td>
+<td>从家庭管理、财富伦理、交换正义走向国家财富积累，属于经济学知识的原始积累阶段</td>
+</tr>
+<tr>
+<td>古典经济学的孕育</td>
+<td>17世纪中叶至18世纪中叶</td>
+<td>配第、布阿吉尔贝尔、魁奈，1758年《经济表》</td>
+<td>从流通领域转向生产领域，探索财富的真正来源</td>
+</tr>
+<tr>
+<td>古典经济学</td>
+<td>1776—1870年</td>
+<td>斯密、李嘉图、萨伊、马尔萨斯、西斯蒙第</td>
+<td>斯密革命建立理论体系，研究财富增长、价值决定与收入分配</td>
+</tr>
+<tr>
+<td>第一次大综合</td>
+<td>1848年</td>
+<td>约翰·穆勒</td>
+<td>综合古典经济学的主要理论成果</td>
+</tr>
+<tr>
+<td>马克思主义经济学</td>
+<td>1867年及以后</td>
+<td>马克思及后来的社会主义政治经济学</td>
+<td>从生产关系和资本主义运行规律展开独立的理论研究</td>
+</tr>
+<tr>
+<td>新古典经济学</td>
+<td>1870—1936年</td>
+<td>门格尔、杰文斯、瓦尔拉斯</td>
+<td>边际革命兴起，研究个人选择、边际效用、价格形成与资源配置</td>
+</tr>
+<tr>
+<td>第二次大综合</td>
+<td>1890年</td>
+<td>马歇尔《经济学原理》</td>
+<td>综合供给与需求分析，建立均衡价格理论，推动微观经济学体系形成</td>
+</tr>
+<tr>
+<td>新古典综合阶段</td>
+<td>1936年起</td>
+<td>凯恩斯，1948年萨缪尔森</td>
+<td>凯恩斯革命推动宏观经济学诞生，萨缪尔森完成第三次大综合</td>
+</tr>
+<tr>
+<td>现代经济学</td>
+<td>20世纪70年代以来</td>
+<td>新古典宏观经济学、新凯恩斯主义、转轨经济学等</td>
+<td>围绕经济波动、市场调节、预期和政策有效性形成多学派竞争</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>读表结论</strong>　全课可以抓住三次革命——斯密革命、边际革命、凯恩斯革命，以及三次大综合——约翰·穆勒、马歇尔、萨缪尔森。</p>
+<p>课件存在两种分期口径：广义古典经济学始于17世纪中叶，演变总图则以1776年斯密建立理论体系作为标志。因此，魁奈既处于斯密之前，又可以归入广义古典经济学。不同理论分支也可能同时存在，并非简单的前后替代。<span class="source">【01·第21、25页】</span></p>
+<h3>2. 12份课件、465页的学习框架</h3>
+<p>结合课程体系<span class="source">【01·第41页】</span>，全课可以按照四组问题组织。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>文件范围</th>
+<th>学习主题</th>
+<th>贯穿始终的问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01–02</td>
+<td>导论与前古典</td>
+<td>财富是什么，交换怎样才合理，国家怎样积累财富</td>
+</tr>
+<tr>
+<td>03–07</td>
+<td>古典经济学及其演变</td>
+<td>财富从哪里来，价值如何决定，产品如何分配，生产过剩能否发生</td>
+</tr>
+<tr>
+<td>08–09</td>
+<td>边际革命与马歇尔</td>
+<td>主观评价如何影响选择，供求怎样共同决定价格</td>
+</tr>
+<tr>
+<td>11、13、14</td>
+<td>危机与政策之争</td>
+<td>市场为何出现失业与萧条，政府干预是否有效</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><span class="type">【课件】</span>研究主题的演变尤其重要：</p>
+<ul>
+<li><strong>16世纪至19世纪初</strong>　富国裕民，发展论占据突出地位。</li>
+<li><strong>19世纪至20世纪初</strong>　收入分配不均，价值论与分配论成为重要内容。</li>
+<li><strong>20世纪30—60年代</strong>　经济大萧条和大规模失业推动宏观经济学发展。</li>
+</ul>
+<p>市场与政府、供给与需求、效率与公平、微观与宏观，是贯穿全课的争论主线。<span class="source">【01·第26–30页】</span></p>
+<blockquote>
+<p><strong>复习分级</strong>　优先掌握指课件反复展开、能够贯通后续理论的内容，理解即可指帮助解释核心理论的相关观点，背景拓展指术语沿革、时代背景及补充知识。分级依据是课程结构和理论联系，并非考试概率预测。</p>
+</blockquote>
+<h2>二、导论：经济思想史研究什么</h2>
+<h3>1. 经济史与经济思想史｜优先掌握</h3>
+<p>经济史研究现实经济发生了什么，经济思想史研究人们如何认识和解释这些现实。</p>
+<p><span class="type">【课件】</span>经济思想史是关于经济思想产生和演进历史的科学，是一门具有历史属性的经济学科。经济思想是人类经济行为的思维形式，经济学说则是系统化、理论化的经济思想。<span class="source">【01·第9–12页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>经济史</th>
+<th>经济思想史</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>研究对象</td>
+<td>人类经济活动的历史过程</td>
+<td>经济思想和经济学说的演变</td>
+</tr>
+<tr>
+<td>主要任务</td>
+<td>按时序解释经济结构及其实绩</td>
+<td>揭示经济理论发展的时序性与规律性</td>
+</tr>
+<tr>
+<td>反映现实的方式</td>
+<td>直接考察经济事实</td>
+<td>通过思想和理论变化间接反映现实</td>
+</tr>
+<tr>
+<td>具体例子</td>
+<td>研究大萧条期间产量下降和失业增加</td>
+<td>研究大萧条为何推动凯恩斯革命</td>
+</tr>
+</tbody>
+</table></div>
+<p>二者的共同点是将时间引入经济分析，按照历史发展的纵向线索探索规律。经济史是经济思想史的现实基础，课件将其概括为<strong>源与流的关系</strong>。<span class="source">【01·第13–15页】</span></p>
+<p>经济理论的产生还可以从供求关系理解：政府、公众和专业学术团体提出理论需求，经济学家提供理论供给。大萧条使解释失业成为迫切需求，凯恩斯理论恰好回应了这一问题，推动了经济学研究重心的改变。<span class="source">【01·第16、29页】</span></p>
+<h3>2. 历史研究方法｜优先掌握</h3>
+<p>理解一种理论，首先要把它放回产生它的时代。</p>
+<p><span class="type">【课件】</span>经济思想史采用历史分析、批判分析、逻辑分析、系统研究和专题研究五种方法。<span class="source">【01·第40页】</span></p>
+<p class="label"><span class="type">【据此推论】</span>五种方法可以结合重商主义理解：</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>具体运用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>历史分析</td>
+<td>联系地理大发现、商业扩张和中央集权国家形成解释重商主义</td>
+</tr>
+<tr>
+<td>批判分析</td>
+<td>肯定其推动资本积累的作用，同时指出其财富观的局限</td>
+</tr>
+<tr>
+<td>逻辑分析</td>
+<td>从金银代表财富推导出限制进口、鼓励出口的政策</td>
+</tr>
+<tr>
+<td>系统研究</td>
+<td>综合考察财富观、贸易观、人口政策和国家干预</td>
+</tr>
+<tr>
+<td>专题研究</td>
+<td>单独追踪货币、价值或利息理论的历史演变</td>
+</tr>
+</tbody>
+</table></div>
+<p>历史分析尤其重要。经济理论具有时代烙印，不能脱离当时的生产条件和社会矛盾，仅用今天的知识判断古人的对错。旧理论也可能在新的经济环境下重新受到重视，例如萨伊定律在20世纪后期重新获得关注。<span class="source">【01·第32–38页】</span></p>
+<h3>3. 经济学名称的演变｜背景拓展</h3>
+<p class="label"><span class="type">【课件】</span>西方经济学名称经历了三个阶段：</p>
+<p class="flow"><strong>家计管理 → 政治经济学 → 经济学。</strong></p>
+<p>古希腊的经济原指家庭管理，1615年蒙克莱田首次以政治经济学命名著作，重农主义和英国古典经济学逐渐使经济学成为独立学科，1879年杰文斯倡议改称经济学，1890年马歇尔出版《经济学原理》。</p>
+<p>中国古代的经济含有经世济民之意，严复曾译为生计学，1903年后中国学者逐渐采用经济学这一名称。<span class="source">【01·第4–7页】</span></p>
+<h2>三、古希腊与古罗马：财富、分工和交换</h2>
+<p>随着私有财产、社会分工和商品交换发展，人们开始思考财富的用途与交换的合理性。古希腊思想家主要从伦理和社会组织解释经济生活，古罗马则更加重视产权、契约和农业经营。这些思想提出了后来价值论、分工论和货币理论需要进一步解决的问题。</p>
+<h3>1. 古希腊的财富观与分工观｜优先掌握</h3>
+<p><span class="type">【课件】</span>苏格拉底学派强调，财富应当是实现美好生活的手段，而非人生最终目的。其反对的是过度追求财富，而不是一切财富。<span class="source">【02·第10页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>人物</th>
+<th>核心观点</th>
+<th>理论意义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>色诺芬</td>
+<td>财富取决于物品的使用价值及人的使用能力，分工提高社会丰裕程度</td>
+<td>将财富与实际效用联系起来，认识分工的经济作用</td>
+</tr>
+<tr>
+<td>柏拉图</td>
+<td>人的天然禀赋不同，分工能够满足多样化需要</td>
+<td>从个人差异解释分工，并由分工解释市场和货币产生</td>
+</tr>
+<tr>
+<td>亚里士多德</td>
+<td>财富是幸福生活的手段，区分经济与货殖</td>
+<td>区分满足需要的交换与无限追逐货币的活动</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="source">【02·第11–19页】</span></p>
+<p><strong>色诺芬：财富不等于占有物品。</strong>一个人即使拥有货币，如果不会使用，那么货币也不能成为他的实际财富。他还认识到供求影响价格，价格变化又会影响社会劳动的分配。</p>
+<p><strong>柏拉图：分工产生交换需要。</strong>人的能力不同，个人无法独立满足全部需要，于是各自从事擅长的工作，再通过交换获得其他物品。</p>
+<p class="flow">天然禀赋差异 → 专业化分工 → 产品相互依赖 → 市场交换 → 通货产生。</p>
+<p class="memory"><strong>读图结论</strong>　柏拉图已经能够从社会分工解释市场形成，但也将分工用于论证哲学家、战士和自由民组成的等级秩序。<span class="source">【02·第15–17页】</span></p>
+<p class="label"><strong>亚里士多德：区别交换的目的。</strong></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>交换目的</th>
+<th>典型表现</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>经济</td>
+<td>获得使用价值，满足生活需要</td>
+<td>卖掉粮食，再购买衣物</td>
+</tr>
+<tr>
+<td>货殖</td>
+<td>获得更多货币，追求财富无限增加</td>
+<td>用货币购买商品，再转卖取得更多货币</td>
+</tr>
+</tbody>
+</table></div>
+<p>课件以“5张床等于1间屋，又等于若干货币”为例，说明不同商品在交换中能够表现出某种等同关系。亚里士多德已经提出商品如何相互比较的问题，但尚未形成完整的价值决定理论。<span class="source">【02·第18–19页】</span></p>
+<h3>2. 古罗马的产权与农业经营｜理解即可</h3>
+<p><span class="type">【课件】</span>罗马法学家强调个人产权、契约自由，以及买卖、债权和债务关系。农学家大加图、瓦罗、珂鲁麦拉则强调农业的重要性，主张有效管理农庄、少买多卖、获取市场收益。<span class="source">【02·第20–23页】</span></p>
+<p>古希腊更多讨论财富的性质和分工的原因，古罗马更多关注财产如何受到保护、经营怎样获得盈利。两者均受到奴隶制度限制，例如罗马农学家将奴隶视为会说话的工具。</p>
+<p><strong>背景拓展</strong>　更早的荷马时代已经出现以家畜充当一般等价物的现象，赫西俄德强调劳动而非掠夺取得财富，梭伦注意到私有财产、社会分工和技术进步的重要性。<span class="source">【02·第5–8页】</span></p>
+<h2>四、欧洲中世纪：公平价格、货币与利息</h2>
+<p>中世纪商业活动逐渐发展，但基督教伦理对逐利和放贷取息持限制态度。经院学派试图调和宗教教条与现实经济需要，其中阿奎那最具代表性。其理论留下了价格如何确定、商业利润是否正当以及利息凭什么产生等问题。</p>
+<h3>1. 公平价格理论｜优先掌握</h3>
+<p>公平价格首先关心交换是否公正，而现代价格理论主要解释价格如何形成。</p>
+<p><span class="type">【课件】</span>公平价格思想经历了以下演变。<span class="source">【02·第24、32页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>人物</th>
+<th>公平价格的依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>奥古斯丁</td>
+<td>一定时期内多数人采用、相对不受市场变动影响的买卖价格</td>
+</tr>
+<tr>
+<td>马格努</td>
+<td>交换双方耗费相等的劳动，才能实现平等交换</td>
+</tr>
+<tr>
+<td>阿奎那</td>
+<td>在劳动之外考虑物品效用，承认公平价格并非绝对固定，并与市场供求相联系</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="type">【据此推论】</span>例如，一件商品制作需要大量劳动，但几乎无人需要。仅依据劳动耗费，很难完整解释其合理售价。阿奎那引入效用和市场条件，使公平价格理论更接近现实交换。</p>
+<p>其贡献在于逐渐接触价格形成机制，但仍以伦理正义为基本出发点，<strong>不能直接等同于马歇尔的供求均衡价格理论。</strong></p>
+<h3>2. 阿奎那的货币与利息理论｜优先掌握</h3>
+<p><span class="type">【课件】</span>阿奎那在《神学大全》中承认私有制的必要性，认为私有制虽然并非自然法直接创立，却不违反自然法。他同时承认生活必需品交换及合理商业利润的必要性。<span class="source">【02·第29–31页】</span></p>
+<p>其货币理论认为，货币本身没有独立效用，面值由合法机构规定，是法律的创造物。</p>
+<p class="label">其利息理论具有明显的调和性：</p>
+<ul>
+<li><strong>原则上反对取息</strong>　单纯贷放只是货币转移，不能因此要求额外收入。</li>
+<li><strong>现实中允许补偿</strong>　如果贷放造成实际损失或承担风险，可以将相应收入解释为损失赔偿和风险报酬。</li>
+</ul>
+<p><span class="type">【据此推论】</span>例如，单纯借出货币与因借款人违约而蒙受损失，在其理论中具有不同性质。前者不能自然产生取息权，后者则可能存在补偿依据。</p>
+<h3>3. 奥雷斯姆的货币思想｜理解即可</h3>
+<p>奥雷斯姆认为货币产生于克服物物交换困难的需要，具有价值尺度和交换媒介职能。他主张货币金属论，重视货币所含金属及铸币费用，反对君主为个人利益任意改变币制。<span class="source">【02·第33–34页】</span></p>
+<p>二者的区别在于：阿奎那突出货币的法律规定性，奥雷斯姆突出货币的金属基础及币制稳定。</p>
+<h2>五、重商主义：从保存金银到扩大贸易</h2>
+<p>地理大发现、商业革命和中央集权国家形成，使国家财富积累成为迫切的现实问题。重商主义者把金银货币看作财富的主要形态，主张借助国家力量发展对外贸易。它推动了商业资本积累，却留下了财富究竟产生于流通还是生产领域的问题。</p>
+<h3>1. 重商主义的共同主张｜优先掌握</h3>
+<p><span class="type">【课件】</span>重商主义既是国家促进资本积累的经济政策，也是反映商业资本家利益、论证这些政策的经济学说。<span class="source">【02·第35–40页】</span></p>
+<p class="label">其理论可以概括为三个关键词：</p>
+<ul>
+<li><strong>重金</strong>　金银货币是财富的主要表现形式。</li>
+<li><strong>重商</strong>　除开采金银矿藏外，对外贸易是增加国家财富的重要途径。</li>
+<li><strong>干预</strong>　国家应主动管理贸易、扶持制造业、保护本国商业利益。</li>
+</ul>
+<p>其基本逻辑是：金银增加意味着国家富裕，因此应当多卖少买，使国外支付的金银超过本国支付的金银。</p>
+<h3>2. 早期与晚期重商主义｜优先掌握</h3>
+<p>两者的目标相同，区别在于如何实现财富增加。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>早期重商主义</th>
+<th>晚期重商主义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>盛行时期</td>
+<td>15—16世纪</td>
+<td>17世纪上半期</td>
+</tr>
+<tr>
+<td>核心理论</td>
+<td>货币差额论</td>
+<td>贸易差额论</td>
+</tr>
+<tr>
+<td>金银输出</td>
+<td>严格禁止</td>
+<td>允许有利可图的输出</td>
+</tr>
+<tr>
+<td>判断标准</td>
+<td>尽量保存国内金银</td>
+<td>对外贸易总体出超</td>
+</tr>
+<tr>
+<td>政策手段</td>
+<td>行政命令直接控制货币流动</td>
+<td>保护关税、扶持制造业、扩大出口</td>
+</tr>
+<tr>
+<td>理论特点</td>
+<td>静态地看待货币贮藏</td>
+<td>动态地认识货币流通和增殖</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="source">【02·第41页】</span></p>
+<p>理解这一转变的关键，是区分<strong>暂时流出与最终净流入</strong>。</p>
+<p>英国晚期重商主义者托马斯·孟以东印度公司为例：先输出金银购买东方商品，再将商品转卖给其他国家，最终能够收回更多金银。<span class="source">【02·第43–45页】</span></p>
+<p><span class="type">【据此推论】</span>假设商人输出100单位金银，转口销售后收回150单位，暂不考虑其他费用，最终净增加50单位。早期重商主义关注最初流出的100单位，晚期则关注整个贸易过程最终增加的50单位。</p>
+<p>这就是托马斯·孟所说的<strong>“货币产生贸易，贸易增多货币”</strong>。晚期重商主义并未放弃重金思想，而是认识到货币运动可以带来更多货币。</p>
+<h3>3. 英国、法国、德国和奥地利重商主义比较｜优先掌握</h3>
+<p>各国重商主义都以增加国家财富为目标，但由于经济条件和政治制度不同，致富途径各有侧重。</p>
+<p class="label"><span class="type">【课件】</span>欧洲主要国家的重商主义比较：</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>英国</th>
+<th>法国</th>
+<th>德国和奥地利</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>代表人物</td>
+<td>海尔斯、托马斯·孟</td>
+<td>蒙克莱田、柯尔培尔</td>
+<td>霍尼克</td>
+</tr>
+<tr>
+<td>代表著作</td>
+<td>《英国得自对外贸易的财富》</td>
+<td>《献给国王和王后的政治经济学》</td>
+<td>《奥地利富强论》</td>
+</tr>
+<tr>
+<td>政策重点</td>
+<td>扩大出口、航运和转口贸易</td>
+<td>国家扶持工商业、实行贸易保护</td>
+<td>管理官产、增加政府财富</td>
+</tr>
+<tr>
+<td>突出特色</td>
+<td>贸易差额论</td>
+<td>柯尔贝尔主义</td>
+<td>官房主义</td>
+</tr>
+<tr>
+<td>课件依据</td>
+<td><span class="source">【02·第42–45页】</span></td>
+<td><span class="source">【02·第46–48页】</span></td>
+<td><span class="source">【02·第49页】</span></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>英国：重视对外贸易。</strong>海尔斯主张防止足值铸币外流，托马斯·孟则允许货币输出，通过发展工场手工业和转口贸易实现出超，强调“货币产生贸易，贸易增多货币”。<span class="source">【02·第42–45页】</span></p>
+<p><strong>法国：突出国家干预。</strong>蒙克莱田重视商业利润，也强调农业和农民的重要性。柯尔培尔则扶持工场手工业，取消国内关税、统一税率，发展远洋贸易。但其政策牺牲了农业利益，禁止本国农产品出口，允许外国农产品进口，导致农业陷入困境，造成法国严重的经济危机。<span class="source">【02·第46–48页】</span></p>
+<p><strong>德国和奥地利：突出官房主义。<strong>官房学原指管理官产与王室私产、增加政府财富的学问，后来扩展到公共行政、法律、技术和财务等领域。典型代表是</strong>霍尼克</strong>，其代表作<strong>《奥地利富强论》</strong>提出了著名的“国民经济的九条主要原则”。<span class="source">【02·第49页】</span></p>
+<p class="label"><strong>读表结论：英国重贸易出超，法国重国家扶持工商业，德国和奥地利重政府财富与行政管理。</strong></p>
+<h3>4. 重商主义的贡献与局限｜优先掌握</h3>
+<p><span class="type">【据此推论】</span>重商主义的重要贡献，是将经济研究从个人生活伦理推进到国家财富增长，认识到对外贸易、制造业发展及国家政策对资本积累的作用，为后来的经济学体系积累了知识。</p>
+<p>其根本局限在于过分强调金银财富和流通领域，未能充分揭示社会财富的生产基础。一国可以通过贸易取得更多金银，但仅靠商品在不同国家之间转手，不能完整解释整个社会的财富为什么增加。</p>
+<p>正是在这一问题上，古典经济学开始把研究重心转向生产领域。</p>
+<h2>六、跨时期比较与考前速记</h2>
+<h3>1. 财富观的演变</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>时期</th>
+<th>财富观及核心问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>古希腊</td>
+<td>财富能够满足什么需要，分工怎样改善生活</td>
+</tr>
+<tr>
+<td>古罗马</td>
+<td>财富的产权怎样保护，经营怎样取得收益</td>
+</tr>
+<tr>
+<td>中世纪</td>
+<td>财富取得是否正当，价格和利息是否公平</td>
+</tr>
+<tr>
+<td>重商主义</td>
+<td>国家如何通过金银积累和对外贸易实现富强</td>
+</tr>
+<tr>
+<td>古典经济学</td>
+<td>财富如何在生产过程中创造并在社会成员之间分配</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>读表结论</strong>　从古希腊到重商主义，研究对象逐渐从家庭和个人扩展到整个国家，研究重点从财富的用途与伦理转向财富的积累，最终推动经济学家深入研究财富的生产来源。</p>
+<h3>2. 本册核心速记</h3>
+<ul>
+<li><strong>经济史与经济思想史</strong>　一个研究经济事实，一个研究经济理论，现实是源，思想是流。</li>
+<li><strong>历史分析法</strong>　还原时代背景，解释理论形成，评价贡献与局限。</li>
+<li><strong>古希腊三人</strong>　色诺芬重使用，柏拉图重分工，亚里士多德辨经济与货殖。</li>
+<li><strong>古罗马</strong>　法学家重产权契约，农学家重经营盈利。</li>
+<li><strong>公平价格</strong>　社会通行价格 → 劳动耗费 → 劳动、效用与市场条件。</li>
+<li><strong>阿奎那论利息</strong>　原则上反对单纯取息，现实中容许损失和风险补偿。</li>
+<li><strong>重商主义两阶段</strong>　早期守住货币，晚期运用货币，目标都是增加金银。</li>
+<li><strong>重商主义的地区差异</strong>　英国重外贸，法国重国家扶持工商业，德国和奥地利重财政与行政管理。</li>
+</ul>
+<p class="memory"><strong>本册承上启下的一句话：重商主义已经认识到国家需要积累财富，但尚未充分解释财富如何被创造，从流通领域走向生产领域，正是古典经济学兴起的关键理论转折。</strong></p>
+</article><article id="b"><header><div class="kicker">第 02 篇　　 / 　　课件 03、04</div><h1>英法古典与财富分配</h1><p class="lede">从劳动价值到农业剩余，重算英葡贸易中的分工收益。</p></header><p class="label"><strong>本讲主线：财富从哪里来，如何增长，又由谁占有？</strong></p>
+<p>17世纪中叶以后，产业资本逐渐取代商业资本，单靠鼓励出口、积累金银，已经无法解释社会财富的增长。英国古典经济学家从劳动、分工和资本积累入手，法国古典经济学家则从农业生产、剩余产品和社会再生产入手，把经济研究从流通领域推进到生产领域。但生产能力的提高是否必然改善劳动者的生活，又引出了财富分配与经济危机问题。</p>
+<h3>资料范围与复习层次</h3>
+<p>本讲结合英国古典政治经济学、法国古典政治经济学和约翰·穆勒的贸易分析。贸易例题将 03 第50页图片与 07 第21–22页的文字表格统一换算后核对。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>复习层次</th>
+<th>内容</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>优先掌握</strong></td>
+<td>斯密理论体系及矛盾、李嘉图分配理论、魁奈纯产品与经济表、贸易计算、李嘉图与西斯蒙第比较</td>
+<td>构成古典经济学的核心理论及跨文件联系</td>
+</tr>
+<tr>
+<td>理解即可</td>
+<td>配第的价值与地租理论、布阿吉尔贝尔的自然秩序、杜尔哥的阶级划分</td>
+<td>解释理论形成和发展</td>
+</tr>
+<tr>
+<td>背景拓展</td>
+<td>人物经历、学派名称由来及具体政策背景</td>
+<td>帮助理解不同国家理论差异</td>
+</tr>
+</tbody>
+</table></div>
+<h2>一、英国古典政治经济学：从劳动到财富分配</h2>
+<h3>1. 威廉·配第：财富的来源与价值的尺度</h3>
+<p>17世纪英国工场手工业发展，需要解释生产怎样创造财富。配第从劳动和土地入手，尝试说明商品价值及剩余产品的来源。但他尚未严格区分价值与物质财富，也未把利润从地租中独立出来。</p>
+<p><span class="source">【课件·03第4–9页】</span>配第（1623—1687）是英国古典政治经济学的创始人，代表作有《赋税论》《政治算术》。</p>
+<p class="label"><strong>（1）价值理论：劳动为什么能够成为交换的基础？</strong></p>
+<p>不同商品用途各异，却能够相互交换，说明它们具有某种共同性。配第发现，这种共同性就是劳动，由此初步提出劳动价值论。</p>
+<p class="label">但从物质财富看，他又提出：</p>
+<blockquote>
+<p>土地为财富之母，劳动则为财富之父。</p>
+</blockquote>
+<p>粮食既需要农民耕种，也需要土地和自然条件。劳动与土地共同创造物质财富是合理的，但如果用二者共同衡量交换价值，就会遇到无法统一计量的问题。</p>
+<p class="memory"><strong>易错点：物质财富的来源不等于交换价值的尺度。</strong></p>
+<p class="label"><strong>（2）分配理论：生产成果扣除必要耗费之后剩下什么？</strong></p>
+<p><span class="source">【课件·03第7–8页】</span></p>
+<ul>
+<li>工资：维持工人生活所必需的生活资料的价值。</li>
+<li>地租：产品价值扣除种子等生产资料价值和工资后的余额。</li>
+<li>利息：货币的租金，其高低受到地租影响。</li>
+<li>土地价格：以若干年的地租收入估算，具有地租资本化思想。</li>
+</ul>
+<p>配第以祖父、父亲、孙子三代通常同时生存的年数估算土地价格，实质是把未来地租折算为当前土地价值。</p>
+<p>在产品价值及其他耗费不变时，工资提高，剩余就减少，因此工资与地租存在对立关系。不过，这里的地租还包含利润。</p>
+<p><strong>评价</strong>　配第重视统计资料和客观规律，初步揭示劳动价值与剩余产品问题，但尚未建立完整理论体系。</p>
+<h4>从配第到斯密，劳动与货币各自解释什么</h4>
+<ul>
+<li><strong>洛克</strong>把劳动与产权相连。按课件的概括，人通过自己的劳动取得劳动产品的所有权。<span class="source">【03·第10页】</span></li>
+<li><strong>休谟</strong>指出，金银流入会逐渐推高本国物价，削弱贸易顺差。在调整过程中，物价对货币量的反应有时滞，工资又可能落后于物价变化。这可以解释短期的工商业扩张，也指出了长期维持出超的困难。<span class="source">【03·第11页】</span></li>
+</ul>
+<h3>2. 亚当·斯密：建立富国裕民的政治经济学体系</h3>
+<p>英国由工场手工业向大机器工业过渡，社会需要解释生产效率提高和财富增长的原因。斯密以分工为起点，把交换、价值、分配、资本积累和经济政策联系起来。但他的体系同时保留了多种价值解释和收入来源解释，留下了理论上的张力。</p>
+<h3>斯密的经历与作品纵向年表</h3>
+<p><span class="source">【课件·03第12–17页】</span></p>
+<div class="scroller compact"><table>
+<thead>
+<tr>
+<th>年份或阶段</th>
+<th>关键经历</th>
+<th>著作</th>
+<th>观点发生了什么变化</th>
+<th>证据页</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1723年</td>
+<td>出生于苏格兰柯卡尔迪</td>
+<td>—</td>
+<td>成长背景</td>
+<td><span class="source">【03·第13页】</span></td>
+</tr>
+<tr>
+<td>1737—1746年</td>
+<td>先后就读格拉斯哥大学、牛津大学</td>
+<td>—</td>
+<td>接受哲学等学术训练</td>
+<td><span class="source">【03·第13页】</span></td>
+</tr>
+<tr>
+<td>1748—1757年</td>
+<td>在爱丁堡讲学，后任格拉斯哥大学教授</td>
+<td>—</td>
+<td>从事教学与道德哲学研究</td>
+<td><span class="source">【03·第13页】</span></td>
+</tr>
+<tr>
+<td>1758—1763年</td>
+<td>兼任学校管理职务，接触工商业社会</td>
+<td>《道德情操论》（1759）</td>
+<td>从同情心、道德判断解释人的社会行为</td>
+<td><span class="source">【03·第13、15、17页】</span></td>
+</tr>
+<tr>
+<td>1764年起</td>
+<td>辞去教职，赴法国游历，与魁奈、杜尔哥交流</td>
+<td>—</td>
+<td>接触重农学派的经济思想</td>
+<td><span class="source">【03·第14页】</span></td>
+</tr>
+<tr>
+<td>1767—1775年</td>
+<td>回乡专心研究和写作，1773年成为皇家学会会员</td>
+<td>《国富论》写作阶段</td>
+<td>系统研究国民财富的性质及增长原因</td>
+<td><span class="source">【03·第14页】</span></td>
+</tr>
+<tr>
+<td>1776年3月9日</td>
+<td>发表经济学代表作</td>
+<td>《国民财富的性质和原因的研究》</td>
+<td>建立较完整的古典政治经济学体系</td>
+<td><span class="source">【03·第12、14、16页】</span></td>
+</tr>
+<tr>
+<td>1787—1789年</td>
+<td>任格拉斯哥大学名誉校长</td>
+<td>参与大学事务</td>
+<td>晚年学术活动</td>
+<td><span class="source">【03·第14页】</span></td>
+</tr>
+<tr>
+<td>1790年、1795年</td>
+<td>1790年去世</td>
+<td>1795年遗著《哲学论文集》出版</td>
+<td>留下哲学研究成果</td>
+<td><span class="source">【03·第13–15页】</span></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>重点</strong>　《道德情操论》研究人与人之间的道德关系，《国富论》研究市场社会中的经济活动。不能简单理解为斯密先相信利他，后来转而相信利己。</p>
+<h3>3. 斯密的理论体系：财富为什么能够不断增长？</h3>
+<h4>（1）财富、分工与交换</h4>
+<p><span class="source">【课件·03第18–23页】</span>政治经济学的目标是富国裕民，既使人民获得充足的收入和生计，也使国家拥有办理公共事务的收入。</p>
+<p class="label">财富是一国一年生产的商品总量，其增长取决于两个方面：</p>
+<ul>
+<li>劳动生产率提高，</li>
+<li>从事有用劳动的人数增加。</li>
+</ul>
+<p>斯密认为，人们具有交换倾向，能够通过交换取得自己不直接生产的商品，因此可以集中从事某种生产。</p>
+<p class="flow"><strong>交换倾向 → 专业分工 → 熟练程度提高、节约时间、促进机器使用 → 劳动生产率提高 → 国民财富增长。</strong></p>
+<p>物物交换存在双方需求难以同时吻合的问题，货币由此成为交换媒介。货币便利财富流通，却不能代替财富生产。</p>
+<h4>（2）价值理论：水与钻石的悖论</h4>
+<p><span class="source">【课件·03第24–25页】</span>水对生活极其重要，但通常交换价值较低，钻石实际生活用途有限，却能换取大量其他商品。</p>
+<p>这表明，使用价值回答商品有什么用，交换价值回答商品能够换取多少其他商品，二者不能直接等同。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>理论表述</th>
+<th>基本含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>耗费劳动说</td>
+<td>商品价值由生产它所耗费的劳动决定</td>
+</tr>
+<tr>
+<td>支配劳动说</td>
+<td>商品价值以其能够购买或支配的劳动量衡量</td>
+</tr>
+<tr>
+<td>三收入构成说</td>
+<td>资本主义条件下，商品价格由工资、利润、地租构成</td>
+</tr>
+</tbody>
+</table></div>
+<p>斯密在简单商品生产条件下强调耗费劳动，在资本主义条件下又转向三种收入构成，实际上具有生产成本论性质。</p>
+<p>自然价格是按照工资、利润和地租的自然率形成的价格，市场价格受供求和竞争影响，围绕自然价格波动。</p>
+<p class="memory"><strong>易错点</strong>　商品生产耗费多少劳动，与商品出售后能够雇用多少劳动，并不是同一个问题。</p>
+<h4>（3）分配理论：社会产品归谁？</h4>
+<p><span class="source">【课件·03第26–27页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>阶级</th>
+<th>收入</th>
+<th>斯密的解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工人</td>
+<td>工资</td>
+<td>劳动的价格，资本积累扩大有利于工资提高</td>
+</tr>
+<tr>
+<td>资本家</td>
+<td>利润</td>
+<td>工人新增价值扣除工资后的余额，又被解释为资本的自然报酬</td>
+</tr>
+<tr>
+<td>地主</td>
+<td>地租</td>
+<td>来源于土地所有权垄断，并受土地肥力、位置影响</td>
+</tr>
+</tbody>
+</table></div>
+<p>利息是利润的一部分，属于派生收入，不是独立于上述三种收入之外的第四种基本收入。</p>
+<p><strong>理论张力</strong>　如果利润来自工人创造的新增价值，重点就在劳动成果如何分配，如果利润是资本自身提供的自然报酬，重点就变成生产要素如何获得收入。两种解释并不完全一致。</p>
+<h4>（4）资本积累与生产劳动</h4>
+<p><span class="source">【课件·03第28–30页】</span>在劳动生产率不变时，增加财富需要扩大生产劳动人数，而雇用更多劳动者需要事先准备原材料和生活资料，因此资本积累成为财富增长的条件。</p>
+<p>斯密对资本有两种理解：一是资本家垫付生产资料、雇用劳动以取得利润的关系，二是为继续生产而积累起来的预储资财。他还区分固定资本与流动资本。</p>
+<p class="label">生产劳动也存在两种判断标准：</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>判断标准</th>
+<th>课件案例及含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>是否与资本交换并为资本带来利润</td>
+<td>街头卖艺者与受经纪公司雇用的演员，劳动内容相似，经济关系不同</td>
+</tr>
+<tr>
+<td>是否生产物质产品</td>
+<td>自耕农和雇用大量工人的农场主都能生产物质产品，但经营关系不同</td>
+</tr>
+</tbody>
+</table></div>
+<p class="memory"><strong>易错点</strong>　按照第一种标准，公司雇用的演员可以为资本创造利润，按照第二种标准，其表演又不形成可保存的物质产品。这正体现了斯密两种标准之间的矛盾。</p>
+<h4>（5）经济自由与国家职能</h4>
+<p><span class="source">【课件·03第31–33页】</span>屠户、酿酒家和面包师提供商品，主要出于自身利益，而不是对消费者的恩惠。</p>
+<p>在产权得到保障、竞争能够发挥作用的条件下，个人追求利益，通过交换和市场价格的调节，可以促进社会分工与资源配置。课件将这种调节作用概括为“看不见的手”。</p>
+<p>但经济自由不意味着不要政府。国家仍须承担国防、司法、公共事业和公共设施等职能。税收应遵循公平、确定、便利、经济四项原则。</p>
+<h3>4. 大卫·李嘉图：从财富增长深入财富分配</h3>
+<p>工业革命推进后，英国工业资本与土地贵族之间围绕谷物价格和利润发生冲突。李嘉图从劳动价值论出发，分析工资、利润和地租之间的关系。但只关注生产和分配规律，还不足以解释劳动群众能否消费日益增加的产品。</p>
+<p><span class="source">【课件·03第36–42页】</span>李嘉图（1772—1823）的代表作是1817年《政治经济学及赋税原理》。他重视抽象分析，试图从统一的价值原理解释经济范畴。</p>
+<p><strong>（1）劳动价值论。</strong>使用价值是交换价值存在的物质基础，却不能成为交换价值的尺度。对于可以通过劳动增加供给的商品，其价值主要由生产所需劳动量决定，既包括直接劳动，也包括生产工具、原材料中包含的间接劳动，复杂劳动可以折算为倍加的简单劳动。</p>
+<h4>1. 分配理论：工资、利润与地租</h4>
+<p><span class="source">【课件·03第44–46页】</span></p>
+<p class="label"><strong>（1）工资理论。</strong>劳动的自然价格是决定工资数量的基础，劳动的市场价格围绕自然价格波动。李嘉图还提出相对工资概念：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mtext>相对工资</mtext><mo>=</mo><mfrac><mrow><mtext>工资</mtext></mrow><mrow><mtext>工资＋利润＋地租</mtext></mrow></mfrac></mrow></math></div>
+<p>因此，工资绝对数量增加，并不意味着工人在社会收入中的相对份额提高。</p>
+<p><strong>（2）利润理论。</strong>利润是劳动耗费的结果。工人创造的价值中，一部分以工资形式归工人，其余部分由资本家占有，形成利润。在其他条件不变时，工资上涨，利润减少。</p>
+<p class="label"><strong>（3）级差地租理论。</strong></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>形成原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>级差地租Ⅰ</td>
+<td>不同土地的自然优劣造成生产率差异</td>
+</tr>
+<tr>
+<td>级差地租Ⅱ</td>
+<td>同一土地连续追加投入，收益递减，形成不同投资之间的收益差额</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><strong>重点：地租是农产品价格上涨的结果，而不是原因。</strong></p>
+<p class="flow">粮食需求增加 → 较差土地投入耕种 → 粮价上涨 → 优等地地租增加，同时维持工人生活所需的工资提高 → 利润下降。</p>
+<p>李嘉图据此将工资与利润的矛盾进一步归因于地租与利润的对立。</p>
+<h4>2. 资本积累、再生产与赋税</h4>
+<p><span class="source">【课件·03第47–48页】</span></p>
+<ul>
+<li><strong>资本分类</strong>　一类是维持劳动的资本，另一类是投入工具、机器和建筑物的资本。</li>
+<li><strong>资本积累</strong>　“节约收入以增加资本”，将节约的收入用于雇用生产性劳动者，使剩余价值转化为可变资本部分。</li>
+<li><strong>再生产与危机</strong>　认为人的欲望无限，供给能够创造需求，因此否认普遍生产过剩的可能性。</li>
+<li><strong>赋税原理</strong>　主张自由竞争、减少政府干预，反对发行国债，提倡少支出、少征税，并认识到赋税转嫁现象。</li>
+</ul>
+<h4>3. 李嘉图理论的两个矛盾</h4>
+<p><span class="source">【课件·03第51页】</span><strong>优先掌握：这是评价李嘉图劳动价值论局限的核心。</strong></p>
+<p><strong>第一，资本与劳动交换和价值规律的矛盾。</strong>李嘉图认为工人出卖的是劳动，工资是劳动的价格。若实行等价交换，就无法解释利润从何而来，若资本家既收回资本又获得利润，则意味着交换不等价，与价值规律矛盾。</p>
+<p><strong>第二，等量资本获得等量利润和价值规律的矛盾。</strong>等量资本因有机构成不同，所使用的劳动量及产生的剩余价值量不同，利润率应有差异。但现实中等量资本趋向获得等量利润，商品便不能直接按照劳动决定的价值出售。</p>
+<p class="memory"><strong>易错点</strong>　第一个矛盾涉及利润的来源，第二个矛盾涉及平均利润的形成。</p>
+<h4>4. 货币价值与纸币发行</h4>
+<p>李嘉图用货币数量论解释货币价值。他主张通过规定纸币发行上限、保持充足的保证金和允许兑换，约束过量发行造成的货币贬值。<span class="source">【03·第43页】</span></p>
+<h2>二、法国古典政治经济学：从农业剩余到社会福利</h2>
+<h3>1. 布阿吉尔贝尔：真正的财富不是金银</h3>
+<p>法国重商主义扶植工商业，却严重损害小农利益。布阿吉尔贝尔认为，农业衰败才是国家贫困的重要原因。但如果农业是财富的基础，各行业又如何形成稳定的经济联系？</p>
+<p><span class="source">【课件·04第4–8页】</span>布阿吉尔贝尔是法国古典政治经济学的创始人、重农学派的先驱。</p>
+<p>他认为真正的财富是满足人们需要的使用价值，土地产品是财富的基础。货币只是便利交换的工具，甚至可以在一定条件下用纸币替代金银。</p>
+<p>社会二百多种行业组成“一条财富的链条”。农民收入下降，就可能减少对手工业品的购买，手工业者收入也会下降。</p>
+<p><strong>自然秩序说</strong>　社会经济具有自身规律，各行业相互依存并形成平衡。违背这种规律的政策会破坏财富生产。他的局限是过分贬低货币，甚至设想保留商品而取消货币。</p>
+<h3>2. 魁奈：农业为什么能够产生纯产品？</h3>
+<p><strong>自然秩序与人为秩序。</strong> 重农学派把社会运行中的客观规律称为自然秩序，把政府制定的制度、法律和规章称为人为秩序。他们相信财产私有和个人自由符合自然秩序，因此要求政府保护这些权利，减少对经济活动的干预。这是重农学派从自然秩序推出自由放任的逻辑。<span class="source">【04·第14–16页】</span></p>
+<p>法国农业困境要求人们解释农业如何恢复并持续扩大生产。魁奈认为农业能够在补偿生产耗费后留下纯产品，并通过三个阶级之间的交换实现社会再生产。但他把剩余的来源局限于农业，无法充分解释工业利润。</p>
+<p><span class="source">【课件·04第13–23页】</span>魁奈（1694—1774）是重农学派创始人，代表作是《谷物论》（1757）和《经济表》（1758）。</p>
+<h4>（1）财富与纯产品</h4>
+<p>小麦对购买者来说是实物财富，对出售者来说则转化为货币财富。与布阿吉尔贝尔不同，魁奈承认货币也是财富的一种表现形式。</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mtext>纯产品</mtext><mo>=</mo><mtext>农业总产品</mtext><mo>−</mo><mtext>农业生产的必要耗费</mtext></mrow></math></div>
+<p>农业收获物扣除种子、劳动者和农业资本家的必要生活资料后，仍有剩余。魁奈将这种剩余解释为自然界的无偿赐予，并认为工业只是改变物质形态，没有创造纯产品。</p>
+<h4>（2）《经济表》与三阶级流转</h4>
+<p><span class="source">【课件·04第18、21–24页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>阶级</th>
+<th>成员</th>
+<th>经济职能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生产阶级</td>
+<td>租地农场主、农业工人</td>
+<td>生产农产品，创造纯产品</td>
+</tr>
+<tr>
+<td>土地所有者阶级</td>
+<td>地主、国王、教会等</td>
+<td>取得并消费纯产品</td>
+</tr>
+<tr>
+<td>不生产阶级</td>
+<td>工商业资本家及工人</td>
+<td>加工农产品，提供工业品</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="source">【据此推论·简明流转示意】</span></p>
+<ul>
+<li><strong>生产阶级 → 土地所有者阶级</strong>　缴纳地租，转移纯产品。</li>
+<li><strong>土地所有者阶级 → 生产阶级</strong>　购买粮食等农产品，货币回流农业。</li>
+<li><strong>土地所有者阶级 → 不生产阶级</strong>　购买工业消费品。</li>
+<li><strong>不生产阶级 → 生产阶级</strong>　购买粮食及工业原料。</li>
+<li><strong>生产阶级 → 不生产阶级</strong>　购买农业工具等工业品。</li>
+<li><strong>生产阶级内部</strong>　保留种子等必要生产资料，补偿预付资本，开始下一轮生产。</li>
+</ul>
+<p class="memory"><strong>读图结论</strong>　地租支出和阶级间交换使农产品、工业品及货币不断流转，生产耗费得到补偿，社会生产才可能连续进行。此图表示流转关系，不设未经课件证实的交易金额和顺序。</p>
+<p class="memory"><strong>易错点</strong>　“不生产阶级”不是不劳动，而是按照魁奈的纯产品标准，不创造新增剩余。</p>
+<h4>（3）资本和政策</h4>
+<p><span class="source">【课件·04第24–25页】</span>原预付是农业设备等长期投入，年预付是种子、肥料、工资等年度支出，体现了按资本周转特点进行分类的思想。</p>
+<p>既然只有农业创造纯产品，纯产品最终又归土地所有者，魁奈便主张征收单一地租税，同时实行自由贸易，改善农产品价格，促进农业发展。</p>
+<h3>3. 杜尔哥：从土地的赐予转向劳动与资本关系</h3>
+<p>农业经营中不仅有地主与农民，还有垫付资本的人与受雇劳动的人。杜尔哥在重农学派基础上进一步区分资本家和工人。但他仍然保留了农业纯产品来自自然赐予的解释。</p>
+<p><span class="source">【课件·04第26–27页】</span>杜尔哥于1766年写成《关于财富的形成和分配的考察》。他接受魁奈的基本理论，但并非魁奈的门徒。</p>
+<p>他将生产阶级和不生产阶级分别划分为资本家与工人。资本家垫付资本、使用他人劳动并取得利润，劳动者由于同生产资料分离，只能依靠出卖劳动力生活。</p>
+<p><strong>理论进步</strong>　农业劳动者生产的产品超过自身工资，剩余由土地所有者占有。这使纯产品理论开始从单纯的自然条件解释，转向对劳动成果占有关系的分析。</p>
+<h3>4. 西斯蒙第：财富增加为什么没有带来普遍幸福？</h3>
+<p>工业革命提高了生产能力，却使部分小生产者破产、工人生活缺乏保障。西斯蒙第认为，财富增长必须以人的福利为目的，而消费能力不足可能使生产过剩成为现实。他由此提出了古典经济学尚未充分回答的问题：生产出来的商品能否全部卖出去？</p>
+<p><span class="source">【课件·04第29–33页】</span>西斯蒙第（1773—1842）早期在《论商业财富》（1803）中介绍斯密学说，后来在《政治经济学新原理》（1819）中转向批判英国古典经济学。</p>
+<p class="label">他强调有支付能力的消费需求受收入制约：</p>
+<p class="flow">生产扩大 → 劳动者收入和保障不足 → 消费能力增长落后于生产能力 → 商品销售困难 → 生产过剩与经济危机。</p>
+<p class="label">其均衡条件可概括为：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mtext>总供给</mtext><mo>=</mo><mtext>总需求</mtext></mrow></math></div>
+<p>这里的需求按照课件口径仅指消费需求，也表现为年产品与年收入相适应。</p>
+<p>他主张制定工厂法、设立休息日和建立社会保障制度，反对为了增加财富而忘记人。</p>
+<p><strong>局限</strong>　只强调消费需求，没有充分考虑投资需求对社会产品实现的作用。</p>
+<h2>三、重点比较：李嘉图与西斯蒙第</h2>
+<p><span class="source">【课件·04第34–37页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>李嘉图</th>
+<th>西斯蒙第</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>社会经济背景</td>
+<td>英国工业革命大发展</td>
+<td>法国农业人口占比较高，小生产者影响较大</td>
+</tr>
+<tr>
+<td>阶级立场</td>
+<td>发展中的大资本阶级</td>
+<td>受产业革命和危机威胁的小资产阶级</td>
+</tr>
+<tr>
+<td>制度评价</td>
+<td>从生产力发展出发，肯定工业革命与资本主义制度</td>
+<td>从小生产者处境出发，揭示财富增长与群众生活恶化的矛盾</td>
+</tr>
+<tr>
+<td>研究对象</td>
+<td>国民财富及其增长</td>
+<td>人的物质福利，强调财富应为人所享受</td>
+</tr>
+<tr>
+<td>研究方法及目的</td>
+<td>重视抽象理论分析，以生产为中心</td>
+<td>重视现实利益与人的需要，将消费置于首位</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>论述题核心表述</strong>　二人都研究资本主义经济发展及其社会后果，但由于社会背景和阶级立场不同，李嘉图主要从生产力发展和收入分配规律说明资本主义经济运行，西斯蒙第则从劳动群众与小生产者的生活处境出发，揭示生产扩大与消费能力不足的矛盾。前者突出财富如何生产和分配，后者追问财富增长究竟是否改善了人的生活。</p>
+<p>注意，04第36页用财富增长概括李嘉图的研究对象，并不意味着他忽视分配问题。</p>
+<h2>四、国际贸易专题：绝对优势、比较优势与交换收益</h2>
+<h3>1. 从斯密到李嘉图</h3>
+<p><span class="source">【课件·03第32页、07第21页】</span></p>
+<p>斯密主张各国专门生产自己具有绝对优势的商品。比较两国生产同一种商品所需的单位劳动投入，投入较少的一方具有绝对优势。</p>
+<p>李嘉图进一步指出，即使一国生产所有商品都比另一国更有效率，双方仍可通过专业化分工获得利益，因为决定分工方向的是<strong>相对成本，即机会成本</strong>。</p>
+<h3>2. 葡萄牙与英国贸易表复算</h3>
+<p class="label"><span class="source">【课件·07第21页】</span>生产每1000单位商品所需劳动如下：</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>国家</th>
+<th style="text-align:right">葡萄酒1000吨</th>
+<th style="text-align:right">毛呢1000匹</th>
+<th style="text-align:right">分工前总劳动</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>葡萄牙</td>
+<td style="text-align:right">80人年</td>
+<td style="text-align:right">90人年</td>
+<td style="text-align:right">170人年</td>
+</tr>
+<tr>
+<td>英国</td>
+<td style="text-align:right">120人年</td>
+<td style="text-align:right">100人年</td>
+<td style="text-align:right">220人年</td>
+</tr>
+<tr>
+<td>合计</td>
+<td style="text-align:right">200人年</td>
+<td style="text-align:right">190人年</td>
+<td style="text-align:right">390人年</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><strong>第一步：判断绝对优势。</strong></p>
+<p>葡萄牙生产葡萄酒需要80人年，少于英国的120人年，生产毛呢需要90人年，也少于英国的100人年。因此葡萄牙在两种商品上都具有绝对优势。</p>
+<p class="label"><strong>第二步：计算机会成本。</strong></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>国家</th>
+<th style="text-align:right">生产1吨葡萄酒放弃的毛呢</th>
+<th style="text-align:right">生产1匹毛呢放弃的葡萄酒</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>葡萄牙</td>
+<td style="text-align:right"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>80</mn><mo>/</mo><mn>90</mn><mo>=</mo><mn>8</mn><mo>/</mo><mn>9</mn></mrow></math> 匹</td>
+<td style="text-align:right"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>90</mn><mo>/</mo><mn>80</mn><mo>=</mo><mn>9</mn><mo>/</mo><mn>8</mn></mrow></math> 吨</td>
+</tr>
+<tr>
+<td>英国</td>
+<td style="text-align:right"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>120</mn><mo>/</mo><mn>100</mn><mo>=</mo><mn>1.2</mn></mrow></math> 匹</td>
+<td style="text-align:right"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mo>/</mo><mn>120</mn><mo>=</mo><mn>5</mn><mo>/</mo><mn>6</mn></mrow></math> 吨</td>
+</tr>
+</tbody>
+</table></div>
+<p>葡萄牙生产葡萄酒的机会成本较低，英国生产毛呢的机会成本较低。因此葡萄牙专业生产葡萄酒，英国专业生产毛呢。</p>
+<p class="label"><strong>第三步：复算分工后产量。</strong></p>
+<p class="label">葡萄牙将170人年全部用于葡萄酒生产：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>170</mn></mrow><mrow><mn>80</mn></mrow></mfrac><mo>×</mo><mn>1000</mn><mo>=</mo><mn>2125</mn><mtext>吨</mtext></mrow></math></div>
+<p class="label">英国将220人年全部用于毛呢生产：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>220</mn></mrow><mrow><mn>100</mn></mrow></mfrac><mo>×</mo><mn>1000</mn><mo>=</mo><mn>2200</mn><mtext>匹</mtext></mrow></math></div>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>核对项目</th>
+<th style="text-align:right">07原表合计</th>
+<th style="text-align:right">独立复算值</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>分工前葡萄酒</td>
+<td style="text-align:right">2000吨</td>
+<td style="text-align:right">2000吨</td>
+<td>正确</td>
+</tr>
+<tr>
+<td>分工前毛呢</td>
+<td style="text-align:right">2000匹</td>
+<td style="text-align:right">2000匹</td>
+<td>正确</td>
+</tr>
+<tr>
+<td>分工后葡萄酒</td>
+<td style="text-align:right">2125吨</td>
+<td style="text-align:right">2125吨</td>
+<td>正确</td>
+</tr>
+<tr>
+<td>分工后毛呢</td>
+<td style="text-align:right">2200匹</td>
+<td style="text-align:right">2200匹</td>
+<td>正确</td>
+</tr>
+<tr>
+<td>葡萄酒增加量</td>
+<td style="text-align:right">125吨</td>
+<td style="text-align:right"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2125</mn><mo>−</mo><mn>2000</mn><mo>=</mo><mn>125</mn></mrow></math> 吨</td>
+<td>正确</td>
+</tr>
+<tr>
+<td>毛呢增加量</td>
+<td style="text-align:right">200匹</td>
+<td style="text-align:right"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2200</mn><mo>−</mo><mn>2000</mn><mo>=</mo><mn>200</mn></mrow></math> 匹</td>
+<td>正确</td>
+</tr>
+<tr>
+<td>总劳动量</td>
+<td style="text-align:right">390人年</td>
+<td style="text-align:right"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>170</mn><mo>+</mo><mn>220</mn><mo>=</mo><mn>390</mn></mrow></math> 人年</td>
+<td>不变</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>原图校勘</strong>　03 第50页把每千吨葡萄酒和每千匹布各记为 1 个单位。分工后的合计行有两处印误，复习时按分项复算。下表对照 07 第21页的实物单位。</p>
+<div class="scroller compact"><table>
+<thead>
+<tr>
+<th>产品</th>
+<th style="text-align:right">03原图错误合计</th>
+<th>独立复算</th>
+<th style="text-align:right">修正值</th>
+<th style="text-align:right">07核对值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>酒</td>
+<td style="text-align:right">2.375单位</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mn>80</mn><mo>+</mo><mn>90</mn><mo stretchy="false">)</mo><mo>/</mo><mn>80</mn></mrow></math></td>
+<td style="text-align:right">2.125单位</td>
+<td style="text-align:right">2125吨</td>
+</tr>
+<tr>
+<td>布</td>
+<td style="text-align:right">2.7单位</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mn>100</mn><mo>+</mo><mn>120</mn><mo stretchy="false">)</mo><mo>/</mo><mn>100</mn></mrow></math></td>
+<td style="text-align:right">2.2单位</td>
+<td style="text-align:right">2200匹</td>
+</tr>
+</tbody>
+</table></div>
+<h3>3. 交换比例与两国收益</h3>
+<p><span class="source">【课件·07第22页】</span>约翰·穆勒进一步研究了比较利益如何在贸易国之间分配。</p>
+<p>设1吨葡萄酒交换<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi></mrow></math>匹毛呢。</p>
+<ul>
+<li>葡萄牙自己生产1吨酒要放弃<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>/</mo><mn>9</mn></mrow></math>匹毛呢，因此出口1吨酒至少要换回<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>/</mo><mn>9</mn></mrow></math>匹毛呢。</li>
+<li>英国自己生产1吨酒要放弃1.2匹毛呢，因此进口1吨酒最多愿意支付1.2匹毛呢。</li>
+</ul>
+<p>两个端点各有一方与自己生产时无差别。只有在下列范围内，双方才都能严格获益。</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>8</mn></mrow><mrow><mn>9</mn></mrow></mfrac><mo>&lt;</mo><mi>p</mi><mo>&lt;</mo><mn>1.2</mn></mrow></math></div>
+<p><span class="type">【据此推论】</span>假设1吨葡萄酒交换1匹毛呢，两国交换1000吨葡萄酒和1000匹毛呢。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>国家</th>
+<th style="text-align:right">交换后葡萄酒</th>
+<th style="text-align:right">交换后毛呢</th>
+<th>相比分工前的收益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>葡萄牙</td>
+<td style="text-align:right">1125吨</td>
+<td style="text-align:right">1000匹</td>
+<td>多125吨葡萄酒</td>
+</tr>
+<tr>
+<td>英国</td>
+<td style="text-align:right">1000吨</td>
+<td style="text-align:right">1200匹</td>
+<td>多200匹毛呢</td>
+</tr>
+</tbody>
+</table></div>
+<p>这个例子采用 03 第50页的等量交换设定。交换比例越高，葡萄酒出口国葡萄牙越有利，反之英国越有利。具体交换比例取决于两国相互需求强度的对比。</p>
+<p class="memory"><strong>易错点</strong>　增加125吨葡萄酒和200匹毛呢是国际分工产生的总收益，不是未经交换就已经确定的两国各自收益。交换条件决定总收益怎样分配。</p>
+<h2>五、跨专题比较与考前速记</h2>
+<h3>1. 七位经济学家的核心贡献</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>人物</th>
+<th>核心问题</th>
+<th>理论贡献</th>
+<th>主要局限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>配第</td>
+<td>财富和价值从哪里来</td>
+<td>初步提出劳动价值论和剩余理论</td>
+<td>价值与物质财富、地租与利润尚未严格区分</td>
+</tr>
+<tr>
+<td>斯密</td>
+<td>财富怎样增长</td>
+<td>建立分工、交换、分配与积累的理论体系</td>
+<td>多种价值论和收入解释并存</td>
+</tr>
+<tr>
+<td>李嘉图</td>
+<td>财富如何在各阶级间分配</td>
+<td>发展劳动价值论、分配理论与比较优势理论</td>
+<td>对消费与社会福利问题重视不足</td>
+</tr>
+<tr>
+<td>布阿吉尔贝尔</td>
+<td>法国为何陷入贫困</td>
+<td>批判重商主义，提出自然秩序思想</td>
+<td>过分贬低货币作用</td>
+</tr>
+<tr>
+<td>魁奈</td>
+<td>社会剩余怎样产生和流转</td>
+<td>纯产品理论与社会再生产分析</td>
+<td>将纯产品来源限于农业</td>
+</tr>
+<tr>
+<td>杜尔哥</td>
+<td>剩余由谁创造、占有</td>
+<td>区分资本家与工人，深化阶级分析</td>
+<td>保留自然赐予说</td>
+</tr>
+<tr>
+<td>西斯蒙第</td>
+<td>财富增长是否带来幸福</td>
+<td>揭示消费不足、分配不公与危机的联系</td>
+<td>未充分考虑投资需求</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. 斯密理论的五组张力</h3>
+<p class="label"><strong>重点中的重点：</strong></p>
+<ol>
+<li><strong>人的行为</strong>　道德生活中的同情心与市场活动中的自利动机，需要区分适用场景。</li>
+<li><strong>价值决定</strong>　耗费劳动、支配劳动与三收入构成并存。</li>
+<li><strong>利润来源</strong>　劳动新增价值扣除工资后的余额，与资本的自然报酬并存。</li>
+<li><strong>生产劳动</strong>　是否为资本创造利润，与是否生产物质产品两种标准并存。</li>
+<li><strong>资本性质</strong>　资本既被理解为获取利润的生产关系，又被理解为预储的生产资财。</li>
+</ol>
+<h3>3. 全讲速记</h3>
+<ul>
+<li><strong>英国路线</strong>　配第发现劳动的共同性，斯密解释分工与财富增长，李嘉图深入研究价值和分配规律。</li>
+<li><strong>法国路线</strong>　布阿吉尔贝尔强调农业与自然秩序，魁奈解释纯产品和社会再生产，杜尔哥深化资本与劳动关系，西斯蒙第转向消费和人的福利。</li>
+<li><strong>贸易路线</strong>　斯密比较绝对成本，李嘉图比较机会成本，约翰·穆勒解释交换比例与利益分配。</li>
+</ul>
+<p class="memory"><strong>最终理解：古典经济学的历史贡献，是把财富研究从金银和流通推进到劳动与生产，它留下的根本问题，则是生产出来的财富如何分配、能否实现，以及财富增长能否真正改善人的生活。</strong></p>
+</article><article id="c"><header><div class="kicker">第 03 篇　　 / 　　课件 05、06、07</div><h1>古典学派的演变与第一次综合</h1><p class="lede">普遍过剩之争、德国经济学与约翰·穆勒的综合。</p></header><p><strong>现实难题</strong>　19世纪初，工业革命使社会财富迅速增长，但贫困、失业和经济危机却接连出现，古典经济学关于市场自动调节的理论受到挑战。<br/>
+<strong>理论回应</strong>　萨伊和李嘉图坚持市场协调机制，马尔萨斯和西斯蒙第揭示需求不足问题，德国经济学家探索国家发展道路，约翰·穆勒则试图综合各家学说。<br/>
+<strong>留下的问题</strong>　古典经济学能否统一解释价值、分配和经济危机，以及能否仅从生产方面解释经济现象，成为后来边际革命的重要理论背景。</p>
+<h2>一、资料范围与复习优先顺序</h2>
+<p>本册覆盖《古典经济学的演变》（05，共40页）、《德国古典政治经济学》（06，共24页）、《古典终结和综合》（07，共39页），并结合03、04相关原页进行跨章比较。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>优先顺序</th>
+<th>复习内容</th>
+<th>掌握要求</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>优先掌握</strong></td>
+<td>普遍过剩之争、李斯特、戈森两定律、约翰·穆勒第一次综合、相互需求论</td>
+<td>能独立解释机制、比较观点、完成计算</td>
+</tr>
+<tr>
+<td><strong>理解即可</strong></td>
+<td>马尔萨斯人口论、萨伊理论体系、杜能六圈、德国新旧历史学派、李嘉图学派解体</td>
+<td>能说明概念及其思想史意义</td>
+</tr>
+<tr>
+<td><strong>背景拓展</strong></td>
+<td>西尼尔、巴师夏、古诺、罗雪尔等</td>
+<td>识别人物、著作和代表观点</td>
+</tr>
+</tbody>
+</table></div>
+<p>排序依据是课件展开程度、理论之间的联系及其承前启后作用，不代表考试概率。</p>
+<p class="flow"><strong>本册主线</strong>　古典理论遭遇现实挑战 → 李嘉图学派解体 → 多种理论并存 → 约翰·穆勒进行第一次综合 → 古典经济学走向终结。</p>
+<hr/>
+<h2>二、古典经济学的演变：市场会不会普遍过剩</h2>
+<h3>1. 马尔萨斯：人口增长与有效需求不足</h3>
+<p class="label"><strong>通俗理解：人口增长可能超过粮食增长，而商品生产增长也可能超过有支付能力的需求。</strong></p>
+<p>马尔萨斯（1766—1834）于1798年发表《人口原理》，反对葛德文、孔多塞等人的社会改革思想。<span class="source">【05·第4–8页】</span></p>
+<p class="label"><strong>（1）人口理论</strong></p>
+<p class="label">以食物为人类所必需、两性间的性欲具有必然性为两项公理，提出：</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>增长方式</th>
+<th>数列</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>人口</td>
+<td>几何级数</td>
+<td>1、2、4、8、16、32</td>
+</tr>
+<tr>
+<td>生活资料</td>
+<td>算术级数</td>
+<td>1、2、3、4、5、6</td>
+</tr>
+</tbody>
+</table></div>
+<p class="flow">人口增长超过生活资料增长 → 工资下降、生活恶化 → 人口减少。</p>
+<p>据此，他将贫困主要归因于人口规律，反对英国济贫法，主张以贫民习艺所代替。</p>
+<p><strong>局限</strong>　将特定社会制度下的贫困自然化，忽视生产关系、收入分配和技术进步的作用。</p>
+<p><strong>（2）其他经济理论</strong><span class="source">【05·第9–11页】</span></p>
+<ul>
+<li><strong>财富论</strong>　财富是人们愿意占有的、必需、有用且合意的物质。</li>
+<li><strong>价值论</strong>　赞成斯密关于商品价值取决于其所能购买的劳动的观点，反对李嘉图的耗费劳动价值论。</li>
+<li><strong>利润论</strong>　反对利润与工资必然成反比，将利润解释为在流通中产生。</li>
+<li><strong>地租论</strong>　地租是产品总价格扣除工资和利润后的剩余，是土地肥力的报酬，地租增长意味着社会繁荣。</li>
+<li><strong>危机论</strong>　商品价值能否实现取决于有效需求，有效需求不足可能引起普遍过剩。</li>
+</ul>
+<p>注意：<strong>人口论解释贫困，危机论解释商品卖不出去，不能混为一谈。</strong></p>
+<h3>2. 萨伊：效用价值论与销售规律</h3>
+<p>萨伊（1767—1832）是法国经济自由主义经济学家，代表作《政治经济学概论》（1803）。<span class="source">【05·第13–22页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>理论</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>三分法</td>
+<td>政治经济学分为财富的生产、分配、消费</td>
+</tr>
+<tr>
+<td>效用价值论</td>
+<td>生产不是创造物质，而是创造效用、提供服务，效用是价值的基础</td>
+</tr>
+<tr>
+<td>三位一体公式</td>
+<td>土地—地租，资本—利息，劳动—工资</td>
+</tr>
+<tr>
+<td>企业家理论</td>
+<td>区分资本家提供资本的报酬与企业家管理劳动的报酬</td>
+</tr>
+<tr>
+<td>销售理论</td>
+<td>供给创造自己的需求，即萨伊定律</td>
+</tr>
+</tbody>
+</table></div>
+<p>萨伊认为，劳动、资本、土地共同创造效用，价值衡量效用，价格衡量价值，价格由供求决定。</p>
+<p><strong>局限</strong>　将要素提供服务与收入分配直接对应，掩盖了生产关系，销售理论则低估了购买力不能及时转化为现实需求的可能性。</p>
+<h3>3. 核心比较：用1825年英国危机理解四种理论</h3>
+<p><span class="type">【课件】</span>1825年英国爆发第一次生产过剩危机。<span class="source">【05·第25页】</span></p>
+<p><span class="type">【据此推论】</span>设英国纺织业、钢铁业等同时出现库存积压、工厂停工、工人失业。用四人的理论解释同一现象，可以得到以下不同结论。这是理论对照，并非四人针对该事件的实际评论。</p>
+<div class="scroller compact"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>萨伊</th>
+<th>李嘉图</th>
+<th>马尔萨斯</th>
+<th>西斯蒙第</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>普遍过剩</td>
+<td>否认</td>
+<td>否认</td>
+<td>承认可能性</td>
+<td>强调必然性</td>
+</tr>
+<tr>
+<td>理论起点</td>
+<td>生产创造购买力</td>
+<td>欲望无限、资本积累</td>
+<td>商品价值的实现</td>
+<td>生产与消费的矛盾</td>
+</tr>
+<tr>
+<td>核心机制</td>
+<td>一种商品构成购买其他商品的手段</td>
+<td>节约的收入转化为资本，雇佣生产性劳动者</td>
+<td>购买愿望与支付能力不足，商品价值不能实现</td>
+<td>劳动者收入受限，消费增长落后于生产增长</td>
+</tr>
+<tr>
+<td>对危机的理解</td>
+<td>个别部门供求失衡</td>
+<td>局部生产配置不当，不存在总体需求上限</td>
+<td>社会有效需求可能不足</td>
+<td>制度性矛盾使生产与消费经常失衡</td>
+</tr>
+</tbody>
+</table></div>
+<p>依据：<span class="source">【05·第11、21–22页】</span><span class="source">【03·第47页】</span><span class="source">【04·第31–32、34–36页】</span></p>
+<p class="label"><strong>第一组：萨伊与李嘉图为何否认普遍过剩？</strong></p>
+<ul>
+<li>萨伊：生产商品 → 取得收入和购买力 → 购买其他商品 → 供求总体协调。</li>
+<li>李嘉图：节约收入 → 转化为资本 → 雇佣劳动、扩大生产 → 形成新的需求。</li>
+</ul>
+<p>二人结论相同，但萨伊强调<strong>商品交换和销售规律</strong>，李嘉图强调<strong>欲望无限与资本积累</strong>。</p>
+<p class="label"><strong>第二组：马尔萨斯与西斯蒙第为何承认危机？</strong></p>
+<p class="label">马尔萨斯强调：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>有</mi><mi>效</mi><mi>需</mi><mi>求</mi><mo>=</mo><mi>购</mi><mi>买</mi><mi>愿</mi><mi>望</mi><mo>+</mo><mi>实</mi><mi>现</mi><mi>购</mi><mi>买</mi><mi>的</mi><mi>能</mi><mi>力</mi></mrow></math></div>
+<p>这里的加号表示两项条件必须同时具备。人们即使需要商品，没有支付能力也不能形成有效需求。</p>
+<p class="label">西斯蒙第则进一步指出：</p>
+<p class="flow">劳动者与生产资料分离 → 竞争加剧、群众收入受限 → 有支付能力的消费不足 → 生产超过消费能力 → 危机必然发生。</p>
+<p>其均衡条件是总供给等于总需求，但这里的总需求<strong>仅包括消费需求</strong>，忽略投资需求是其局限。</p>
+<p><strong>论述题结论</strong>　普遍过剩之争的实质，是市场能否自动实现社会总产品的价值。萨伊和李嘉图相信市场协调机制，马尔萨斯发现有效需求不足的可能性，西斯蒙第则从资本主义生产和分配制度出发，揭示生产扩张与群众消费能力受限之间的矛盾。</p>
+<hr/>
+<h2>三、李嘉图学派的解体与理论分化</h2>
+<h3>1. 李嘉图体系的两个理论矛盾</h3>
+<p><span class="source">【05·第23–29页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>矛盾</th>
+<th>难点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>资本与劳动交换同价值规律的矛盾</td>
+<td>如果工人出卖劳动，并按等量劳动交换，资本家的利润从何而来？</td>
+</tr>
+<tr>
+<td>等量资本获得等量利润同价值规律的矛盾</td>
+<td>不同部门等量资本使用的劳动量不同，为何竞争中仍能形成趋于相等的利润率？</td>
+</tr>
+</tbody>
+</table></div>
+<p>19世纪20年代，詹姆斯·穆勒、麦克库洛赫维护李嘉图，马尔萨斯、贝利、托伦斯等提出反对意见。</p>
+<p>詹姆斯·穆勒将资本与劳动交换解释为商品与商品的交换，麦克库洛赫为解释陈葡萄酒价格高于新葡萄酒，进一步认为自然力也在劳动并创造价值。</p>
+<p>这些解释未能从根本上解决矛盾，反而削弱了原有劳动价值论的一致性。</p>
+<h3>2. 学派解体后的三种动向</h3>
+<p>19世纪30年代以后，劳资矛盾和工人运动发展，部分经济学家转向论证利益和谐，另一些人开始发展数学分析。<span class="source">【05·第31–39页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>人物</th>
+<th>代表著作</th>
+<th>理论与评价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>西尼尔</td>
+<td>《政治经济学大纲》（1836）</td>
+<td>纯经济学、节欲论。劳动牺牲安逸，资本牺牲当前享乐，以节欲解释资本报酬</td>
+</tr>
+<tr>
+<td>巴师夏</td>
+<td>《经济诡辩》《经济和谐》</td>
+<td>服务价值论、利益和谐论，认为资本所得绝对量增加、相对量减少，劳动所得两者均增加</td>
+</tr>
+<tr>
+<td>古诺</td>
+<td>《财富理论的数学原理的研究》（1838）</td>
+<td>引入需求函数，研究需求弹性和双寡头竞争，推动经济学数学化</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><strong>速记：西尼尔讲节欲，巴师夏讲和谐，古诺讲数学。</strong></p>
+<hr/>
+<h2>四、德国古典政治经济学：区位、国民发展与边际思想</h2>
+<p>英国已经成为世界工厂时，德国仍面临政治割据和工业落后。德国经济学家因此更加重视民族经济、历史条件和国家作用，同时也出现了区位理论与边际分析的先驱。<span class="source">【06·第3、16页】</span></p>
+<h3>1. 杜能：农业区位论</h3>
+<p>杜能（1783—1850），代表作《孤立国》（1826），是农业区位理论创始人和边际学派先驱。<span class="source">【06·第4–9页】</span></p>
+<p class="label"><strong>核心问题：同样的土地，为什么距离城市不同，种植的东西也不同？</strong></p>
+<p>假设存在一个孤立国，平原均质、自然条件相同、劳动生产力相等，交通工具只有马车。</p>
+<p class="flow">距离城市越远 → 运输成本越高 → 农场实际取得的净售价越低 → 地租下降 → 适宜的耕作制度改变。</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" width="720" height="324" viewBox="0 0 720 324" role="img" aria-label="从市中心向外依次分布的六个农业区位带" style="display:block;width:100%;height:auto;max-width:720px;margin:auto"><rect width="720" height="324" fill="#faf8f3"/><g font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#1b3234"><circle cx="165" cy="162" r="150" fill="#ddecdf"/><circle cx="165" cy="162" r="126" fill="#c3dfd4"/><circle cx="165" cy="162" r="102" fill="#99c6b8"/><circle cx="165" cy="162" r="78" fill="#43887a"/><circle cx="165" cy="162" r="54" fill="#287064"/><circle cx="165" cy="162" r="30" fill="#14564e"/><circle cx="165" cy="162" r="7" fill="#faf8f3"/><circle cx="165" cy="162" r="5" fill="#b85830"/><path d="M148 162H100" stroke="#faf8f3" stroke-width="1.5" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><rect x="39" y="146" width="68" height="32" rx="7" fill="#faf8f3"/><text x="73" y="168" font-size="16" text-anchor="middle" font-weight="700" fill="#1b3234">市中心</text><text x="183" y="168" font-size="16" text-anchor="middle" font-weight="700" fill="#ffffff">1</text><circle cx="351" cy="42" r="15" fill="#14564e"/><text x="351" y="48" font-size="16" text-anchor="middle" font-weight="700" fill="#ffffff">1</text><text x="378" y="48" font-size="17" text-anchor="start" font-weight="700" fill="#1b3234">园艺和乳畜农业带</text><text x="536" y="48" font-size="16" text-anchor="start" font-weight="400" fill="#14564e">鲜奶、蔬菜</text><path d="M336 66H698" stroke="#d8dfd9" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><text x="207" y="168" font-size="16" text-anchor="middle" font-weight="700" fill="#ffffff">2</text><circle cx="351" cy="90" r="15" fill="#287064"/><text x="351" y="96" font-size="16" text-anchor="middle" font-weight="700" fill="#ffffff">2</text><text x="378" y="96" font-size="17" text-anchor="start" font-weight="700" fill="#1b3234">林业带</text><text x="536" y="96" font-size="16" text-anchor="start" font-weight="400" fill="#14564e">木材、燃料</text><path d="M336 114H698" stroke="#d8dfd9" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><text x="231" y="168" font-size="16" text-anchor="middle" font-weight="700" fill="#ffffff">3</text><circle cx="351" cy="138" r="15" fill="#43887a"/><text x="351" y="144" font-size="16" text-anchor="middle" font-weight="700" fill="#ffffff">3</text><text x="378" y="144" font-size="17" text-anchor="start" font-weight="700" fill="#1b3234">作物轮作带</text><text x="536" y="144" font-size="16" text-anchor="start" font-weight="400" fill="#14564e">裸麦、土豆等</text><path d="M336 162H698" stroke="#d8dfd9" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><text x="255" y="168" font-size="16" text-anchor="middle" font-weight="700" fill="#1b3234">4</text><circle cx="351" cy="186" r="15" fill="#99c6b8"/><text x="351" y="192" font-size="16" text-anchor="middle" font-weight="700" fill="#1b3234">4</text><text x="378" y="192" font-size="17" text-anchor="start" font-weight="700" fill="#1b3234">谷草轮作带</text><text x="536" y="192" font-size="16" text-anchor="start" font-weight="400" fill="#14564e">谷物、牧草与休闲地</text><path d="M336 210H698" stroke="#d8dfd9" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><text x="279" y="168" font-size="16" text-anchor="middle" font-weight="700" fill="#1b3234">5</text><circle cx="351" cy="234" r="15" fill="#c3dfd4"/><text x="351" y="240" font-size="16" text-anchor="middle" font-weight="700" fill="#1b3234">5</text><text x="378" y="240" font-size="17" text-anchor="start" font-weight="700" fill="#1b3234">三圃轮作带</text><text x="536" y="240" font-size="16" text-anchor="start" font-weight="400" fill="#14564e">燕麦、裸麦与休闲地</text><path d="M336 258H698" stroke="#d8dfd9" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><text x="303" y="168" font-size="16" text-anchor="middle" font-weight="700" fill="#1b3234">6</text><circle cx="351" cy="282" r="15" fill="#ddecdf"/><text x="351" y="288" font-size="16" text-anchor="middle" font-weight="700" fill="#1b3234">6</text><text x="378" y="288" font-size="17" text-anchor="start" font-weight="700" fill="#1b3234">粗放畜牧带</text><text x="536" y="288" font-size="16" text-anchor="start" font-weight="400" fill="#14564e">外缘为未耕荒野</text></g></svg><figcaption><strong>杜能的六圈模型</strong>从市中心向外读。圈宽只表示次序，不代表实际距离。</figcaption></figure>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>农业带</th>
+<th>区位选择的理解</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一圈</td>
+<td>园艺和乳畜农业带</td>
+<td>产品易腐，需要及时送达</td>
+</tr>
+<tr>
+<td>第二圈</td>
+<td>林业带</td>
+<td>木材笨重，运输成本高</td>
+</tr>
+<tr>
+<td>第三圈</td>
+<td>作物轮作带</td>
+<td>较集约的作物生产</td>
+</tr>
+<tr>
+<td>第四圈</td>
+<td>谷草轮作带</td>
+<td>谷物与牧草轮作</td>
+</tr>
+<tr>
+<td>第五圈</td>
+<td>三圃轮作带</td>
+<td>耕作相对粗放</td>
+</tr>
+<tr>
+<td>第六圈</td>
+<td>粗放畜牧带</td>
+<td>土地利用粗放，适宜远郊</td>
+</tr>
+</tbody>
+</table></div>
+<p class="memory">读图结论：在其他条件相同的情况下，<strong>运输成本差异决定农业区位，距城市越远，地租通常越低，经营趋于粗放。</strong></p>
+<p>六圈速记：<strong>园林作谷三牧。</strong></p>
+<p class="label">杜能还用最后增加的生产要素所带来的新增产品解释收入分配：</p>
+<ul>
+<li>工资取决于最后增加的劳动的生产力。</li>
+<li>利润或利息取决于最后投入资本的生产力。</li>
+<li>认识到资本生产力递减，并提出分享工资、义务教育及强制医疗、养老保险等主张。</li>
+</ul>
+<p>其局限在于模型假设高度理想化，未充分考虑现实中的交通网络和自然条件差异。</p>
+<h3>2. 德国历史学派：反对脱离历史的普遍规律</h3>
+<p><span class="source">【06·第10–12页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>旧历史学派</th>
+<th>新历史学派</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>时间</td>
+<td>19世纪40—70年代</td>
+<td>19世纪70年代至20世纪初</td>
+</tr>
+<tr>
+<td>代表</td>
+<td>李斯特、罗雪尔</td>
+<td>施密尔、瓦格纳、布伦塔诺</td>
+</tr>
+<tr>
+<td>主要主张</td>
+<td>历史归纳、国家主义、培植生产力、国家干预</td>
+<td>延续旧学派思想，进一步提出社会经济改良政策</td>
+</tr>
+<tr>
+<td>特征</td>
+<td>反对英法古典经济学的普遍主义</td>
+<td>又称“讲坛社会主义者”</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>贡献</strong>　强调经济发展的民族差异和历史条件，重视国家作用。</p>
+<p><strong>局限</strong>　过度排斥抽象演绎和理论概括，容易走向否认客观经济规律。</p>
+<h3>3. 李斯特：生产力理论与保护关税</h3>
+<p>李斯特（1789—1846），德国国民经济学创始人、历史学派先驱，代表作《政治经济学的国民体系》（1841）。<span class="source">【06·第14–19页】</span></p>
+<p class="label"><strong>通俗理解：一个国家不仅要关心今天拥有多少财富，更要关心明天能否持续创造财富。</strong></p>
+<p class="label"><strong>（1）生产力理论</strong></p>
+<p>财富是结果，生产力是创造财富的原因。国民生产力包括人的生产力、自然生产力、社会生产力和物的生产力。</p>
+<p>课件以养猪者和教育家作比较：养猪者直接提供物质产品，而教育家培养人才、提高未来生产能力，同样具有重要经济意义。</p>
+<p class="label"><strong>（2）经济发展五阶段</strong></p>
+<p class="flow">原始未开化状态 → 畜牧状态 → 农业状态 → 农工业状态 → 农、工、商业状态。</p>
+<p>李斯特认为，当时英国已经进入第五阶段，德国尚处于第四阶段。</p>
+<p class="label"><strong>（3）保护关税政策</strong></p>
+<p class="flow">工业落后 → 自由竞争难以抵御先进国家冲击 → 实行保护关税 → 培育民族工业 → 提高国际竞争能力 → 逐步具备自由竞争条件。</p>
+<p>李斯特并非永久反对自由贸易，而是主张根据国家发展阶段选择贸易政策。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较</th>
+<th>英国古典自由主义</th>
+<th>李斯特</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>研究视角</td>
+<td>世界经济与个人交换</td>
+<td>国民经济</td>
+</tr>
+<tr>
+<td>关注重点</td>
+<td>当前交换利益</td>
+<td>长期生产能力</td>
+</tr>
+<tr>
+<td>贸易政策</td>
+<td>自由贸易</td>
+<td>阶段性保护贸易</td>
+</tr>
+</tbody>
+</table></div>
+<p>其贡献是揭示落后国家工业化的特殊条件，局限是保护政策如果长期化，可能削弱竞争和效率。</p>
+<h3>4. 罗雪尔：历史方法的系统化</h3>
+<p>罗雪尔是课件所称的德国历史学派创始人，1843年出版《历史方法的国民经济学讲义大纲》，被称为历史学派宣言。<span class="source">【06·第20–23页】</span></p>
+<p>他将社会发展比作幼年、青年、成年、老年四个时期，另按生产要素的支配地位区分自然、劳动、资本占主导的三个阶段。</p>
+<p class="label"><strong>辨析：李斯特是先驱，罗雪尔是创始人，李斯特五阶段，罗雪尔四时期。</strong></p>
+<h3>5. 戈森：边际效用理论的先驱</h3>
+<p>戈森（1810—1858），代表作《人类交换规律与人类行为准则的发展》。<span class="source">【06·第24页】</span></p>
+<p class="label"><strong>第一定律：边际效用递减规律。</strong></p>
+<p>在其他条件不变时，连续消费某种商品，每增加一单位消费所带来的额外满足逐渐减少。课件还包括隔期重复消费时第一单位效用递减的情况。</p>
+<p>例如连续饮水，第一杯最解渴，以后每杯增加的满足越来越少。</p>
+<p class="label"><strong>第二定律：等边际原理，又称享乐均等定律。</strong></p>
+<p>消费者应将有限收入分配于各种商品，使最后一单位货币支出所获得的边际效用相等。</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mi>M</mi><msub><mi>U</mi><mn>1</mn></msub></mrow><mrow><msub><mi>P</mi><mn>1</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>M</mi><msub><mi>U</mi><mn>2</mn></msub></mrow><mrow><msub><mi>P</mi><mn>2</mn></msub></mrow></mfrac></mrow></math></div>
+<p>其中，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>M</mi><mi>U</mi></mrow></math> 表示边际效用，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi></mrow></math> 表示商品价格。</p>
+<p><span class="source">【据此推论·自拟计算例】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>商品</th>
+<th style="text-align:right">单价</th>
+<th style="text-align:right">当前边际效用</th>
+<th style="text-align:right">每元边际效用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>苹果</td>
+<td style="text-align:right">4元</td>
+<td style="text-align:right">20效用单位</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>面包</td>
+<td style="text-align:right">2元</td>
+<td style="text-align:right">16效用单位</td>
+<td style="text-align:right">8</td>
+</tr>
+</tbody>
+</table></div>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>20</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>=</mo><mn>5</mn><mo>&lt;</mo><mfrac><mrow><mn>16</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>8</mn></mrow></math></div>
+<p>此时每花1元购买面包获得的额外满足更大，消费者应减少苹果支出、增加面包支出。</p>
+<p class="label">假设调整后苹果和面包的边际效用分别为24和12，则：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>24</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>12</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>6</mn></mrow></math></div>
+<p>在预算用尽、商品可分且满足通常的边际效用递减条件下，消费者达到内部最优。</p>
+<p class="label"><strong>易错：相等的是每元边际效用，不是商品本身的边际效用。</strong></p>
+<hr/>
+<h2>五、约翰·穆勒：西方经济学思想史的第一次大综合</h2>
+<h3>1. 首先区分两位穆勒</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>詹姆斯·穆勒</th>
+<th>约翰·斯图亚特·穆勒</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生卒年</td>
+<td>1773—1836</td>
+<td>1806—1873</td>
+</tr>
+<tr>
+<td>关系</td>
+<td>父亲</td>
+<td>长子</td>
+</tr>
+<tr>
+<td>《政治经济学原理》</td>
+<td>1821年</td>
+<td>1848年</td>
+</tr>
+<tr>
+<td>思想地位</td>
+<td>李嘉图的追随者</td>
+<td>古典经济学的综合者</td>
+</tr>
+<tr>
+<td>主要贡献</td>
+<td>维护李嘉图体系、工资基金论</td>
+<td>综合价值、分配、贸易和社会改革理论</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="source">【05·第26–27页】</span><span class="source">【07·第4、35页】</span></p>
+<p class="label"><strong>速记：父亲维护李嘉图，儿子综合各学派，父亲1821，儿子1848。</strong></p>
+<h3>2. 综合的时代背景与研究方法</h3>
+<p>19世纪上半叶，自由竞争资本主义迅速发展，但经济危机和阶级矛盾日益突出。约翰·穆勒既接受古典自由主义，又受到社会主义和改良主义影响。</p>
+<p>1848年出版的《政治经济学原理》分为生产、分配、交换、社会进步对生产和分配的影响、政府的影响五编。<span class="source">【07·第4–10页】</span></p>
+<p>他提出“经济人”概念，将追求财富最大化的经济动机从复杂人性中抽象出来，同时承认收入和闲暇偏好的约束，研究方法上主张抽象演绎与经验归纳相结合。</p>
+<h3>3. 生产与分配：自然规律和社会制度的区分</h3>
+<p class="label"><strong>这是理解穆勒整个综合体系的钥匙。</strong></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>生产规律</th>
+<th>分配规律</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>决定财富怎样生产</td>
+<td>决定财富归谁所有</td>
+</tr>
+<tr>
+<td>被视为不依社会制度变化的自然规律</td>
+<td>取决于法律、习惯和社会制度</td>
+</tr>
+<tr>
+<td>受技术、资源和生产条件约束</td>
+<td>可以通过制度改革改变</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="source">【07·第9、15–18页】</span></p>
+<p>这一划分使穆勒能够在维护生产自由的同时，主张改变收入分配制度。但将生产规律与社会制度完全分开，也存在机械割裂的局限。</p>
+<p class="label"><strong>分配理论的四个方面：</strong></p>
+<ul>
+<li><strong>所有制</strong>　保护劳动成果和节欲积蓄形成的资本所有权，但土地不是个人创造的，土地私有权不具有同等神圣性。</li>
+<li><strong>工资</strong>　继承父亲的工资基金论，结合马尔萨斯人口理论，强调劳动供求和竞争。</li>
+<li><strong>利润</strong>　继承西尼尔节欲论，总利润分为利息、保险费、监督工资，分别对应忍欲、风险和管理劳动的报酬。</li>
+<li><strong>地租</strong>　继承李嘉图级差地租论，地租是较优土地收获超过最劣已耕土地收获的部分。</li>
+</ul>
+<p class="label">工资基金论可概括为：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>平</mi><mi>均</mi><mi>工</mi><mi>资</mi><mo>=</mo><mfrac><mrow><mi>工</mi><mi>资</mi><mi>基</mi><mi>金</mi><mi>总</mi><mi>额</mi></mrow><mrow><mi>劳</mi><mi>动</mi><mi>者</mi><mi>人</mi><mi>数</mi></mrow></mfrac></mrow></math></div>
+<p>短期工资基金既定时，劳动者人数增加会降低平均工资，长期则可通过资本积累和效率提高扩大基金。</p>
+<h3>4. 价值理论：三类商品、三种决定法则</h3>
+<p>穆勒认为，商品具有交换价值必须满足两个条件：<strong>具有效用、取得存在困难。</strong></p>
+<p>使用价值是效用，交换价值是一般购买力，价格是价值的货币表现。<span class="source">【07·第11–14页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>商品类型</th>
+<th>例子</th>
+<th>价值决定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数量绝对有限</td>
+<td>古画、稀有古币</td>
+<td>有效需求与供给量的比例</td>
+</tr>
+<tr>
+<td>供给可增加，单位成本不变</td>
+<td>棉织品、毛织品</td>
+<td>一般生产费用加通常利润</td>
+</tr>
+<tr>
+<td>供给可增加，单位成本递增</td>
+<td>农产品</td>
+<td>最不利生产条件下的生产费用</td>
+</tr>
+</tbody>
+</table></div>
+<p>市场价值受到供求和竞争影响，而不同商品的长期价值决定机制有所区别。</p>
+<p><strong>评价</strong>　将供求论和生产费用论结合起来，能够解释不同商品的价格差异，但缺乏统一的价值理论基础，具有折中主义特点。</p>
+<h3>5. 国际贸易：从比较优势到相互需求</h3>
+<p class="label"><strong>李嘉图解释为什么贸易能够获利，穆勒进一步解释贸易利益由谁获得。</strong></p>
+<p><span class="source">【03·第49页】</span><span class="source">【07·第19–22页】</span></p>
+<p><strong>分工方向与交换范围。</strong> 前一讲的英葡算例中，葡萄牙专产酒、英国专产毛呢。每吨酒的国内机会成本在葡萄牙是 8/9 匹毛呢，在英国是 1.2 匹毛呢。只有成交比例严格介于两者之间，双方才都比自行生产更有利。<span class="source">【07·第21–22页】</span></p>
+<p>约翰·穆勒还区分了贸易的直接利益与间接利益。直接利益是提高世界生产效率。间接利益包括市场扩大和分工深化，也包括增加各国之间的交往。<span class="source">【07·第19页】</span></p>
+<h4>相互需求如何决定实际交换比例和利益分配</h4>
+<p>穆勒提出<strong>相互需求论与国际需求方程式</strong>：国际商品价值取决于两国对彼此产品的需求，均衡时一国全部出口品的价值恰好支付其全部进口品。<span class="source">【07·第20页】</span></p>
+<p class="label"><span class="type">【据此推论】</span>假设双方交易量为1000吨酒，比较两种可能的交换条件：</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>交换比例</th>
+<th style="text-align:right">葡萄牙每吨酒获益</th>
+<th style="text-align:right">英国每吨酒获益</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1吨酒换1匹毛呢</td>
+<td style="text-align:right">约0.111匹毛呢</td>
+<td style="text-align:right">0.2匹毛呢</td>
+</tr>
+<tr>
+<td>1吨酒换1.1匹毛呢</td>
+<td style="text-align:right">约0.211匹毛呢</td>
+<td style="text-align:right">0.1匹毛呢</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label">其中：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>葡</mi><mi>萄</mi><mi>牙</mi><mi>单</mi><mi>位</mi><mi>获</mi><mi>益</mi><mo>=</mo><mi>交</mi><mi>换</mi><mi>比</mi><mi>例</mi><mo>−</mo><mfrac><mrow><mn>8</mn></mrow><mrow><mn>9</mn></mrow></mfrac></mrow></math></div>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>英</mi><mi>国</mi><mi>单</mi><mi>位</mi><mi>获</mi><mi>益</mi><mo>=</mo><mn>1.2</mn><mo>−</mo><mi>交</mi><mi>换</mi><mi>比</mi><mi>例</mi></mrow></math></div>
+<p class="flow">英国对葡萄酒的相对需求增强 → 愿意付出更多毛呢 → 葡萄酒交换比例提高 → 葡萄牙取得更多贸易利益。</p>
+<p>反之，葡萄牙对英国毛呢的相对需求增强，交换条件更有利于英国。</p>
+<p>课件还指出，其他条件不变时，一国进口需求价格弹性越大、出口供给价格弹性越小，其交换条件越有利。<span class="source">【07·第20页】</span></p>
+<p><strong>关键结论：比较成本决定交换区间，相互需求决定区间内的实际交换比例，实际交换比例决定贸易利益分配。</strong> 仅凭生产成本不能计算唯一的均衡交换比例。</p>
+<h3>6. 经济增长、静止状态与危机</h3>
+<p><span class="source">【07·第23–28页】</span></p>
+<p>穆勒认为，经济增长依赖人类支配自然能力的提高、人身财产安全的增强以及社会合作能力的发展。</p>
+<p>在土地报酬递减和人口规律作用下，经济发展的一般趋势是地租提高、工资逐步上升、利润下降，最终进入资本和人口停止增长的<strong>静止状态</strong>。</p>
+<p>不同于将静止状态单纯视为消极结果，穆勒认为它可以伴随分配改善、劳动时间缩短、闲暇增加和个人自由发展。</p>
+<p class="label"><strong>资本和人口停止增长，不等于技术、文化与道德停止进步。</strong></p>
+<p>在危机理论上，穆勒承认经济危机，但不接受马尔萨斯和西斯蒙第的需求不足解释，而强调利润预期、投机活动和信用波动。</p>
+<h3>7. 政府作用与社会改良主义</h3>
+<p>穆勒支持经济自由主义，但反对完全自由放任，主张政府适度干预。<span class="source">【07·第27、29–33页】</span></p>
+<p>他肯定大生产和私有财产制度的积极作用，同时认为现实中的分配制度不符合报酬与努力相称的公平原则。</p>
+<p class="label">主要改革措施：</p>
+<ol>
+<li>限制人口增长。</li>
+<li>改变工资制度，建立生产者协会和合作社。</li>
+<li>通过土地税实现地租社会化。</li>
+<li>限制遗产继承权。</li>
+</ol>
+<p>其思想实质是<strong>保留自由竞争和私有制度，通过渐进改革缓和分配矛盾</strong>，而非革命性地推翻现有制度。</p>
+<hr/>
+<h2>六、跨章总结：第一次大综合究竟综合了什么</h2>
+<p><span class="source">【07·第35–38页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>思想来源</th>
+<th>约翰·穆勒吸收的内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>斯密等古典经济学家</td>
+<td>劳动价值、生产费用、供求分析</td>
+</tr>
+<tr>
+<td>李嘉图</td>
+<td>土地报酬递减、级差地租、比较成本</td>
+</tr>
+<tr>
+<td>马尔萨斯</td>
+<td>人口规律</td>
+</tr>
+<tr>
+<td>詹姆斯·穆勒</td>
+<td>工资基金论</td>
+</tr>
+<tr>
+<td>萨伊</td>
+<td>效用思想、销售理论</td>
+</tr>
+<tr>
+<td>西尼尔、巴师夏</td>
+<td>节欲和利益和谐思想</td>
+</tr>
+<tr>
+<td>改良主义与空想社会主义</td>
+<td>分配改革、合作组织和社会改良</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><strong>可直接用于论述题的总结：</strong></p>
+<p>约翰·穆勒的《政治经济学原理》是19世纪上半叶西方经济思想的第一次大综合。他在生产理论上继承古典经济学的自然规律观，在分配理论上承认制度的可变性，在价值理论上综合生产费用论与供求论，在国际贸易理论上以相互需求论发展李嘉图的比较成本学说，在政策上将经济自由主义与社会改良主义相结合。</p>
+<p>其贡献在于承认资本主义社会的分配矛盾，关注劳动者处境，发展国际贸易理论，并为政府适度干预提供理论空间。其局限在于折中主义色彩明显，各理论之间缺乏完全统一的逻辑基础，综合多于创新。</p>
+<p>按照本课评价，<strong>约翰·穆勒承前启后，标志着古典经济学的终结，也为经济学研究重心从生产逐渐转向消费、流通和主观评价创造了条件。</strong></p>
+<hr/>
+<h2>七、考前易错点与速记</h2>
+<h3>1. 高频混淆概念辨析</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>易错点</th>
+<th>正确区分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>萨伊与李嘉图</td>
+<td>都否认普遍过剩，前者重销售规律，后者重资本积累</td>
+</tr>
+<tr>
+<td>马尔萨斯与西斯蒙第</td>
+<td>前者强调危机可能性，后者强调制度性必然性</td>
+</tr>
+<tr>
+<td>萨伊两个“三”</td>
+<td>三分法是生产、分配、消费，三位一体是要素与收入对应</td>
+</tr>
+<tr>
+<td>两位穆勒</td>
+<td>詹姆斯维护李嘉图，约翰进行第一次综合</td>
+</tr>
+<tr>
+<td>杜能与戈森</td>
+<td>杜能研究边际生产力，戈森研究边际效用</td>
+</tr>
+<tr>
+<td>李斯特与罗雪尔</td>
+<td>前者是历史学派先驱，后者是创始人</td>
+</tr>
+<tr>
+<td>戈森第二定律</td>
+<td>每元边际效用相等，而非边际效用相等</td>
+</tr>
+<tr>
+<td>李嘉图与约翰·穆勒</td>
+<td>比较优势解释利益产生，相互需求解释利益分配</td>
+</tr>
+<tr>
+<td>穆勒的静止状态</td>
+<td>资本和人口静止，不是社会全面停止进步</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. 一分钟串讲</h3>
+<p><strong>危机四人</strong>　萨伊供给，李嘉图积累，马尔萨斯需求不足，西斯蒙第制度矛盾。</p>
+<p><strong>德国四人</strong>　杜能论区位，李斯特护工业，罗雪尔讲历史，戈森论效用。</p>
+<p><strong>数字记忆</strong>　杜能六圈，李斯特五阶段，罗雪尔四时期，穆勒三类商品，戈森两定律。</p>
+<p><strong>穆勒五条主线</strong>　生产遵循自然，分配取决制度，价值分类决定，贸易相互需求，政府适度干预。</p>
+<p class="memory"><strong>全册一句话：从普遍过剩之争到古典体系解体，从德国国民经济学到边际思想萌芽，最终由约翰·穆勒完成第一次大综合，古典经济学走向终结。</strong></p>
+</article><article id="d"><header><div class="kicker">第 04 篇　　 / 　　课件 08、09</div><h1>从边际革命到马歇尔</h1><p class="lede">用五袋谷物理解边际效用，用一双鞋的价格理解消费者剩余。</p></header><p class="label"><strong>本讲主线：新古典学派的发端与成熟</strong></p>
+<p>19世纪后半叶，古典经济学虽然能够从生产成本解释商品价值，却未能充分解释消费者的需求、主观评价以及稀缺性对价格的影响。边际学派从最后一单位商品带来的满足出发解释价值，马歇尔则进一步将边际效用与生产成本统一到供求均衡理论中。由此留给后来者的问题是：个体经济主体追求自身利益最大化，能否实现整个社会资源的有效配置，又能否保证经济稳定运行？</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>资料范围</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>08课件，共46页</td>
+<td>新古典学派的发端——边际效用学派</td>
+</tr>
+<tr>
+<td>09课件，共32页</td>
+<td>新古典学派的成熟——马歇尔经济学说</td>
+</tr>
+</tbody>
+</table></div>
+<p>本册依据逐页稿整理，图示按照可读内容重构，未单独核验原始图片。课件原题统一收入全课问答分册。</p>
+<p class="label"><strong>复习层次</strong></p>
+<ul>
+<li><strong>优先掌握</strong>　边际革命、五袋谷物、三位奠基者、一般均衡与局部均衡、马歇尔供求理论及第二次综合。这些内容既涉及课件原题，也是理解现代微观经济学的基础。</li>
+<li><strong>理解即可</strong>　时差利息论、克拉克分配论、帕累托最优、准租及垄断理论。</li>
+<li><strong>背景拓展</strong>　人物经历、货币理论、经济波动与国际贸易思想。</li>
+</ul>
+<hr/>
+<h2>一、边际革命：经济学为什么从生产转向选择？</h2>
+<p><span class="source">【08·第2—8页】</span><span class="source">【09·第2—3页】</span></p>
+<h3>1. 什么是新古典经济学？</h3>
+<p>新古典经济学兴起于19世纪70年代。</p>
+<ul>
+<li><strong>广义</strong>　边际革命以后形成的英国剑桥学派、奥地利学派、洛桑学派、瑞典学派、美国学派等。</li>
+<li><strong>狭义</strong>　以马歇尔为代表的英国剑桥学派。</li>
+</ul>
+<p>古典经济学主要关心财富如何生产、积累和分配，新古典经济学进一步追问：<strong>资源有限而人的欲望多样，怎样选择才能获得最大的满足？</strong></p>
+<h3>2. 边际革命究竟革命在哪里？</h3>
+<p>所谓边际，就是在已有数量的基础上，再增加或减少一个单位所引起的变化。</p>
+<p>例如，已经吃了三个包子，再吃第四个包子获得的额外满足，就是第四个包子的边际效用。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>古典经济学</th>
+<th>新古典经济学</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>研究重心</td>
+<td>财富生产、积累和分配</td>
+<td>稀缺资源配置</td>
+</tr>
+<tr>
+<td>价值理论</td>
+<td>主要强调劳动、生产成本等客观因素</td>
+<td>强调主观效用和稀缺性</td>
+</tr>
+<tr>
+<td>分析对象</td>
+<td>社会阶级和生产过程</td>
+<td>消费者与厂商</td>
+</tr>
+<tr>
+<td>研究方法</td>
+<td>抽象分析、历史分析等</td>
+<td>边际分析、均衡分析、数学方法</td>
+</tr>
+<tr>
+<td>核心问题</td>
+<td>价值由什么决定</td>
+<td>怎样实现效用或利润最大化</td>
+</tr>
+</tbody>
+</table></div>
+<p>二者并非完全对立。新古典经济学继承了古典经济学关于经济自利、利益和谐、市场运行具有规律性以及限制政府干预等基本观点。</p>
+<p><span class="type">【课件】</span>边际主义能够迅速传播，还与经济学专业化、数学知识普及，以及当时不同社会群体对自由竞争和收入分配理论的需要有关。因此，边际革命既是理论和方法的革命，也具有政策上的意义。<span class="source">【08·第6—8页】</span></p>
+<h3>3. 边际革命的三位奠基者</h3>
+<p><span class="source">【08·第5—6、11、17、31页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>人物</th>
+<th>学派</th>
+<th>开山著作</th>
+<th>理论特色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>门格尔</td>
+<td>奥地利学派</td>
+<td>《国民经济学原理》，1871年</td>
+<td>主观价值、稀缺性、心理分析</td>
+</tr>
+<tr>
+<td>杰文斯</td>
+<td>英国边际学派</td>
+<td>《政治经济学理论》，1871年</td>
+<td>最后效用程度、数学分析</td>
+</tr>
+<tr>
+<td>瓦尔拉斯</td>
+<td>洛桑学派</td>
+<td>《纯粹经济学要义》</td>
+<td>数理分析、一般均衡</td>
+</tr>
+</tbody>
+</table></div>
+<p>三人基本独立地提出边际效用思想，并非先后师承。</p>
+<p><strong>年代辨析</strong>　瓦尔拉斯的著作在<span class="source">【08·第5页】</span>标为1873年，在<span class="source">【08·第31页】</span>标为1874—1877年。课件两处记载不同，整理时保留这一差异。</p>
+<hr/>
+<h2>二、从五袋谷物理解边际效用价值论</h2>
+<h3>1. 五袋谷物：为什么最不重要的用途反而决定价值？</h3>
+<p><span class="source">【08·第23—24页】</span></p>
+<p>假设一个人与外界隔绝，拥有五袋质量完全相同的谷物。他会按照需要的重要程度依次安排用途。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>谷物</th>
+<th>用途</th>
+<th style="text-align:right">边际效用</th>
+<th style="text-align:right">累计总效用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一袋</td>
+<td>维持一年生活</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>第二袋</td>
+<td>使生活更好些</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">18</td>
+</tr>
+<tr>
+<td>第三袋</td>
+<td>饲养家禽</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">24</td>
+</tr>
+<tr>
+<td>第四袋</td>
+<td>酿酒</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">28</td>
+</tr>
+<tr>
+<td>第五袋</td>
+<td>饲养鹦鹉</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">29</td>
+</tr>
+</tbody>
+</table></div>
+<p>前三列为课件原例，累计总效用为据此计算。</p>
+<p>假设现在丢失一袋谷物，无论实际丢失的是哪一袋，他都不会放弃维持生命的用途，而会重新安排剩余谷物，首先放弃饲养鹦鹉。</p>
+<p><span class="type">【据此推论】</span></p>
+<ul>
+<li>五袋谷物的总效用：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>29</mn></mrow></math>。</li>
+<li>平均效用：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>29</mn><mo>÷</mo><mn>5</mn><mo>=</mo><mn>5.8</mn></mrow></math>。</li>
+<li>损失一袋减少的效用：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>29</mn><mo>−</mo><mn>28</mn><mo>=</mo><mn>1</mn></mrow></math>。</li>
+</ul>
+<p>因此，在拥有五袋谷物时，任意一袋可相互替代的谷物，其主观价值由边际效用1决定，而不是10或5.8。</p>
+<p>如果只剩四袋，再损失一袋就必须放弃酿酒，此时边际效用上升到4。</p>
+<p class="label"><strong>机制图：</strong></p>
+<p class="flow">谷物数量增加<br/>
+→ 优先满足的迫切需要已经得到满足<br/>
+→ 新增谷物转向次要用途<br/>
+→ 边际效用递减<br/>
+→ 单位谷物的主观价值下降</p>
+<p class="memory"><strong>读图结论</strong>　物品越稀缺，失去一单位所牺牲的需要可能越重要，因而其边际价值越高。</p>
+<p>这也解释了水与钻石的价值悖论：水的总效用很高，但通常供应丰富，边际效用较低，钻石用途未必更重要，却因稀缺而具有较高的边际价值。</p>
+<h3>2. 杰文斯：交换为什么会停止？</h3>
+<p><span class="source">【08·第12—14页】</span></p>
+<p>杰文斯把效用理解为物品带来的快乐或避免的痛苦，把劳动造成的痛苦视为负效用。</p>
+<p>他认为，消费者通过调整购买组合，使最后一单位货币用于不同商品时获得的效用相等。</p>
+<p class="label">课件交换方程式可以整理为：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>M</mi><msub><mi>U</mi><mn>1</mn></msub><msub><mi>P</mi><mn>2</mn></msub><mo>=</mo><mi>M</mi><msub><mi>U</mi><mn>2</mn></msub><msub><mi>P</mi><mn>1</mn></msub></mrow></math></div>
+<p class="label">两边同时除以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>P</mi><mn>1</mn></msub><msub><mi>P</mi><mn>2</mn></msub></mrow></math>：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mi>M</mi><msub><mi>U</mi><mn>1</mn></msub></mrow><mrow><msub><mi>P</mi><mn>1</mn></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>M</mi><msub><mi>U</mi><mn>2</mn></msub></mrow><mrow><msub><mi>P</mi><mn>2</mn></msub></mrow></mfrac></mrow></math></div>
+<p>其中，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>M</mi><mi>U</mi></mrow></math> 为边际效用，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi></mrow></math> 为商品价格。</p>
+<p><span class="type">【据此推论】</span>如果最后一元钱买面包获得6单位效用，买牛奶只能获得3单位效用，消费者就应减少牛奶购买、增加面包购买。在边际效用递减的条件下，二者逐渐趋于相等。</p>
+<p class="label"><strong>核心不是不同商品的边际效用相等，而是每元支出获得的边际效用相等。</strong></p>
+<hr/>
+<h2>三、边际主义的不同发展方向</h2>
+<h3>1. 奥地利学派：从消费者心理解释价值</h3>
+<p><span class="source">【08·第15—28页】</span></p>
+<p>该学派又称边际心理学派，强调个人主观评价和抽象演绎法，反对以经济史研究完全代替经济理论研究。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>代表人物</th>
+<th>代表作</th>
+<th>理论贡献</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>门格尔</td>
+<td>《国民经济学原理》</td>
+<td>主观价值论、财货等级理论</td>
+</tr>
+<tr>
+<td>维塞尔</td>
+<td>《自然价值》《社会经济理论》</td>
+<td>价值归属论、机会成本思想</td>
+</tr>
+<tr>
+<td>庞巴维克</td>
+<td>《资本与资本利息》《资本实证论》</td>
+<td>时差利息论、资本理论</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><strong>第一，价值来自有用性与稀缺性的结合。</strong></p>
+<p>有用不一定有经济价值。只有当物品数量有限，以至于失去它会影响个人福利时，才形成相应的主观价值。</p>
+<p class="label"><strong>第二，生产资料的价值由消费品价值反向推导。</strong></p>
+<p><span class="source">【08·第25页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>财货等级</th>
+<th>课件案例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一级</td>
+<td>面包</td>
+</tr>
+<tr>
+<td>第二级</td>
+<td>面粉、烤炉、面包师劳动</td>
+</tr>
+<tr>
+<td>第三级</td>
+<td>小麦、磨粉设备</td>
+</tr>
+<tr>
+<td>第四级</td>
+<td>土地、农具、农民劳动</td>
+</tr>
+</tbody>
+</table></div>
+<p class="flow">生产过程：土地与劳动 → 小麦 → 面粉 → 面包。</p>
+<p class="flow">价值推导：面包的边际效用 → 面粉的价值 → 小麦的价值 → 土地等生产要素的价值。</p>
+<p class="memory"><strong>读图结论</strong>　生产过程从生产资料走向消费品，价值解释则从消费品反向追溯到生产资料。</p>
+<p class="label"><strong>第三，个人评价不同，如何形成统一的市场价格？</strong></p>
+<p><span class="source">【08·第26页】</span></p>
+<p><span class="source">【据此推论·数字示例】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>市场参与者</th>
+<th style="text-align:right">主观估价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>买者甲</td>
+<td style="text-align:right">最高愿付100元</td>
+</tr>
+<tr>
+<td>买者乙</td>
+<td style="text-align:right">最高愿付80元</td>
+</tr>
+<tr>
+<td>买者丙</td>
+<td style="text-align:right">最高愿付60元</td>
+</tr>
+<tr>
+<td>卖者甲</td>
+<td style="text-align:right">最低接受40元</td>
+</tr>
+<tr>
+<td>卖者乙</td>
+<td style="text-align:right">最低接受70元</td>
+</tr>
+<tr>
+<td>卖者丙</td>
+<td style="text-align:right">最低接受90元</td>
+</tr>
+</tbody>
+</table></div>
+<p>假设每人只交易一件商品。在70—80元之间，可以形成两笔交易：前两名买者愿意购买，前两名卖者愿意出售。</p>
+<p>例如价格为75元时，需求量和供给量均为2件。</p>
+<p>这说明市场价格不是个人主观评价的算术平均数，而是买卖双方竞争、边际交易者相互制约的结果。本例确定的是均衡价格区间，不是唯一价格。</p>
+<p class="label"><strong>第四，庞巴维克的时差利息论。</strong></p>
+<p><span class="source">【08·第27—28页】</span></p>
+<p>现在物品能够立即满足需要，未来物品只能在将来满足需要，因此人们通常对现在物品评价更高。</p>
+<p>例如，今天借出100元，一年后收回105元，5元差额体现了现在物品与未来物品之间的价值差异。</p>
+<p class="flow">现在物品评价较高 → 未来物品需要折价 → 形成时间价值差额 → 利息产生。</p>
+<h3>2. 洛桑学派：从个人选择走向整个市场</h3>
+<p><span class="source">【08·第29—38页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较项目</th>
+<th>瓦尔拉斯</th>
+<th>帕累托</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>代表作</td>
+<td>《纯粹经济学要义》</td>
+<td>《政治经济学讲义》《政治经济学教程》</td>
+</tr>
+<tr>
+<td>效用理论</td>
+<td>基数效用论</td>
+<td>序数效用论</td>
+</tr>
+<tr>
+<td>分析工具</td>
+<td>联立方程、数学分析</td>
+<td>无差异曲线</td>
+</tr>
+<tr>
+<td>核心贡献</td>
+<td>一般均衡理论</td>
+<td>帕累托最优</td>
+</tr>
+</tbody>
+</table></div>
+<p>基数效用论认为效用能够用数量表示，例如10、8、6，序数效用论只要求消费者能够判断哪种商品组合更好，不要求准确说出好多少。</p>
+<h3>3. 局部均衡、一般均衡与帕累托最优</h3>
+<p><span class="source">【08·第34—38页】</span><span class="source">【09·第15、21页】</span></p>
+<p>这三个概念分别回答不同的问题。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>概念</th>
+<th>代表人物</th>
+<th>核心问题</th>
+<th>分析特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>局部均衡</td>
+<td>马歇尔</td>
+<td>某种商品价格如何决定</td>
+<td>假定其他条件不变，研究单个市场</td>
+</tr>
+<tr>
+<td>一般均衡</td>
+<td>瓦尔拉斯</td>
+<td>所有市场如何同时达到均衡</td>
+<td>考虑各市场相互作用</td>
+</tr>
+<tr>
+<td>帕累托最优</td>
+<td>帕累托</td>
+<td>资源配置是否还能无损改善</td>
+<td>判断资源配置效率</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><strong>以小麦涨价为例：</strong></p>
+<ul>
+<li>局部均衡：只研究小麦价格上涨如何影响小麦供求。</li>
+<li>一般均衡：进一步研究小麦涨价如何影响面包、玉米、土地、劳动等市场，并考虑这些变化对小麦市场的反馈。</li>
+</ul>
+<p>瓦尔拉斯在完全竞争、经济主体追求利益最大化等假设下，认为存在一组使各市场供求同时相等的均衡价格。</p>
+<p><strong>帕累托最优的准确表述</strong>　如果不存在任何一种可行的资源重新配置方式，能够在不减少其他任何人福利的同时，提高至少一个人的福利，那么该配置就达到了帕累托最优。</p>
+<p><span class="type">【据此推论】</span>两个人分10个苹果，假设苹果不可再生产且双方都希望拥有更多苹果。即使一人拥有全部10个，另一人一个也没有，重新分配仍会损害前者的福利，因此也可能达到帕累托最优。</p>
+<p><strong>帕累托最优意味着配置有效率，不意味着分配公平。</strong> 一般均衡描述市场状态，帕累托最优评价配置效率，不能无条件画等号。</p>
+<h3>4. 美国边际学派：克拉克的边际生产力论</h3>
+<p><span class="source">【08·第39—44页】</span></p>
+<p>代表作：《财富的哲学》（1886）、《财富的分配》（1899）、《经济理论纲要》（1907）。</p>
+<p>克拉克把边际分析从消费领域推广到生产和分配领域，认为工资取决于劳动的边际生产力，利息取决于资本的边际生产力。</p>
+<p class="label"><span class="type">【据此推论】</span>假设资本数量不变，雇用4人生产40件产品，雇用5人生产46件产品，则第五名工人的边际产量为：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>M</mi><msub><mi>P</mi><mi>L</mi></msub><mo>=</mo><mn>46</mn><mo>−</mo><mn>40</mn><mo>=</mo><mn>6</mn><mtext>件</mtext></mrow></math></div>
+<p>如果产品每件10元，在完全竞争等条件下，劳动的边际产品价值为60元，这构成企业决定是否继续雇用劳动的重要依据。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较项目</th>
+<th>静态经济</th>
+<th>动态经济</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>技术、人口、资本等</td>
+<td>保持不变</td>
+<td>持续变化</td>
+</tr>
+<tr>
+<td>资本家收入</td>
+<td>利息</td>
+<td>利息</td>
+</tr>
+<tr>
+<td>企业家收入</td>
+<td>工资</td>
+<td>工资加利润</td>
+</tr>
+<tr>
+<td>纯利润</td>
+<td>竞争使其消失</td>
+<td>技术革新等产生暂时利润</td>
+</tr>
+</tbody>
+</table></div>
+<p>克拉克试图用生产贡献解释收入分配，但由此并不能直接证明现实分配必然公平，因为现实还存在市场势力、制度和资源占有差异。</p>
+<hr/>
+<h2>四、马歇尔：新古典经济学的成熟</h2>
+<p>古典经济学强调生产成本，边际学派强调消费者效用，双方都试图解释商品价值，却容易忽略另一方的作用。马歇尔认为，供给和需求如同剪刀的两片刀刃，共同决定价格。此后经济学需要进一步研究市场结构、资源配置效率以及个别市场均衡与整体经济运行之间的关系。</p>
+<h3>1. 马歇尔生平与著作纵向年表</h3>
+<p><span class="source">【09·第5—12、31页】</span></p>
+<p>阿尔弗雷德·马歇尔（1842—1924）是英国剑桥学派的创始人，也是新古典经济学成熟阶段的代表人物。</p>
+<div class="scroller compact"><table>
+<thead>
+<tr>
+<th>年份或阶段</th>
+<th>关键经历</th>
+<th>著作</th>
+<th>观点发生了什么变化</th>
+<th>证据页</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1842年</td>
+<td>出生于英国中产家庭</td>
+<td>—</td>
+<td>成长背景</td>
+<td>09·第6页</td>
+</tr>
+<tr>
+<td>1861—1865年</td>
+<td>剑桥大学学习数学，毕业后留校</td>
+<td>—</td>
+<td>形成数学分析基础</td>
+<td>09·第7页</td>
+</tr>
+<tr>
+<td>1868—1877年</td>
+<td>在剑桥讲授经济学、逻辑和哲学</td>
+<td>—</td>
+<td>研究重心转向经济学</td>
+<td>09·第7页</td>
+</tr>
+<tr>
+<td>1877—1882年</td>
+<td>任布里斯托尔大学教授、学院院长</td>
+<td>《工业经济学》（1879，与夫人合著）</td>
+<td>系统研究工业经济问题</td>
+<td>09·第7、9页</td>
+</tr>
+<tr>
+<td>1883—1884年</td>
+<td>在牛津讲授经济史</td>
+<td>—</td>
+<td>研究经济史</td>
+<td>09·第7页</td>
+</tr>
+<tr>
+<td>1885年</td>
+<td>任剑桥大学经济学教授</td>
+<td>—</td>
+<td>进入理论体系成熟阶段</td>
+<td>09·第7页</td>
+</tr>
+<tr>
+<td><strong>1890年</strong></td>
+<td>出版代表作</td>
+<td><strong>《经济学原理》</strong></td>
+<td>综合古典成本论与边际效用论</td>
+<td>09·第9—10页</td>
+</tr>
+<tr>
+<td>1891—1894年</td>
+<td>任皇家劳工委员会委员</td>
+<td>—</td>
+<td>参与现实劳工问题研究</td>
+<td>09·第7页</td>
+</tr>
+<tr>
+<td>1903年</td>
+<td>推动剑桥经济学专业独立</td>
+<td>—</td>
+<td>推动经济学学科化</td>
+<td>09·第11、31页</td>
+</tr>
+<tr>
+<td>1908年</td>
+<td>退休</td>
+<td>—</td>
+<td>结束主要教学生涯</td>
+<td>09·第7页</td>
+</tr>
+<tr>
+<td>1919年</td>
+<td>晚年研究</td>
+<td>《工业和贸易》</td>
+<td>深入研究工业组织与贸易</td>
+<td>09·第9页</td>
+</tr>
+<tr>
+<td>1923年</td>
+<td>晚年研究</td>
+<td>《货币、信用与商业》</td>
+<td>研究货币、信用与商业</td>
+<td>09·第9页</td>
+</tr>
+<tr>
+<td>1924—1926年</td>
+<td>逝世，学生凯恩斯整理文献</td>
+<td>《阿尔弗雷德·马歇尔官方文献集》</td>
+<td>学术遗产整理</td>
+<td>09·第6、9页</td>
+</tr>
+</tbody>
+</table></div>
+<p class="flow"><strong>记忆主线：数学训练 → 转向经济学 → 1890年完成理论综合 → 推动学科独立 → 晚年研究工业、货币和贸易。</strong></p>
+<h3>2. 研究对象和研究方法</h3>
+<p><span class="source">【09·第8、14—15页】</span></p>
+<p>马歇尔的思想受到约翰·穆勒、达尔文、斯宾塞以及德国哲学和历史学派等影响。</p>
+<p>他认为经济学不仅研究财富，也研究人的经济行为。人追求满足，同时避免牺牲。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>连续原理</td>
+<td>经济现象之间具有连续性，不存在绝对严格的界限</td>
+</tr>
+<tr>
+<td>边际增量分析</td>
+<td>通过增加或减少一个单位考察经济变量之间的关系</td>
+</tr>
+<tr>
+<td>局部静态均衡</td>
+<td>暂时固定其他条件，研究单个市场的供求关系</td>
+</tr>
+</tbody>
+</table></div>
+<hr/>
+<h2>五、马歇尔的需求理论：从边际效用到消费者剩余</h2>
+<h3>1. 需求曲线为什么向右下方倾斜？</h3>
+<p><span class="source">【09·第16—17页】</span></p>
+<p><strong>需求价格</strong>是消费者为购买一定数量商品所愿意支付的最高价格。</p>
+<p class="label">在收入、货币购买力和其他条件既定时：</p>
+<p class="flow">消费数量增加<br/>
+→ 边际效用递减<br/>
+→ 对新增商品愿意支付的价格下降<br/>
+→ 需求曲线向右下方倾斜。</p>
+<p>将不同消费者在同一价格下的需求量横向加总，就得到市场需求曲线。</p>
+<h3>2. 需求价格弹性及其推导</h3>
+<p><span class="source">【09·第17页】</span><span class="source">【课外补充·公式推导】</span></p>
+<p>价格下降会使需求量增加，但不同商品的增加幅度不同。需求价格弹性衡量的就是这种反应程度。</p>
+<p>设价格为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi></mrow></math>，需求量为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Q</mi></mrow></math>。</p>
+<p class="label">第一步，计算需求量和价格的相对变化：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mtext>需求量变化率</mtext><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>Q</mi></mrow><mrow><mi>Q</mi></mrow></mfrac></mrow></math></div>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mtext>价格变化率</mtext><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>P</mi></mrow><mrow><mi>P</mi></mrow></mfrac></mrow></math></div>
+<p class="label">第二步，将两个变化率相除。对于通常向下倾斜的需求曲线，取负号使弹性系数为正：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>E</mi><mi>d</mi></msub><mo>=</mo><mo>−</mo><mfrac><mrow><mi>Δ</mi><mi>Q</mi><mo>/</mo><mi>Q</mi></mrow><mrow><mi>Δ</mi><mi>P</mi><mo>/</mo><mi>P</mi></mrow></mfrac></mrow></math></div>
+<p class="label">第三步，整理并令价格变化趋于零，得到点弹性：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>E</mi><mi>d</mi></msub><mo>=</mo><mo>−</mo><mfrac><mrow><mi>d</mi><mi>Q</mi></mrow><mrow><mi>d</mi><mi>P</mi></mrow></mfrac><mo>·</mo><mfrac><mrow><mi>P</mi></mrow><mrow><mi>Q</mi></mrow></mfrac></mrow></math></div>
+<p class="label"><strong>数字例题</strong>　假设需求函数为：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Q</mi><mo>=</mo><mn>100</mn><mo>−</mo><mn>2</mn><mi>P</mi></mrow></math></div>
+<p class="label">当价格为30元时：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Q</mi><mo>=</mo><mn>100</mn><mo>−</mo><mn>2</mn><mo>×</mo><mn>30</mn><mo>=</mo><mn>40</mn><mtext>件</mtext></mrow></math></div>
+<p class="label">由于：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mi>d</mi><mi>Q</mi></mrow><mrow><mi>d</mi><mi>P</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mn>2</mn></mrow></math></div>
+<p class="label">所以：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>E</mi><mi>d</mi></msub><mo>=</mo><mo>−</mo><mo stretchy="false">(</mo><mo>−</mo><mn>2</mn><mo stretchy="false">)</mo><mo>×</mo><mfrac><mrow><mn>30</mn></mrow><mrow><mn>40</mn></mrow></mfrac><mo>=</mo><mn>1.5</mn></mrow></math></div>
+<p>经济含义：在该点附近，价格每下降1%，需求量约上升1.5%，属于富有弹性的需求。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>弹性系数</th>
+<th>类型</th>
+<th>降价对销售总收入的影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>E</mi><mi>d</mi></msub><mo>&gt;</mo><mn>1</mn></mrow></math></td>
+<td>富有弹性</td>
+<td>增加</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>E</mi><mi>d</mi></msub><mo>=</mo><mn>1</mn></mrow></math></td>
+<td>单位弹性</td>
+<td>局部一阶变化为零</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0</mn><mo>&lt;</mo><msub><mi>E</mi><mi>d</mi></msub><mo>&lt;</mo><mn>1</mn></mrow></math></td>
+<td>缺乏弹性</td>
+<td>减少</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>E</mi><mi>d</mi></msub><mo>=</mo><mn>0</mn></mrow></math></td>
+<td>完全无弹性</td>
+<td>减少</td>
+</tr>
+</tbody>
+</table></div>
+<p>为什么富有弹性时可以薄利多销？</p>
+<p class="label">设销售总收入为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>T</mi><mi>R</mi><mo>=</mo><mi>P</mi><mi>Q</mi></mrow></math>，则：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mi>d</mi><mi>T</mi><mi>R</mi></mrow><mrow><mi>d</mi><mi>P</mi></mrow></mfrac><mo>=</mo><mi>Q</mi><mo>+</mo><mi>P</mi><mfrac><mrow><mi>d</mi><mi>Q</mi></mrow><mrow><mi>d</mi><mi>P</mi></mrow></mfrac><mo>=</mo><mi>Q</mi><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><msub><mi>E</mi><mi>d</mi></msub><mo stretchy="false">)</mo></mrow></math></div>
+<p>当 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>E</mi><mi>d</mi></msub><mo>&gt;</mo><mn>1</mn></mrow></math> 时，价格与销售总收入反向变化，因此适当降价能够增加销售总收入，但不一定增加利润。</p>
+<p><span class="type">【课件】</span>影响需求弹性的因素包括替代品数量、必需程度、商品定义范围和调整时间。通常替代品越多、商品范围越窄、调整时间越长，需求越富有弹性。</p>
+<h3>3. 消费者剩余：课件225美元算例</h3>
+<p><span class="source">【09·第17—18页】</span></p>
+<p>消费者剩余是消费者愿意支付的最高总金额与实际支付总金额之间的差额。</p>
+<p class="label">课件以鞋的需求为例：</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>图形要素</th>
+<th style="text-align:right">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>需求曲线纵轴截距</td>
+<td style="text-align:right">60美元</td>
+</tr>
+<tr>
+<td>实际市场价格</td>
+<td style="text-align:right">30美元</td>
+</tr>
+<tr>
+<td>购买数量</td>
+<td style="text-align:right">15双</td>
+</tr>
+</tbody>
+</table></div>
+<figure><svg xmlns="http://www.w3.org/2000/svg" width="720" height="296" viewBox="0 0 720 296" role="img" aria-label="价格为30美元、需求量为15双时，消费者剩余为225美元" style="display:block;width:100%;height:auto;max-width:720px;margin:auto"><rect width="720" height="296" fill="#faf8f3"/><g font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#1b3234"><path d="M70 46L220 146H70Z" fill="#b9dbcb"/><path d="M70 37V246H402" stroke="#1b3234" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M65 38L70 27L75 38Z M401 241L412 246L401 251Z" fill="#1b3234"/><text x="70" y="21" font-size="16" text-anchor="middle" font-weight="400" fill="#1b3234">价格 P（美元）</text><text x="406" y="274" font-size="16" text-anchor="end" font-weight="400" fill="#1b3234">数量 Q（双）</text><text x="57" y="267" font-size="16" text-anchor="middle" font-weight="400" fill="#1b3234">0</text><path d="M220 146V246" stroke="#1b3234" stroke-width="1.5" fill="none" stroke-dasharray="5 5" stroke-linejoin="round"/><path d="M70 46L370 246" stroke="#14564e" stroke-width="3.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M70 146H390" stroke="#b85830" stroke-width="2.5" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><circle cx="220" cy="146" r="5" fill="#b85830"/><text x="56" y="52" font-size="17" text-anchor="end" font-weight="400" fill="#1b3234">60</text><text x="56" y="152" font-size="17" text-anchor="end" font-weight="700" fill="#b85830">30</text><text x="220" y="269" font-size="17" text-anchor="middle" font-weight="400" fill="#1b3234">15</text><text x="120" y="122" font-size="19" text-anchor="middle" font-weight="700" fill="#14564e">$225</text><text x="312" y="135" font-size="16" text-anchor="middle" font-weight="400" fill="#b85830">市场价格</text><text x="355" y="213" font-size="16" text-anchor="middle" font-weight="400" fill="#14564e">需求 D</text><rect x="432" y="29" width="269" height="237" rx="7" fill="#edf1eb"/><text x="452" y="63" font-size="17" text-anchor="start" font-weight="700" fill="#14564e">需求曲线</text><text x="452" y="93" font-size="19" text-anchor="start" font-weight="400" fill="#1b3234">P = 60 − 2Q</text><path d="M452 111H681" stroke="#cbd8d1" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><text x="452" y="142" font-size="17" text-anchor="start" font-weight="700" fill="#14564e">消费者剩余</text><text x="452" y="173" font-size="16" text-anchor="start" font-weight="400" fill="#1b3234">底为 15 双，高为 30 美元</text><text x="452" y="203" font-size="18" text-anchor="start" font-weight="400" fill="#1b3234">½ × 15 × (60 − 30)</text><text x="452" y="240" font-size="21" text-anchor="start" font-weight="700" fill="#b85830">= 225 美元</text></g></svg><figcaption><strong>鞋的消费者剩余</strong>需求曲线为直线。在单价 30 美元时，15 双鞋对应的三角形面积是 225 美元。</figcaption></figure>
+<p>消费者剩余对应图中浅绿色三角形的面积。</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mi>S</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>×</mo><mtext>底</mtext><mo>×</mo><mtext>高</mtext></mrow></math></div>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mi>S</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>×</mo><mn>15</mn><mo>×</mo><mo stretchy="false">(</mo><mn>60</mn><mo>−</mo><mn>30</mn><mo stretchy="false">)</mo><mo>=</mo><mn>225</mn><mtext>美元</mtext></mrow></math></div>
+<p class="label">进一步计算：</p>
+<ul>
+<li>实际支出：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mo>×</mo><mn>15</mn><mo>=</mo><mn>450</mn></mrow></math>美元。</li>
+<li>最高愿付总额：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>450</mn><mo>+</mo><mn>225</mn><mo>=</mo><mn>675</mn></mrow></math>美元。</li>
+<li>消费者剩余：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>675</mn><mo>−</mo><mn>450</mn><mo>=</mo><mn>225</mn></mrow></math>美元。</li>
+</ul>
+<p class="memory"><strong>读图结论</strong>　消费者剩余是需求曲线以下、实际价格线以上的面积。三角形的高是60减30，而不是60，因为消费者已经实际支付了每双30美元。</p>
+<hr/>
+<h2>六、供给与均衡价格：马歇尔理论的核心</h2>
+<h3>1. 供给理论</h3>
+<p><span class="source">【09·第19—20页】</span></p>
+<p>供给价格是生产者愿意提供一定数量商品所接受的最低价格，主要取决于边际生产费用。</p>
+<p>马歇尔提出四种生产要素：<strong>土地、劳动、资本、工业组织。</strong></p>
+<p>工业组织包括分工、机器改良、产业集中、大规模生产和企业管理。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>概念</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>内部经济</td>
+<td>企业自身扩大规模、改进管理带来的成本节约</td>
+</tr>
+<tr>
+<td>外部经济</td>
+<td>整个行业发展、产业集聚等给企业带来的成本节约</td>
+</tr>
+<tr>
+<td>规模报酬递增</td>
+<td>全部投入同比例增加，产出增加比例更大</td>
+</tr>
+<tr>
+<td>规模报酬不变</td>
+<td>投入与产出同比例增加</td>
+</tr>
+<tr>
+<td>规模报酬递减</td>
+<td>产出增加比例小于投入增加比例</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><span class="type">【课外补充】</span>供给弹性为：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>E</mi><mi>s</mi></msub><mo>=</mo><mfrac><mrow><mi>d</mi><msub><mi>Q</mi><mi>s</mi></msub></mrow><mrow><mi>d</mi><mi>P</mi></mrow></mfrac><mo>·</mo><mfrac><mrow><mi>P</mi></mrow><mrow><msub><mi>Q</mi><mi>s</mi></msub></mrow></mfrac></mrow></math></div>
+<p>生产周期越短、闲置生产能力越多，供给通常越容易对价格变化作出反应。</p>
+<h3>2. 供求如何共同决定价格？</h3>
+<p><span class="source">【09·第21页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>需求方面</th>
+<th>供给方面</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>消费者主观需要</td>
+<td>厂商生产条件</td>
+</tr>
+<tr>
+<td>边际效用</td>
+<td>边际生产费用</td>
+</tr>
+<tr>
+<td>最高愿付价格</td>
+<td>最低愿受价格</td>
+</tr>
+<tr>
+<td>形成需求曲线</td>
+<td>形成供给曲线</td>
+</tr>
+</tbody>
+</table></div>
+<p>两条曲线相交，形成均衡价格与均衡数量。</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 278" style="display:block;width:100%;height:auto"><g font-family="Microsoft YaHei" fill="#1b3234" font-size="17"><path d="M72 43V232H385" fill="none" stroke="#233733" stroke-width="2"/><path d="M92 57L352 217" stroke="#14564e" stroke-width="3"/><path d="M92 217L352 57" stroke="#b85830" stroke-width="3"/><path d="M72 137H222V232" stroke="#78918a" stroke-dasharray="6 4" fill="none"/><circle cx="222" cy="137" r="5" fill="#233733"/><text x="35" y="32">价格 P</text><text x="40" y="142">P*</text><text x="211" y="256">Q*</text><text x="320" y="256">数量 Q</text><text x="235" y="128">E</text><text x="90" y="50">D</text><text x="350" y="49">S</text><text x="414" y="72">需求 D 与供给 S</text><text x="414" y="109">在 E 点，需求量等于供给量。</text><text x="414" y="159">高于均衡价格时出现剩余。</text><text x="414" y="196">低于均衡价格时出现短缺。</text></g></svg><figcaption><strong>市场均衡</strong>需求曲线与供给曲线的交点同时给出均衡价格和交易量。</figcaption></figure>
+<p class="label">均衡条件：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>Q</mi><mi>d</mi></msub><mo stretchy="false">(</mo><msup><mi>P</mi><mo>*</mo></msup><mo stretchy="false">)</mo><mo>=</mo><msub><mi>Q</mi><mi>s</mi></msub><mo stretchy="false">(</mo><msup><mi>P</mi><mo>*</mo></msup><mo stretchy="false">)</mo></mrow></math></div>
+<p class="memory"><strong>读图结论</strong>　横轴是数量，纵轴是价格。均衡点E表示供求相等，在通常的竞争市场中，价格高于均衡价格会出现供过于求，价格低于均衡价格会出现供不应求。</p>
+<p>马歇尔用剪刀作比喻：争论价值究竟由效用还是成本决定，就像争论剪刀究竟是哪一片刀刃剪断纸一样。</p>
+<h3>3. 四个时期的均衡价格</h3>
+<p><span class="source">【09·第21页】</span></p>
+<p class="label"><strong>时间因素是马歇尔调和古典成本论与边际效用论的关键。</strong></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>时期</th>
+<th>生产条件</th>
+<th>供给调整能力</th>
+<th>价格决定特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>暂时均衡</td>
+<td>商品存量已经确定</td>
+<td>供给量固定，供给曲线垂直</td>
+<td>需求影响最大</td>
+</tr>
+<tr>
+<td>短期均衡</td>
+<td>设备、技术、组织固定</td>
+<td>可增加工人、工时和设备利用率</td>
+<td>供给有限调整</td>
+</tr>
+<tr>
+<td>长期均衡</td>
+<td>生产规模、设备等均可调整</td>
+<td>可扩大生产或进入、退出行业</td>
+<td>生产成本影响增强</td>
+</tr>
+<tr>
+<td>长久运动中的均衡</td>
+<td>人口、知识、资本等持续变化</td>
+<td>生产条件本身发生变化</td>
+<td>动态分析，供给起主导作用</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><strong>以鲜鱼需求突然增加为例：</strong></p>
+<ul>
+<li><strong>暂时</strong>　今天捕获的鱼已经固定，需求增加主要表现为涨价。</li>
+<li><strong>短期</strong>　渔民延长作业时间，增加捕捞量，缓解涨价压力。</li>
+<li><strong>长期</strong>　企业购买新渔船，更多渔民进入行业，供给充分调整。</li>
+<li><strong>长久运动</strong>　捕捞技术、养殖方式、人口和资本规模持续变化，原有供求条件发生改变。</li>
+</ul>
+<p class="memory"><strong>读图结论</strong>　时间越短，供给越难调整，需求对价格的作用越突出，时间越长，生产条件和成本的作用越充分。</p>
+<p>注意，长期并不意味着需求完全不起作用，暂时均衡也不意味着生产成本毫无意义。</p>
+<hr/>
+<h2>七、马歇尔的收入分配理论</h2>
+<p><span class="source">【09·第24—27页】</span></p>
+<p>马歇尔把收入分配看成生产要素价格的决定问题，将商品市场的供求理论推广到要素市场。</p>
+<h3>1. 要素报酬如何形成？</h3>
+<p>企业家根据替代原理，在能够生产相同产品的条件下，用相对便宜的要素替代昂贵要素。</p>
+<p class="label"><strong>要素价格形成机制：</strong></p>
+<ul>
+<li>需求方面：要素边际生产力、产品价格、要素之间的替代关系 → 要素需求。</li>
+<li>供给方面：要素存量、形成成本、投入生产的意愿 → 要素供给。</li>
+<li>两方面汇合 → 要素供求均衡 → 工资、利息、地租等收入。</li>
+</ul>
+<p class="memory"><strong>读图结论</strong>　边际生产力主要解释生产要素的需求，实际报酬还必须结合要素供给才能确定。</p>
+<h3>2. 各种收入的具体解释</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>收入形式</th>
+<th>对应要素</th>
+<th>马歇尔的解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工资</td>
+<td>劳动</td>
+<td>劳动供求决定工资率，重视维持劳动效率所需的费用</td>
+</tr>
+<tr>
+<td>利息</td>
+<td>资本</td>
+<td>资本供求决定，纯利息是使用资本的代价</td>
+</tr>
+<tr>
+<td>地租</td>
+<td>土地</td>
+<td>基本继承级差地租理论</td>
+</tr>
+<tr>
+<td>准租</td>
+<td>短期固定的生产要素</td>
+<td>短期内供给难以增加而取得的报酬</td>
+</tr>
+<tr>
+<td>正常利润</td>
+<td>企业家组织经营</td>
+<td>管理、组织生产和承担风险的报酬</td>
+</tr>
+<tr>
+<td>超额利润</td>
+<td>企业家特殊能力</td>
+<td>特有天赋等带来的额外收入</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>准租举例</strong>　某地突然需要大量大型起重机，但短期内设备数量固定，原有设备所有者可以获得较高收入。长期中更多起重机进入市场，这部分额外收益可能消失。</p>
+<p>因此，准租类似地租，但对应的是<strong>短期固定、长期可变</strong>的生产要素。</p>
+<p><span class="type">【课件】</span>短期中，产品价格影响要素收入，长期中，要素收入通过生产成本影响产品价格。<span class="source">【09·第26页】</span></p>
+<h3>3. 克拉克与马歇尔分配理论的区别</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较</th>
+<th>克拉克</th>
+<th>马歇尔</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>理论核心</td>
+<td>边际生产力</td>
+<td>要素供求均衡</td>
+</tr>
+<tr>
+<td>工资决定</td>
+<td>劳动的最后生产力</td>
+<td>劳动需求与劳动供给</td>
+</tr>
+<tr>
+<td>利息决定</td>
+<td>资本的最后生产力</td>
+<td>资本需求与资本供给</td>
+</tr>
+<tr>
+<td>主要特点</td>
+<td>强调生产贡献</td>
+<td>综合生产贡献和供给成本</td>
+</tr>
+</tbody>
+</table></div>
+<p>一句话概括：<strong>克拉克突出生产要素创造了多少，马歇尔进一步考虑生产要素能够提供多少、以什么代价提供。</strong></p>
+<hr/>
+<h2>八、其他经济思想与第二次大综合</h2>
+<h3>1. 其他经济观点</h3>
+<p><span class="source">【09·第22—23、28—30页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>理论</th>
+<th>核心观点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>垄断理论</td>
+<td>垄断者追求最大纯收入，不一定追求最高价格，垄断与竞争可以并存</td>
+</tr>
+<tr>
+<td>货币理论</td>
+<td>货币价值取决于供求，主张管理通货、稳定物价指数</td>
+</tr>
+<tr>
+<td>经济波动</td>
+<td>企业破产是危机的直接原因，缺乏坚实基础的信用是深层原因</td>
+</tr>
+<tr>
+<td>国际贸易</td>
+<td>继承比较成本说，利用相互需求及其弹性解释国际交换比例，赞成自由贸易</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label">国际贸易理论可以沿以下线索理解：</p>
+<p class="flow">斯密的绝对优势<br/>
+→ 李嘉图的比较优势<br/>
+→ 约翰·穆勒的相互需求<br/>
+→ 马歇尔的交换曲线。</p>
+<p>马歇尔以两国商品数量分别作为横纵轴，两国交换曲线的交点表示双方愿意接受的均衡交换比例。<span class="source">【09·第30页】</span></p>
+<p class="memory"><strong>读图结论</strong>　比较优势说明为什么能够从贸易中获利，相互需求和交换曲线进一步解释贸易利益如何在两国之间分配。</p>
+<h3>2. 马歇尔为什么被称为第二次大综合？</h3>
+<p><span class="source">【08·第4页】</span><span class="source">【09·第10、21、31页】</span></p>
+<p>马歇尔没有利用边际效用论完全否定古典经济学，而是在约翰·穆勒体系基础上吸收边际分析，把原本相互对立的解释纳入统一框架。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>综合维度</th>
+<th>古典经济学的遗产</th>
+<th>边际学派的新贡献</th>
+<th>马歇尔的综合</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>价值论</td>
+<td>生产成本</td>
+<td>主观效用</td>
+<td>供求共同决定价值</td>
+</tr>
+<tr>
+<td>价格论</td>
+<td>强调供给</td>
+<td>强调需求</td>
+<td>均衡价格理论</td>
+</tr>
+<tr>
+<td>方法论</td>
+<td>传统经济分析</td>
+<td>边际增量分析</td>
+<td>局部均衡分析</td>
+</tr>
+<tr>
+<td>时间因素</td>
+<td>长期生产成本</td>
+<td>即期主观评价</td>
+<td>四个时期的均衡</td>
+</tr>
+<tr>
+<td>分配论</td>
+<td>要素成本</td>
+<td>边际生产力</td>
+<td>要素供求均衡</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="type">【据此推论】</span>按照本课程的综合脉络，约翰·穆勒完成古典政治经济学的第一次大综合，马歇尔则完成古典经济学与边际主义的第二次大综合。</p>
+<p class="label">其历史贡献主要有三点：</p>
+<ol>
+<li><strong>理论上</strong>，将消费、生产、交换和分配纳入供求均衡体系，奠定现代微观经济学的重要基础。</li>
+<li><strong>方法上</strong>，通过边际分析、局部均衡和时间划分，使经济理论能够分别研究不同市场问题。</li>
+<li><strong>学科建设上</strong>，推动经济学独立发展，为福利经济学、消费理论和厂商理论的进一步发展创造条件。</li>
+</ol>
+<p>其局限在于，局部均衡为了便于分析而暂时忽略其他市场的反馈，以个体最优化和市场均衡为核心的体系，也不能直接解释整个经济中的持续失业和严重萧条。</p>
+<hr/>
+<h2>九、易错点与考前速记</h2>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>易错点</th>
+<th>正确理解</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>边际革命就是使用数学</td>
+<td>不仅是数学方法变化，还包括价值理论、研究对象和政策思想的变化</td>
+</tr>
+<tr>
+<td>五袋谷物的单位价值是10</td>
+<td>边际效用为1，10是第一袋满足的最迫切需要</td>
+</tr>
+<tr>
+<td>总效用下降才叫边际效用递减</td>
+<td>边际效用递减时，总效用仍可能增加</td>
+</tr>
+<tr>
+<td>边际效用相等实现消费均衡</td>
+<td>准确说是每元支出的边际效用相等</td>
+</tr>
+<tr>
+<td>一般均衡等于帕累托最优</td>
+<td>前者研究市场同时均衡，后者评价配置效率</td>
+</tr>
+<tr>
+<td>帕累托最优就是收入公平</td>
+<td>有效率的配置也可能极不公平</td>
+</tr>
+<tr>
+<td>帕累托最优等于帕累托规律</td>
+<td>后者是关于收入分配的统计规律</td>
+</tr>
+<tr>
+<td>克拉克认为企业家没有收入</td>
+<td>静态经济中没有纯利润，但仍可获得管理工资</td>
+</tr>
+<tr>
+<td>需求曲线斜率等于弹性</td>
+<td>弹性还取决于价格与数量之比</td>
+</tr>
+<tr>
+<td>消费者剩余是450美元</td>
+<td>450美元是实际支出，消费者剩余为225美元</td>
+</tr>
+<tr>
+<td>暂时均衡就是短期均衡</td>
+<td>暂时供给量完全固定，短期已经可以部分调整</td>
+</tr>
+<tr>
+<td>长期均衡就是长久运动</td>
+<td>长久运动还包括知识、人口、资本等动态变化</td>
+</tr>
+<tr>
+<td>准租是永久性地租</td>
+<td>准租对应短期固定、长期可变的生产要素</td>
+</tr>
+<tr>
+<td>工资铁律由马歇尔命名</td>
+<td>课件指出这一名称来自拉萨尔</td>
+</tr>
+</tbody>
+</table></div>
+<h3>全讲复述框架</h3>
+<p class="label"><strong>一场革命、三位奠基者、四条发展路线、一个综合体系。</strong></p>
+<ul>
+<li><strong>一场革命</strong>　从客观成本转向主观效用，从财富生产扩展到资源配置。</li>
+<li><strong>三位奠基者</strong>　门格尔重心理，杰文斯重数学，瓦尔拉斯重一般均衡。</li>
+<li><strong>四条路线</strong>　英国研究效用与交换，奥地利研究主观价值和时间价值，洛桑研究一般均衡与福利，美国研究边际生产力与分配。</li>
+<li><strong>一个综合体系</strong>　马歇尔以供求均衡为中心，以边际分析为方法，以时间因素为纽带，统一消费、生产、价格和分配理论。</li>
+</ul>
+<p class="memory"><strong>最终记忆句：边际革命解释了需求背后的主观选择，马歇尔则把需求背后的效用与供给背后的成本结合起来，完成了新古典经济学的理论综合。</strong></p>
+</article><article id="e"><header><div class="kicker">第 05 篇　　 / 　　课件 11、13、14</div><h1>凯恩斯革命与宏观经济学之争</h1><p class="lede">危机从何而来？比较不同经济学派对失业、通胀和政策的解释。</p></header><p>20世纪的经济学面临一个越来越难以回避的问题：如果市场能够自动实现均衡，为什么资本主义经济还会出现长期萧条、大规模失业，甚至失业与通货膨胀并存？</p>
+<p>哈耶克从货币信用扩张造成的生产结构扭曲解释危机，凯恩斯则从有效需求不足解释非自愿失业，进而为国家干预经济提供理论依据。</p>
+<p>凯恩斯革命之后，经济学家围绕市场能否自动恢复充分就业、货币能否影响实际经济、政府干预是否有效展开争论，逐渐形成现代宏观经济学的基本框架。</p>
+<h3>资料范围与复习主线</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>讲义</th>
+<th>核心内容</th>
+<th>在本专题中的作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11《经济思想史之新自由芝加哥学派》，27页</td>
+<td>奈特、西蒙斯、哈耶克</td>
+<td>理解自由主义传统及其危机解释</td>
+</tr>
+<tr>
+<td>13《凯恩斯的经济学说》，20页</td>
+<td>思想转折、有效需求理论</td>
+<td>理解凯恩斯革命的实质</td>
+</tr>
+<tr>
+<td>14《后凯恩斯与各派之争》，54页</td>
+<td>第三次综合、五大流派及其争论</td>
+<td>理解现代宏观经济学的形成</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>优先掌握</strong>　哈耶克与凯恩斯的危机解释、有效需求的三条机制、第三次大综合、五派比较。它们是三份讲义相互衔接的核心。</p>
+<p><strong>理解即可</strong>　奈特的利润理论、西蒙斯的政策目标、两大宏观模型及其适用条件。</p>
+<p><strong>背景拓展</strong>　哈耶克的货币非国家化、萨缪尔森的其他贡献、琼·罗宾逊的增长理论。</p>
+<hr/>
+<h2>一、自由主义传统：市场为什么值得信任？</h2>
+<h3>1. 奈特：利润来自承担无法计算的不确定性</h3>
+<p>通俗地说，能够提前算出发生概率的损失，可以交给保险公司，真正考验企业家能力的，是无法事先算清的未来。</p>
+<p>富兰克·奈特是早期芝加哥学派的创始人，代表作是1921年的《风险、不确定性和利润》。<span class="source">【11·第3、5–7页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较</th>
+<th>风险</th>
+<th>不确定性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>含义</td>
+<td>可以估计概率或计量的变化</td>
+<td>无法事先准确计量的变化</td>
+</tr>
+<tr>
+<td>处理方式</td>
+<td>可以通过保险等方式分散</td>
+<td>主要依靠判断和决策</td>
+</tr>
+<tr>
+<td>举例</td>
+<td>仓库发生火灾的统计概率</td>
+<td>新产品上市后能否受到欢迎</td>
+</tr>
+<tr>
+<td>与利润的关系</td>
+<td>可以转化为经营成本</td>
+<td>构成企业家利润的理论依据</td>
+</tr>
+</tbody>
+</table></div>
+<p>奈特把企业家才能与企业家所支配的资本区分开来，认为企业家才能是一种独立的生产要素。企业家对未来作出判断，承担决策结果，可能获得利润，也可能遭受亏损。</p>
+<p>他还提出集中化和专业化有助于减少不确定性，例如保险和企业联合。</p>
+<p><strong>考试表述</strong>　奈特反对把利润简单解释为一般冒险的报酬，认为可计量的风险可以通过保险等方式处理，而不可计量的不确定性才是解释企业家利润的关键。</p>
+<h3>2. 西蒙斯：自由竞争需要法治保障</h3>
+<p>西蒙斯是芝加哥学派早期重要代表，深受奈特影响，著有《自由放任的实证计划》《个人所得税制》。<span class="source">【11·第8–9页】</span></p>
+<p class="label">他的思想可以概括为三点：</p>
+<ul>
+<li><strong>个人自由</strong>　反对个人专断和权威，必要的国家干预应当遵循法治而非人治。</li>
+<li><strong>自由竞争</strong>　强调完全竞争的调节作用，主张把国家干预压缩到必要的最低限度。</li>
+<li><strong>目标冲突</strong>　经济自由、经济效率和分配均等往往不能同时达到最大程度。</li>
+</ul>
+<p>西蒙斯的自由放任并不意味着取消政府，而是要求政府受到法律和规则的约束。</p>
+<h3>3. 哈耶克：市场是利用分散知识的机制</h3>
+<p>哈耶克属于奥地利学派传统，也是新自由主义的重要代表，曾在芝加哥大学任教。代表作包括《物价与生产》《通向奴役的道路》《法律、立法与自由》。<span class="source">【11·第12–15页】</span></p>
+<p><strong>人物归属辨析</strong>　第11份讲义把三人放在芝加哥学派及自由主义发展脉络中介绍，但奈特、西蒙斯主要属于早期芝加哥传统，哈耶克具有鲜明的奥地利学派理论背景，不能简单视为三人拥有完全相同的理论体系。</p>
+<p>哈耶克的市场机制理论包括三个相互联系的环节。<span class="source">【11·第15–21页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>理论</th>
+<th>核心观点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>信息分散论</td>
+<td>社会知识分散在无数个人手中，任何中央机构都难以掌握全部信息</td>
+</tr>
+<tr>
+<td>竞争理论</td>
+<td>竞争是发现信息、发现机会和发现更优生产方式的过程</td>
+</tr>
+<tr>
+<td>消费者主权</td>
+<td>消费者通过购买投出“货币选票”，影响企业生产与资源配置</td>
+</tr>
+</tbody>
+</table></div>
+<p>例如，某种原材料突然短缺，价格上涨。企业即使不知道短缺的具体原因，也会主动节约使用、寻找替代品。价格因此能够协调分散决策。</p>
+<p class="memory"><strong>读图结论</strong>　分散知识 → 市场竞争 → 价格信号 → 分散决策相互协调。这是哈耶克反对全面集中计划的重要理论依据。</p>
+<hr/>
+<h2>二、哈耶克与凯恩斯：经济为什么陷入萧条？</h2>
+<h3>1. 哈耶克的信用扩张与经济周期理论</h3>
+<p>通俗地说，繁荣时期看似值得建设的项目，可能因为利率信号失真而建立在并不存在的真实储蓄之上。</p>
+<p><span class="type">【课件】</span>哈耶克主张中立货币，认为货币供应的变化可能干扰实际经济运行，同时提出强制储蓄和货币非国家化理论。<span class="source">【11·第22–25页】</span></p>
+<p class="label">其经济周期的传导过程为：</p>
+<blockquote>
+<p class="flow">银行信用扩张<br/>
+→ 市场利率被压低<br/>
+→ 企业误以为可用于长期投资的真实资源增加<br/>
+→ 长期生产项目扩张，生产结构发生扭曲<br/>
+→ 资源紧张、生产成本上升<br/>
+→ 部分投资项目难以维持<br/>
+→ 项目撤回、资本损失、失业增加<br/>
+→ 经济萧条</p>
+</blockquote>
+<p>所谓<strong>强制储蓄</strong>，是指货币增加、物价上涨使固定收入者实际购买力下降，被迫减少消费，部分资源因而转向生产和投资。</p>
+<p>第26页把危机概括为消费过度与生产资料资本不足，与第23页关于消费受压缩、过度投资的表述存在字面差异。理解周期时，应以第25页较完整的信用扩张和投资错配机制为主。</p>
+<h3>2. 哈耶克与凯恩斯的根本分歧</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>哈耶克</th>
+<th>凯恩斯</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>分析重点</td>
+<td>生产结构与跨时期资源配置</td>
+<td>社会总需求与就业水平</td>
+</tr>
+<tr>
+<td>危机根源</td>
+<td>信用扩张造成错误投资</td>
+<td>有效需求不足</td>
+</tr>
+<tr>
+<td>利率问题</td>
+<td>利率过低可能诱导错误投资</td>
+<td>利率过高可能抑制投资</td>
+</tr>
+<tr>
+<td>投资问题</td>
+<td>繁荣期形成不可持续的投资</td>
+<td>萧条期投资需求不足</td>
+</tr>
+<tr>
+<td>失业机制</td>
+<td>错误投资难以维持，项目收缩</td>
+<td>产品卖不出去，企业减产裁员</td>
+</tr>
+<tr>
+<td>政策方向</td>
+<td>防止信用扭曲，重视市场调整</td>
+<td>扩大有效需求，实行宏观调控</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="source">【11·第22–25页】</span><span class="source">【13·第13–18页】</span><span class="source">【14·第3页】</span></p>
+<p><span class="type">【据此推论】</span>假如经济危机表现为大量工厂停工，哈耶克会追问这些工厂当初为什么被建起来，凯恩斯则会追问现在为什么没有足够的购买力让它们继续生产。</p>
+<p>两者关注的危机阶段和分析层次不同。奈特可以帮助理解企业决策的不确定性，西蒙斯可以帮助理解干预的制度边界，但课件没有为二人提供独立完整的危机模型。</p>
+<hr/>
+<h2>三、凯恩斯革命：从物价稳定转向充分就业</h2>
+<h3>1. 凯恩斯经济思想转折年表</h3>
+<p>凯恩斯并非一开始就反对传统经济学。他曾接受马歇尔的理论体系，后来在英国长期失业和世界经济危机的背景下逐渐改变立场。</p>
+<div class="scroller compact"><table>
+<thead>
+<tr>
+<th>年份或阶段</th>
+<th>关键经历</th>
+<th>著作</th>
+<th>观点发生了什么变化</th>
+<th>证据页</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1902—1905年</td>
+<td>剑桥学习，师从马歇尔</td>
+<td>—</td>
+<td>接受传统经济学体系</td>
+<td><span class="source">【13·第3、9页】</span></td>
+</tr>
+<tr>
+<td>1913年</td>
+<td>参与印度货币财政事务</td>
+<td>《印度的通货与金融》</td>
+<td>关注货币制度和经济稳定</td>
+<td><span class="source">【13·第4、6页】</span></td>
+</tr>
+<tr>
+<td>1919年</td>
+<td>反对德国承担过重赔款而辞职</td>
+<td>《凡尔赛和约的经济后果》</td>
+<td>重视经济政策的实际后果</td>
+<td><span class="source">【13·第4、6页】</span></td>
+</tr>
+<tr>
+<td>1923—1925年</td>
+<td>反对通缩和恢复战前金平价</td>
+<td>《货币改革论》</td>
+<td>主张管理通货，稳定物价与生产</td>
+<td><span class="source">【13·第6–7页】</span></td>
+</tr>
+<tr>
+<td>1926年</td>
+<td>英国长期萧条和失业</td>
+<td>《自由放任主义的终结》</td>
+<td>开始明确转向国家干预</td>
+<td><span class="source">【13·第7页】</span></td>
+</tr>
+<tr>
+<td>1929年</td>
+<td>支持举办公共工程</td>
+<td>《劳合·乔治能胜任吗？》</td>
+<td>认识到直接就业会带动间接就业</td>
+<td><span class="source">【13·第7、10页】</span></td>
+</tr>
+<tr>
+<td>1930年</td>
+<td>深入研究货币与经济波动</td>
+<td>《货币论》</td>
+<td>研究储蓄与投资关系，尚未系统解决就业决定问题</td>
+<td><span class="source">【13·第8–10页】</span></td>
+</tr>
+<tr>
+<td>1936年</td>
+<td>建立新的宏观理论体系</td>
+<td>《就业、利息和货币通论》</td>
+<td>从货币与物价转向产量与就业的决定</td>
+<td><span class="source">【13·第8–11页】</span></td>
+</tr>
+<tr>
+<td>1940—1944年</td>
+<td>参与战时财政及国际货币体系建设</td>
+<td>《如何筹措战费》</td>
+<td>将宏观分析用于现实政策</td>
+<td><span class="source">【13·第5、8页】</span></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>真正的理论转折</strong>　早期主要研究如何通过利率调节储蓄与投资、稳定物价，后来则认识到，储蓄与投资的调整可能通过国民收入、产量和就业水平的变化实现。</p>
+<h3>2. 为什么称为“凯恩斯革命”？</h3>
+<p>传统经济学倾向于认为，价格、工资和利率的灵活调整能够使经济恢复充分就业。</p>
+<p>凯恩斯指出，即使经济达到某种均衡，也可能仍有大量愿意工作的人找不到工作。</p>
+<p class="label">这意味着：</p>
+<p class="label"><strong>市场均衡不必然等于充分就业均衡。</strong></p>
+<p>《通论》在就业、利息、工资和货币理论上突破了传统观点，使整个社会的产量和就业如何决定成为经济学的独立研究问题，为现代宏观经济学奠定基础。<span class="source">【13·第8、12–13页】</span></p>
+<hr/>
+<h2>四、《通论》的理论核心：有效需求为什么不足？</h2>
+<h3>1. 有效需求的准确含义</h3>
+<p>通俗地说，企业生产多少、雇用多少人，取决于它预计能够卖出去多少产品。</p>
+<p><span class="type">【课件】</span>有效需求是商品总供给价格与总需求价格达到均衡时的社会总需求。<span class="source">【13·第13页】</span></p>
+<p>在简化的两部门经济中，需求由消费需求和投资需求构成。问题在于，这两部分需求之和未必足以支持充分就业。</p>
+<h3>2. 三个基本心理因素及其传导机制</h3>
+<p><span class="source">【13·第14–18页】</span><span class="source">【14·第3页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>心理因素</th>
+<th>中间传导机制</th>
+<th>直接结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>边际消费倾向偏低或递减</td>
+<td>收入增加，但消费增加得较少，形成需要投资填补的缺口</td>
+<td>消费需求不足</td>
+</tr>
+<tr>
+<td>资本边际效率下降</td>
+<td>新增资本的预期收益下降，值得进行的投资项目减少</td>
+<td>投资需求不足</td>
+</tr>
+<tr>
+<td>流动性偏好增强</td>
+<td>在货币供给既定时，利率承受上升压力，融资成本提高</td>
+<td>投资需求不足</td>
+</tr>
+</tbody>
+</table></div>
+<figure><svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-label="消费和投资需求不足导致有效需求不足，非自愿失业增加" style="display:block;width:100%;height:auto;max-width:720px;margin:auto"><rect width="720" height="300" fill="#faf8f3"/><g font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#1b3234"><rect x="15" y="18" width="216" height="68" rx="7" fill="#e1eee7"/><text x="123" y="59" font-size="18" text-anchor="middle" font-weight="700" fill="#14564e">边际消费倾向偏低</text><rect x="15" y="116" width="216" height="68" rx="7" fill="#e1eee7"/><text x="123" y="157" font-size="18" text-anchor="middle" font-weight="700" fill="#14564e">资本边际效率偏低</text><rect x="15" y="214" width="216" height="68" rx="7" fill="#e1eee7"/><text x="123" y="242" font-size="18" text-anchor="middle" font-weight="700" fill="#14564e">流动性偏好增强</text><text x="123" y="268" font-size="16" text-anchor="middle" font-weight="400" fill="#1b3234">货币供给不变，利率上升</text><rect x="277" y="24" width="146" height="56" rx="7" fill="#f8e6d7"/><text x="350" y="59" font-size="18" text-anchor="middle" font-weight="700" fill="#1b3234">消费需求不足</text><rect x="277" y="171" width="146" height="56" rx="7" fill="#f8e6d7"/><text x="350" y="206" font-size="18" text-anchor="middle" font-weight="700" fill="#1b3234">投资需求不足</text><path d="M231 52H269" stroke="#14564e" stroke-width="2.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M276 52l-10 -5v10Z" fill="#14564e"/><path d="M231 150H253V199H269" stroke="#14564e" stroke-width="2.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M276 199l-10 -5v10Z" fill="#14564e"/><path d="M231 248H253V199" stroke="#14564e" stroke-width="2.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><circle cx="253" cy="199" r="3.5" fill="#14564e"/><path d="M423 52H457V126H486" stroke="#14564e" stroke-width="2.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M494 126l-10 -5v10Z" fill="#14564e"/><path d="M423 199H457V126" stroke="#14564e" stroke-width="2.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><circle cx="457" cy="126" r="3.5" fill="#14564e"/><rect x="495" y="96" width="208" height="60" rx="7" fill="#14564e"/><text x="599" y="133" font-size="19" text-anchor="middle" font-weight="700" fill="#ffffff">有效需求不足</text><path d="M599 156V211" stroke="#14564e" stroke-width="2.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M599 219l-5 -10h10Z" fill="#14564e"/><rect x="495" y="220" width="208" height="60" rx="7" fill="#b85830"/><text x="599" y="257" font-size="19" text-anchor="middle" font-weight="700" fill="#ffffff">非自愿失业增加</text></g></svg><figcaption><strong>有效需求与就业</strong>其他条件不变，货币供给给定。沿消费和投资两条渠道读图。</figcaption></figure>
+<p class="memory"><strong>读图结论</strong>　三个心理因素并不是分别造成三种失业，而是通过消费和投资两条需求渠道，共同决定社会就业水平。</p>
+<h3>3. 三个概念必须分别理解</h3>
+<p class="label"><strong>第一，边际消费倾向。</strong></p>
+<p>平均消费倾向是消费占收入的比例，边际消费倾向则是新增收入中用于消费的比例。</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mi>P</mi><mi>C</mi><mo>=</mo><mfrac><mrow><mi>C</mi></mrow><mrow><mi>Y</mi></mrow></mfrac><mo>,</mo><mspace width="2em"></mspace><mi>M</mi><mi>P</mi><mi>C</mi><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>C</mi></mrow><mrow><mi>Δ</mi><mi>Y</mi></mrow></mfrac></mrow></math></div>
+<p>例如，收入增加100元，消费增加80元，则边际消费倾向为0.8，另外20元形成新增储蓄。</p>
+<p class="label"><strong>第二，资本边际效率。</strong></p>
+<p>它体现新增资本投资的预期收益水平。企业会将其与市场利率比较。如果新增投资的预期收益率低于融资成本，企业就缺乏投资动力。</p>
+<p class="label"><strong>第三，流动性偏好。</strong></p>
+<p>也称灵活偏好，指人们愿意以货币形式保存财富的倾向。凯恩斯把利息解释为放弃流动性的报酬，利率取决于货币供求。</p>
+<p>因此，即使社会储蓄增加，也不意味着投资必然等量增加。</p>
+<hr/>
+<h2>五、乘数理论与政府干预的政策边界</h2>
+<h3>1. 为什么一笔公共投资能够带来更多收入？</h3>
+<p>1929年凯恩斯支持公共工程，认为工程不仅可以直接增加就业，还能通过工人收入增加，间接带动其他部门就业。这是乘数思想的萌芽。<span class="source">【13·第10、12页】</span></p>
+<p class="label"><span class="type">【课外补充】</span>在价格不变、存在闲置资源、没有税收和进口、投资不受利率变化影响的简单模型中：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi><mo>=</mo><msub><mi>C</mi><mn>0</mn></msub><mo>+</mo><mi>c</mi><mi>Y</mi><mo>+</mo><mi>I</mi><mo>+</mo><mi>G</mi></mrow></math></div>
+<p class="label">其中，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi></mrow></math> 为边际消费倾向，政府支出乘数为：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>1</mn><mo>−</mo><mi>c</mi></mrow></mfrac></mrow></math></div>
+<p class="label">因此：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Δ</mi><mi>Y</mi><mo>=</mo><mi>k</mi><mi>Δ</mi><mi>G</mi></mrow></math></div>
+<h3>2. 计算例题：公共工程的乘数效应</h3>
+<p><strong>例题</strong>　政府新增公共工程支出100亿元，边际消费倾向为0.8，其他条件不变，计算最终国民收入的增加量。</p>
+<p class="label"><strong>解答：</strong></p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>1</mn><mo>−</mo><mn>0.8</mn></mrow></mfrac><mo>=</mo><mn>5</mn></mrow></math></div>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Δ</mi><mi>Y</mi><mo>=</mo><mn>5</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>500</mn><mtext>亿元</mtext></mrow></math></div>
+<p class="label">其传导过程为：</p>
+<p class="flow">第一轮增加100亿元收入 → 第二轮增加80亿元消费 → 第三轮增加64亿元消费 → 继续传导。</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>100</mn><mo>+</mo><mn>80</mn><mo>+</mo><mn>64</mn><mo>+</mo><mn>51.2</mn><mo>+</mo><mo>⋯</mo><mo>=</mo><mn>500</mn><mtext>亿元</mtext></mrow></math></div>
+<p><strong>经济含义</strong>　政府最初增加100亿元支出，通过收入与消费的循环，在上述假设下最终使国民收入增加500亿元，其中诱发的新增消费为400亿元。</p>
+<h3>3. 为什么凯恩斯特别重视财政政策？</h3>
+<p class="label">货币政策需要经过利率和投资两个环节才能扩大需求：</p>
+<blockquote>
+<p class="flow">增加货币供给 → 利率下降 → 投资增加 → 收入与就业增加</p>
+</blockquote>
+<p class="label">但在严重萧条中，可能出现两个障碍：</p>
+<ul>
+<li><strong>流动性陷阱</strong>　人们愿意持有新增货币，利率难以进一步下降。</li>
+<li><strong>投资缺乏利率弹性</strong>　企业对未来过于悲观，即使利率下降也不愿投资。</li>
+</ul>
+<p>财政支出可以直接形成需求，因此凯恩斯主义在萧条时期更加重视财政政策。<span class="source">【14·第3页，以上具体传导障碍为课外补充】</span></p>
+<h3>4. 政策不是无条件有效</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>条件变化</th>
+<th>政策效果受到的限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>储蓄、税收、进口增加</td>
+<td>新增收入流出消费循环，乘数减小</td>
+</tr>
+<tr>
+<td>财政扩张推高利率</td>
+<td>可能挤出部分私人投资</td>
+</tr>
+<tr>
+<td>接近充分就业</td>
+<td>扩大需求更容易推高物价</td>
+</tr>
+<tr>
+<td>原材料短缺、生产成本上升</td>
+<td>需求刺激难以直接消除供给障碍</td>
+</tr>
+<tr>
+<td>通胀与失业同时严重</td>
+<td>单纯扩张或紧缩都可能顾此失彼</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>政策评价</strong>　凯恩斯主义最有解释力的情形是存在闲置资源、有效需求不足的经济萧条，而不是任何经济困难都可以通过增加支出解决。</p>
+<hr/>
+<h2>六、萨缪尔森与第三次大综合</h2>
+<h3>1. 为什么还需要一次综合？</h3>
+<p class="label">凯恩斯革命之后，经济学内部出现了两套看似矛盾的理论：</p>
+<ul>
+<li>传统经济学研究个人、企业和单个市场，强调价格机制和自由竞争。</li>
+<li>凯恩斯主义研究总量、就业和经济波动，强调市场可能失灵及国家干预。</li>
+</ul>
+<p>萨缪尔森等人试图说明，两套理论可以在不同条件下同时成立。<span class="source">【14·第5–7、20页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>综合内容</th>
+<th>传统经济学</th>
+<th>凯恩斯主义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>研究层次</td>
+<td>微观经济学</td>
+<td>宏观经济学</td>
+</tr>
+<tr>
+<td>主要问题</td>
+<td>资源如何配置</td>
+<td>资源是否得到充分利用</td>
+</tr>
+<tr>
+<td>分析条件</td>
+<td>侧重充分就业条件下的配置</td>
+<td>考察不同就业水平</td>
+</tr>
+<tr>
+<td>政策作用</td>
+<td>发挥市场机制</td>
+<td>政府稳定总需求</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>第三次大综合的实质</strong>　将新古典微观经济学与凯恩斯宏观经济学纳入同一理论体系，以混合经济为现实基础，主张政府调节总需求、维持较高就业水平，并在此基础上发挥市场配置资源的作用。</p>
+<p>代表人物有萨缪尔森、希克斯、索洛、托宾、奥肯、米德，代表著作为萨缪尔森的《经济学》。</p>
+<h3>2. 新古典综合派的四个理论支柱</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>研究问题</th>
+<th>理论工具</th>
+<th>主要作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>总需求</td>
+<td>IS–LM模型</td>
+<td>解释收入与利率的共同决定</td>
+</tr>
+<tr>
+<td>总供给</td>
+<td>传统工资理论与工资向下刚性</td>
+<td>解释非充分就业状态</td>
+</tr>
+<tr>
+<td>通货膨胀</td>
+<td>菲利普斯曲线</td>
+<td>解释失业与通胀的关系</td>
+</tr>
+<tr>
+<td>长期增长</td>
+<td>哈罗德—多马模型、索洛模型</td>
+<td>将短期分析扩展到长期增长</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="source">【14·第8–15页】</span></p>
+<p>其中，哈罗德—多马模型强调充分就业增长的稳定性问题，索洛模型则进一步分析资本积累、人口增长和技术进步。</p>
+<p><span class="source">【背景拓展】</span>萨缪尔森还在动态经济分析、显示偏好理论和生产要素价格等同理论方面作出贡献。<span class="source">【14·第16–24页】</span></p>
+<hr/>
+<h2>七、两张必须读懂的宏观经济学图</h2>
+<h3>1. IS–LM模型：收入与利率如何共同决定？</h3>
+<p>IS–LM是希克斯对凯恩斯理论进行简化和模型化的成果，不能直接当作凯恩斯《通论》的原始图形。<span class="source">【14·第8–9页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>图形要素</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>横轴</td>
+<td>国民收入或实际产量 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi></mrow></math></td>
+</tr>
+<tr>
+<td>纵轴</td>
+<td>利率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi></mrow></math></td>
+</tr>
+<tr>
+<td>IS曲线</td>
+<td>产品市场均衡的收入与利率组合</td>
+</tr>
+<tr>
+<td>LM曲线</td>
+<td>货币市场均衡的收入与利率组合</td>
+</tr>
+<tr>
+<td>交点 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>E</mi></mrow></math></td>
+<td>两个市场同时均衡，对应 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>Y</mi><mn>0</mn></msub></mrow></math> 和 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>r</mi><mn>0</mn></msub></mrow></math></td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="source">【课外补充：曲线方向与移动】</span></p>
+<p><strong>IS曲线向右下方倾斜。</strong> 利率下降，投资增加，总需求扩大，均衡收入增加。</p>
+<p class="label">在简单两部门模型中：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi><mo stretchy="false">(</mo><mi>r</mi><mo stretchy="false">)</mo><mo>=</mo><mi>S</mi><mo stretchy="false">(</mo><mi>Y</mi><mo stretchy="false">)</mo></mrow></math></div>
+<p><strong>LM曲线向右上方倾斜。</strong> 收入增加，交易性货币需求增加，在实际货币供给不变时，需要较高利率才能恢复货币市场均衡。</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mi>M</mi></mrow><mrow><mi>P</mi></mrow></mfrac><mo>=</mo><mi>L</mi><mo stretchy="false">(</mo><mi>Y</mi><mo>,</mo><mi>r</mi><mo stretchy="false">)</mo></mrow></math></div>
+<p>货币需求关系亦见<span class="source">【14·第42页】</span>。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>政策或变化</th>
+<th>曲线移动</th>
+<th>通常情况下的新均衡</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>政府增加支出</td>
+<td>IS右移</td>
+<td>收入上升，利率上升</td>
+</tr>
+<tr>
+<td>政府增加税收</td>
+<td>IS左移</td>
+<td>收入下降，利率下降</td>
+</tr>
+<tr>
+<td>中央银行增加货币供给</td>
+<td>LM右下移</td>
+<td>收入上升，利率下降</td>
+</tr>
+<tr>
+<td>流动性偏好增强</td>
+<td>LM左上移</td>
+<td>收入下降，利率上升</td>
+</tr>
+</tbody>
+</table></div>
+<figure><svg xmlns="http://www.w3.org/2000/svg" width="720" height="296" viewBox="0 0 720 296" role="img" aria-label="IS 与 LM 相交于 E，产品和货币市场同时均衡" style="display:block;width:100%;height:auto;max-width:720px;margin:auto"><rect width="720" height="296" fill="#faf8f3"/><g font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#1b3234"><path d="M70 37V246H402" stroke="#1b3234" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M65 38L70 27L75 38Z M401 241L412 246L401 251Z" fill="#1b3234"/><text x="70" y="21" font-size="16" text-anchor="middle" font-weight="400" fill="#1b3234">利率 r（%）</text><text x="406" y="274" font-size="16" text-anchor="end" font-weight="400" fill="#1b3234">收入 Y</text><text x="57" y="267" font-size="16" text-anchor="middle" font-weight="400" fill="#1b3234">0</text><path d="M70 142H222V246" stroke="#5f7770" stroke-width="1.6" fill="none" stroke-dasharray="5 5" stroke-linejoin="round"/><path d="M92 64L352 220" stroke="#14564e" stroke-width="3.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M92 220L352 64" stroke="#b85830" stroke-width="3.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><circle cx="222" cy="142" r="8" fill="#faf8f3"/><circle cx="222" cy="142" r="5.5" fill="#1b3234"/><text x="222" y="124" font-size="19" text-anchor="middle" font-weight="700" fill="#1b3234">E</text><text x="51" y="148" font-size="18" text-anchor="middle" font-weight="400" fill="#1b3234">r₀</text><text x="222" y="269" font-size="18" text-anchor="middle" font-weight="400" fill="#1b3234">Y₀</text><text x="373" y="66" font-size="19" text-anchor="middle" font-weight="700" fill="#b85830">LM</text><text x="370" y="225" font-size="19" text-anchor="middle" font-weight="700" fill="#14564e">IS</text><rect x="432" y="29" width="269" height="237" rx="7" fill="#edf1eb"/><text x="452" y="61" font-size="17" text-anchor="start" font-weight="700" fill="#14564e">IS　产品市场均衡</text><text x="452" y="88" font-size="16" text-anchor="start" font-weight="400" fill="#1b3234">利率下降，投资与收入增加</text><text x="452" y="126" font-size="17" text-anchor="start" font-weight="700" fill="#b85830">LM　货币市场均衡</text><text x="452" y="153" font-size="16" text-anchor="start" font-weight="400" fill="#1b3234">收入增加，均衡利率上升</text><path d="M452 174H681" stroke="#cbd8d1" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><text x="452" y="206" font-size="17" text-anchor="start" font-weight="700" fill="#1b3234">E　两个市场同时均衡</text><text x="452" y="237" font-size="16" text-anchor="start" font-weight="400" fill="#1b3234">均衡收入 Y₀，均衡利率 r₀</text></g></svg><figcaption><strong>产品市场与货币市场的共同均衡</strong>短期价格给定，E 点不一定对应充分就业。</figcaption></figure>
+<p class="memory"><strong>读图结论</strong>　IS–LM交点表示产品市场和货币市场同时均衡，不代表劳动市场已经实现充分就业。</p>
+<p><strong>适用前提</strong>　课件采用工资和价格不变的短期分析。上述政策方向还假定IS、LM具有通常的斜率，如果进入流动性陷阱，货币扩张的效果可能明显减弱。</p>
+<h3>2. 菲利普斯曲线：失业与通胀能否相互替代？</h3>
+<p>菲利普斯曲线最初研究失业率与货币工资上涨率的反向关系，后来被用于解释失业率与通胀率的关系。<span class="source">【14·第12–14页】</span></p>
+<ul>
+<li>横轴：失业率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>u</mi></mrow></math>。</li>
+<li>纵轴：通货膨胀率 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi></mrow></math>。</li>
+<li>曲线方向：通常向右下方倾斜。</li>
+<li>课件简化公式：</li>
+</ul>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi><mo>=</mo><mo>−</mo><mi>ε</mi><mo stretchy="false">(</mo><mi>u</mi><mo>−</mo><msup><mi>u</mi><mo>*</mo></msup><mo stretchy="false">)</mo></mrow></math></div>
+<p>其中，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>u</mi><mo>*</mo></msup></mrow></math> 为自然失业率，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow></math> 表示通胀对失业率变化的反应程度。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>失业率状态</th>
+<th>简化模型的结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>u</mi><mo>&lt;</mo><msup><mi>u</mi><mo>*</mo></msup></mrow></math></td>
+<td>通胀率为正，物价上涨</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>u</mi><mo>=</mo><msup><mi>u</mi><mo>*</mo></msup></mrow></math></td>
+<td>通胀率为零</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>u</mi><mo>&gt;</mo><msup><mi>u</mi><mo>*</mo></msup></mrow></math></td>
+<td>通胀率为负，物价下降</td>
+</tr>
+</tbody>
+</table></div>
+<p>曲线与横轴的交点是该简化模型中的零通胀点，并非所有宏观模型中都必须成立的均衡条件。</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 278" style="display:block;width:100%;height:auto"><g font-family="Microsoft YaHei" fill="#1b3234" font-size="17"><path d="M72 47V242 M65 148H392" fill="none" stroke="#233733" stroke-width="2"/><path d="M91 63L367 233" stroke="#14564e" stroke-width="3"/><path d="M229 43V244" stroke="#b85830" stroke-dasharray="6 4" stroke-width="2"/><circle cx="229" cy="148" r="5" fill="#233733"/><text x="38" y="31">通胀率 π</text><text x="41" y="153">0</text><text x="247" y="135">u*</text><text x="273" y="173">失业率 u</text><text x="98" y="54">短期</text><text x="239" y="45">长期</text><text x="414" y="69">短期 · 给定通胀预期</text><text x="414" y="105">失业低于自然率时，通胀</text><text x="414" y="131">高于原来的预期水平。</text><text x="414" y="181">长期 · 预期充分调整</text><text x="414" y="215">失业率回到自然率附近。</text></g></svg><figcaption><strong>短期和长期菲利普斯曲线</strong>短期线采用通胀预期和供给冲击为零的简化情形，长期线依据自然率假说。</figcaption></figure>
+<p class="memory"><strong>读图结论</strong>　在预期和供给条件不变时，扩大总需求可能降低失业率，但需要付出较高通胀的代价。</p>
+<p class="label"><span class="type">【课外补充】</span>加入预期通胀与供给冲击后，可以写为：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi><mo>=</mo><msup><mi>π</mi><mi>e</mi></msup><mo>−</mo><mi>ε</mi><mo stretchy="false">(</mo><mi>u</mi><mo>−</mo><msup><mi>u</mi><mo>*</mo></msup><mo stretchy="false">)</mo><mo>+</mo><mi>v</mi></mrow></math></div>
+<p>其中，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>π</mi><mi>e</mi></msup></mrow></math> 是预期通胀率，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>v</mi></mrow></math> 是供给冲击。</p>
+<ul>
+<li>总需求增加：沿既定短期曲线向左上方移动。</li>
+<li>预期通胀上升：整条短期曲线上移。</li>
+<li>不利供给冲击：曲线上移，可能出现高失业与高通胀并存。</li>
+<li>长期预期充分调整：在自然率假说下，长期菲利普斯曲线在自然失业率处垂直。</li>
+</ul>
+<p>需要注意，第14页将 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi></mrow></math> 的文字释义写为预期通胀率，但公式没有单列预期项。按该页公式及其经济意义，应把它理解为简化的通胀关系，而不能与附加预期模型混用。</p>
+<hr/>
+<h2>八、滞胀：第三次大综合为什么遭遇挑战？</h2>
+<p>20世纪70年代，西方经济出现高失业与高通胀并存的现象，即<strong>滞胀</strong>。<span class="source">【14·第25–26页】</span></p>
+<p>它对新古典综合派构成双重挑战。</p>
+<p><strong>理论挑战</strong>　简化的菲利普斯曲线认为失业与通胀存在稳定的反向关系，难以解释二者同时上升。</p>
+<p class="label"><strong>政策挑战：</strong></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>现实问题</th>
+<th>传统需求管理要求</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>大量失业</td>
+<td>扩大财政支出，增加需求</td>
+</tr>
+<tr>
+<td>严重通胀</td>
+<td>减少财政支出，压低需求</td>
+</tr>
+</tbody>
+</table></div>
+<p>同一政策工具被要求同时向相反方向调整，传统需求管理面临两难。</p>
+<p><span class="type">【据此推论】</span>滞胀并没有证明有效需求理论在任何条件下都错误，而是说明仅靠总需求分析不足以解释所有经济波动，还需要考虑供给冲击、通胀预期、市场结构和制度因素。</p>
+<hr/>
+<h2>九、战后五大流派：争论究竟在哪里？</h2>
+<h3>1. 五派横向比较</h3>
+<p><span class="source">【14·第2、5–15、27–33、41–51页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>学派</th>
+<th>代表人物</th>
+<th>如何解释失业和波动</th>
+<th>货币与政策主张</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>新古典综合派</td>
+<td>萨缪尔森、希克斯、索洛、托宾</td>
+<td>有效需求不足、工资向下刚性</td>
+<td>实行财政与货币政策，调节总需求</td>
+</tr>
+<tr>
+<td>新剑桥学派</td>
+<td>琼·罗宾逊、卡尔多</td>
+<td>投资不足、收入分配矛盾、制度结构问题</td>
+<td>重视货币的不稳定作用，改善分配、社会调节投资</td>
+</tr>
+<tr>
+<td>货币学派</td>
+<td>弗里德曼</td>
+<td>货币供给失当可能放大波动，长期趋向自然失业率</td>
+<td>强调长期货币中性，主张固定货币增长规则</td>
+</tr>
+<tr>
+<td>新古典宏观经济学</td>
+<td>卢卡斯、萨金特、华莱士、巴罗</td>
+<td>市场出清条件下的意外冲击及信息问题</td>
+<td>可预期的系统性货币政策难以改变实际产量</td>
+</tr>
+<tr>
+<td>新凯恩斯主义</td>
+<td>曼昆、斯蒂格利茨、阿克洛夫等</td>
+<td>不完全竞争、信息不对称、工资价格粘性</td>
+<td>货币短期非中性，适当干预能够稳定经济</td>
+</tr>
+</tbody>
+</table></div>
+<p>注：卡尔多及新凯恩斯主义代表人物为<span class="type">【课外补充】</span>，课件具体展开的新剑桥代表人物是琼·罗宾逊，第50–51页未列新凯恩斯主义人物名单。</p>
+<h3>2. 新剑桥学派：不能只问增长多少，还要问收入归谁</h3>
+<p>新剑桥学派认为，新古典综合派没有充分继承凯恩斯的历史分析方法，也忽视了收入分配和制度问题。<span class="source">【14·第27–33页】</span></p>
+<p class="label">其理论重点有：</p>
+<ul>
+<li>强调历史时间、私有财产制度和劳资关系。</li>
+<li>坚持<strong>投资支配储蓄</strong>，投资通过改变收入决定实际形成的储蓄。</li>
+<li>将经济增长与工资、利润的分配联系起来。</li>
+<li>批评边际生产力分配理论可能陷入循环论证。</li>
+<li>强调不完全竞争和成本加成定价，工资与物价可能螺旋上升。</li>
+</ul>
+<p>政策上主张改善收入分配、对投资进行社会管制，但并不主张取消利润。</p>
+<p>琼·罗宾逊的代表作有《不完全竞争经济学》《资本积累》。她提出“黄金时代”作为稳定增长和长期充分就业的假想状态，并在1971年提出西方经济理论面临第二次危机，批评经济学只重视增长数量而忽视贫困、污染和资源用途。<span class="source">【14·第34–40页】</span></p>
+<h3>3. 货币学派：问题可能恰恰出在政策干预上</h3>
+<p>弗里德曼认为，货币需求是人们配置财富的一种选择，受到财富总量、财富结构以及不同资产预期收益率等因素影响。<span class="source">【14·第41–43页】</span></p>
+<p class="label">货币学派的核心命题是：</p>
+<ol>
+<li>货币供给对名义收入波动具有重要决定作用。</li>
+<li>短期货币变化可以影响实际经济，长期主要影响价格等名义变量。</li>
+<li>长期持续通胀归根结底是货币现象。</li>
+<li>经济存在自然失业率，不能长期依靠制造通胀把失业率压在自然率以下。</li>
+<li>相机抉择的政策可能因时滞和判断错误加剧波动。</li>
+</ol>
+<p>因此，弗里德曼主张实行稳定、公开、长期坚持的货币增长率单一规则。<span class="source">【14·第44–46页】</span></p>
+<p><strong>易混</strong>　货币学派并不是认为货币不重要，而是认为货币非常重要，所以不能任意操纵货币供应。</p>
+<h3>4. 新古典宏观经济学：政策会被人们提前预见</h3>
+<p>新古典宏观经济学进一步发展了货币主义的部分观点，以穆思1961年提出的理性预期思想为重要基础。<span class="source">【14·第47–49页】</span></p>
+<p class="label">三项基本假设：</p>
+<ul>
+<li>经济主体追求利益最大化。</li>
+<li>经济主体形成理性预期。</li>
+<li>工资和价格具有弹性，市场能够出清。</li>
+</ul>
+<p>如果政府反复利用货币扩张刺激经济，企业和劳动者会预见物价上涨，并提前调整定价和工资要求。</p>
+<p>结果是：<strong>在课件所述预期政策无效模型中，可预期的货币扩张主要改变价格，未预期的货币变化才可能影响实际产量和就业。</strong></p>
+<p>理性预期不等于每个人都能准确预测未来，而是不能长期、系统地犯同一种可利用的预测错误。</p>
+<h3>5. 新凯恩斯主义：理性的人为什么仍然无法迅速恢复均衡？</h3>
+<p>新凯恩斯主义兴起于20世纪80年代，接受利益最大化、理性预期和宏观理论需要微观基础的主张，但不接受市场必然迅速出清的结论。<span class="source">【14·第50–51页】</span></p>
+<p class="label">原因在于现实中存在：</p>
+<ul>
+<li>不完全竞争，企业拥有一定定价权，</li>
+<li>信息不对称，</li>
+<li>工资和价格调整存在粘性，</li>
+<li>市场通常不能立即出清。</li>
+</ul>
+<p><span class="type">【课外补充】</span>企业可能因为调价成本、长期合同等原因不立即降价。当总需求下降时，它们更可能先减少生产和用工，而不是瞬间完成所有价格调整。</p>
+<p>因此，即使经济主体具有理性，经济仍然可能出现非自愿失业，短期政府干预也仍然可能有效。</p>
+<hr/>
+<h2>十、现代宏观经济学的核心对立与融合</h2>
+<h3>1. 第52页四组关系：新古典与新凯恩斯主义</h3>
+<p><span class="source">【14·第48–52页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>新古典宏观经济学</th>
+<th>新凯恩斯主义</th>
+<th>结论成立的关键前提</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>货币作用</td>
+<td>课件概括为货币始终中性</td>
+<td>短期非中性</td>
+<td>工资价格能否迅速调整，货币变化是否被预期</td>
+</tr>
+<tr>
+<td>市场机制</td>
+<td>市场可自发出清</td>
+<td>有定价权的不完全竞争均衡</td>
+<td>完全竞争与不完全竞争、价格弹性与粘性</td>
+</tr>
+<tr>
+<td>政策效果</td>
+<td>预期政策无效</td>
+<td>政府干预可抑制波动</td>
+<td>预期形成方式、市场是否及时出清</td>
+</tr>
+<tr>
+<td>波动来源</td>
+<td>意外外部冲击</td>
+<td>价格粘性</td>
+<td>冲击如何产生，以及价格调整如何传导、延长冲击</td>
+</tr>
+</tbody>
+</table></div>
+<p class="memory"><strong>读图结论</strong>　两派都可以接受理性预期与利益最大化，真正的分歧在于市场结构、价格调整速度及市场能否及时出清。</p>
+<p>第52页“货币始终中性”是典型化的强结论。结合第49页，应特别说明未预期的货币变化仍可能影响实际产量，不能把它扩大为所有模型、所有条件下货币都没有实际效果。</p>
+<p>同样，价格粘性主要解释冲击为何产生持续的实际影响，并不意味着一切经济冲击都由价格粘性本身引起。</p>
+<h3>2. 为什么长期争论之后又出现融合？</h3>
+<p class="label"><span class="source">【14·第53页】</span>现代宏观经济学逐渐形成若干共同认识：</p>
+<ul>
+<li>长期产出取决于技术进步、资本积累等实际因素。</li>
+<li>产权、制度质量等因素对长期增长十分重要。</li>
+<li>长期货币增长与通货膨胀密切相关。</li>
+<li>短期总需求对实际产出具有重要影响。</li>
+<li>短期可能存在通胀与失业之间的政策权衡。</li>
+<li>预期会影响经济行为及政策效果。</li>
+</ul>
+<p>这说明现代宏观经济学越来越重视区分<strong>短期与长期、名义变量与实际变量、预期变化与意外冲击</strong>，而不是笼统争论政府究竟应不应该干预。</p>
+<hr/>
+<h2>十一、跨章比较与考前速记</h2>
+<h3>1. 最容易混淆的概念</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>易混点</th>
+<th>正确区分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>风险与不确定性</td>
+<td>前者可以计量，后者无法事先准确计量</td>
+</tr>
+<tr>
+<td>自由主义与无政府主义</td>
+<td>主张限制干预，不等于取消政府和法律</td>
+</tr>
+<tr>
+<td>哈耶克与凯恩斯</td>
+<td>一个强调错误投资，一个强调投资需求不足</td>
+</tr>
+<tr>
+<td>中立货币与货币中性</td>
+<td>哈耶克提出货币应尽量减少干扰，不是否认现实货币影响经济</td>
+</tr>
+<tr>
+<td>资本边际效率与利率</td>
+<td>前者涉及投资预期收益，后者涉及放弃流动性的报酬</td>
+</tr>
+<tr>
+<td>均衡与充分就业</td>
+<td>经济可以在低于充分就业的状态达到均衡</td>
+</tr>
+<tr>
+<td>新古典综合派与新古典宏观</td>
+<td>前者接受凯恩斯需求管理，后者强调理性预期和市场出清</td>
+</tr>
+<tr>
+<td>新剑桥与新凯恩斯主义</td>
+<td>前者重视历史制度与分配，后者重视微观基础与价格粘性</td>
+</tr>
+<tr>
+<td>工资刚性与工资粘性</td>
+<td>课件分别突出难以下降和调整缓慢，不能简单理解为绝对不变</td>
+</tr>
+<tr>
+<td>自然失业率与零失业率</td>
+<td>自然失业率并不意味着没有失业</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. 一条线串起本专题</h3>
+<blockquote>
+<p>奈特：未来存在不可计算的不确定性。<br/>
+西蒙斯：自由竞争需要法治保障。<br/>
+哈耶克：信用扩张可能扭曲生产结构。<br/>
+凯恩斯：有效需求不足可能造成非充分就业均衡。<br/>
+萨缪尔森：把宏观需求管理与微观市场配置结合起来。<br/>
+新剑桥：不能忽视制度、分配与投资。<br/>
+弗里德曼：不能忽视货币、自然失业率和政策规则。<br/>
+卢卡斯：不能忽视理性预期及政策反应。<br/>
+新凯恩斯主义：即使存在理性预期，价格粘性仍会使干预具有意义。</p>
+</blockquote>
+<hr/>
+<h2>十二、综合例题与解析</h2>
+<h3>例题一：判断两种危机解释</h3>
+<p>某经济体长期实行宽松信贷政策，大量企业投资房地产。后来原材料成本上涨，融资困难，工程停工。与此同时，居民收入下降、消费减少，其他行业也开始裁员。</p>
+<p class="label"><strong>参考答案：</strong></p>
+<p>从哈耶克的角度看，前期信用扩张压低利率，诱导企业开展缺乏真实资源支持的投资，形成生产结构失衡。当成本上涨、项目难以维持时，投资收缩并引发失业。</p>
+<p>从凯恩斯的角度看，项目停工导致收入下降，消费需求减少，企业预期恶化进一步抑制投资，最终通过乘数机制放大经济萧条。</p>
+<p>两种理论分别解释繁荣时期的投资错配与萧条时期的需求收缩，可以从不同层次理解同一经济危机。</p>
+<h3>例题二：判断IS–LM曲线变化</h3>
+<p>某经济体存在大量失业，政府增加公共工程支出，同时中央银行扩大货币供给。判断两条曲线及均衡收入、利率的变化。</p>
+<p class="label"><strong>参考答案：</strong></p>
+<p>政府扩大支出使IS曲线右移，货币供给增加使LM曲线右下移。在通常的曲线斜率和价格不变条件下，两项政策都会提高均衡收入。</p>
+<p>但财政扩张具有推高利率的作用，货币扩张具有压低利率的作用，因此最终利率的变化方向取决于两项政策的相对力度，不能直接确定。</p>
+<h3>例题三：菲利普斯曲线计算</h3>
+<p>假设采用课件简化公式，自然失业率为5%，实际失业率为7%，反应系数为0.5。</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>π</mi><mo>=</mo><mo>−</mo><mn>0.5</mn><mo>×</mo><mo stretchy="false">(</mo><mn>7</mn><mi>%</mi><mo>−</mo><mn>5</mn><mi>%</mi><mo stretchy="false">)</mo><mo>=</mo><mo>−</mo><mn>1</mn><mi>%</mi></mrow></math></div>
+<p><strong>结果</strong>　简化模型预测物价水平下降1%。</p>
+<p>如果实际经济中却出现4%的通胀，就说明这一简化关系不足以解释现实，应进一步考察预期通胀和供给冲击等因素。</p>
+</article><article id="r"><header><div class="kicker">第 06 篇　　 / 　　专题串讲</div><h1>跨章比较与考前速记</h1><p class="lede">三次大综合、贸易理论的演变与课堂设问解析。</p></header><p>经济思想史反复面对三个现实难题：怎样增加财富、怎样分配财富，以及为什么生产能力提高了仍会出现危机和失业。经济学家分别从生产成本、主观效用、市场均衡和有效需求等角度作出解释。后来者需要解决的问题，是如何把这些不同层次的解释联系起来，并说明各自成立的条件。<span class="source">【01·第25–30页】</span></p>
+<h2>一、纵向比较：西方经济思想史上的三次大综合</h2>
+<p><strong>优先掌握。</strong> 三次综合分别连接古典经济学的终结、新古典经济学的形成和现代宏微观经济学体系的建立，是贯穿全课的重要理论线索。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>综合次数与代表人物</th>
+<th>综合对象</th>
+<th>理论突破与贡献</th>
+<th>不足及遗留问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一次：约翰·穆勒，1848年《政治经济学原理》</td>
+<td>斯密等人的劳动价值论、生产费用论和供求论，马尔萨斯人口论，李嘉图级差地租论，工资基金论、萨伊销售论，以及改良主义和空想社会主义的部分观点</td>
+<td>区分不同商品的价值决定规律，承认分配规律具有历史可变性，发展比较成本学说，引入主观心理因素</td>
+<td>折中主义色彩明显，未能从统一原理解决各种学说之间的矛盾，标志着以生产研究为主的古典政治经济学走向终结</td>
+</tr>
+<tr>
+<td>第二次：马歇尔，1890年《经济学原理》</td>
+<td>古典经济学的生产费用论与边际学派的主观效用论，继承和发展穆勒的理论体系</td>
+<td>以供求均衡统一成本和效用，引入边际分析、时间因素和相互作用思想，建立新古典价格理论体系</td>
+<td>主要考察既定制度下的资源配置，局部均衡分析难以充分说明市场之间的全面联系及宏观失业问题</td>
+</tr>
+<tr>
+<td>第三次：萨缪尔森，1948年《经济学》</td>
+<td>马歇尔为代表的传统微观经济学与凯恩斯宏观经济学</td>
+<td>将个量分析与总量分析结合，以市场机制解释资源配置，以政府调节解释就业和经济稳定，形成新古典综合体系</td>
+<td>微观理论与宏观理论的原有假设并不完全一致，仍需解释个体行为如何形成宏观结果，以及政策何时有效</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="type">【课件】</span>依据<span class="source">【07·第35–38页】</span><span class="source">【09·第3、21、31页】</span><span class="source">【14·第7、20页】</span>。第二、三次综合的不足属于结合其分析前提作出的<span class="type">【据此推论】</span>。</p>
+<h3>三次综合究竟有什么区别？</h3>
+<ul>
+<li><strong>穆勒综合的是各种学说。</strong> 将19世纪上半叶的经济理论整理为一个体系。</li>
+<li><strong>马歇尔综合的是价值决定的两个方面。</strong> 需求取决于效用，供给联系生产费用，二者共同决定均衡价格。</li>
+<li><strong>萨缪尔森综合的是两个分析层次。</strong> 微观研究资源配置，宏观研究总产出、就业及经济稳定。</li>
+</ul>
+<p>注意：课件评价穆勒“只有综合，缺乏创新”，主要针对其整体理论体系的折中性质，不能据此否定他在国际价值论和分配理论上的具体贡献。</p>
+<p class="memory"><strong>一句速记：穆勒合诸说，马歇尔合供求，萨缪尔森合宏微观。</strong></p>
+<h2>二、国际贸易理论的演进：从分工利益到交换比例</h2>
+<p><strong>优先掌握。</strong> 四位经济学家依次回答不同的问题：为什么贸易、怎样分工、利益怎样分配、均衡如何形成。</p>
+<h3>1. 斯密：绝对优势——为什么要进行国际分工？</h3>
+<p>一国应当生产自己劳动生产率较高、生产成本较低的商品，并用它交换外国生产成本较低的商品。</p>
+<p>专业化分工提高劳动生产率，扩大社会财富，因此自由贸易可以使双方受益。</p>
+<p><strong>局限</strong>　如果一国生产所有商品的效率都低于另一国，绝对优势理论难以充分解释双方为什么仍然能够获利。<span class="source">【03·第22、32页】</span></p>
+<h3>2. 李嘉图：比较优势——没有绝对优势也能获利吗？</h3>
+<p>可以。决定国际分工的不是绝对成本，而是相对成本，即生产一种商品所放弃的另一种商品的数量。</p>
+<p class="label"><strong>两利取其重，两害取其轻。</strong></p>
+<p>以课件中的英国和葡萄牙为例：<span class="source">【03·第49–50页】</span><span class="source">【07·第21页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>国家</th>
+<th style="text-align:right">生产1000吨酒所需劳动</th>
+<th style="text-align:right">生产1000匹毛呢所需劳动</th>
+<th>分工后专业化生产</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>葡萄牙</td>
+<td style="text-align:right">80人年</td>
+<td style="text-align:right">90人年</td>
+<td>葡萄酒2125吨</td>
+</tr>
+<tr>
+<td>英国</td>
+<td style="text-align:right">120人年</td>
+<td style="text-align:right">100人年</td>
+<td>毛呢2200匹</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label">葡萄牙两种产品均有绝对优势，但生产酒的相对优势更大：</p>
+<ul>
+<li>葡萄牙生产1吨酒的机会成本为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>80</mn></mrow><mrow><mn>90</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>8</mn></mrow><mrow><mn>9</mn></mrow></mfrac></mrow></math> 匹毛呢。</li>
+<li>英国生产1吨酒的机会成本为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>120</mn></mrow><mrow><mn>100</mn></mrow></mfrac><mo>=</mo><mn>1.2</mn></mrow></math> 匹毛呢。</li>
+</ul>
+<p>因此葡萄牙生产酒，英国生产毛呢。</p>
+<p class="label"><strong>图表数据核对：</strong></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>分工后总量</th>
+<th style="text-align:right"><span class="source">【03·第50页】</span>原图合计</th>
+<th style="text-align:right">根据分项复算</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>葡萄酒，千吨</td>
+<td style="text-align:right">2.375</td>
+<td style="text-align:right"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mn>80</mn><mo>+</mo><mn>90</mn><mo stretchy="false">)</mo><mo>÷</mo><mn>80</mn><mo>=</mo><mn>2.125</mn></mrow></math></td>
+<td>原合计有误</td>
+</tr>
+<tr>
+<td>毛呢，千匹</td>
+<td style="text-align:right">2.7</td>
+<td style="text-align:right"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false">(</mo><mn>120</mn><mo>+</mo><mn>100</mn><mo stretchy="false">)</mo><mo>÷</mo><mn>100</mn><mo>=</mo><mn>2.2</mn></mrow></math></td>
+<td>原合计有误</td>
+</tr>
+</tbody>
+</table></div>
+<p>复算结果与<span class="source">【07·第21页】</span>一致。总劳动仍为390人年，但酒增加125吨，毛呢增加200匹，说明比较优势分工能够增加世界总产量。</p>
+<h3>3. 约翰·穆勒：相互需求——贸易利益怎样分配？</h3>
+<p>李嘉图说明了贸易能够创造利益，穆勒进一步研究实际交换比例。</p>
+<p class="label">设1吨酒交换 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi></mrow></math> 匹毛呢，则双方严格获利的条件是：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mn>8</mn></mrow><mrow><mn>9</mn></mrow></mfrac><mo>&lt;</mo><mi>p</mi><mo>&lt;</mo><mn>1.2</mn></mrow></math></div>
+<p>葡萄牙希望酒换得更多毛呢，英国希望用更少毛呢换酒。实际比例取决于双方对彼此产品的相互需求强度。</p>
+<p>例如1吨酒交换1匹毛呢，双方均优于在国内自行生产。</p>
+<p>穆勒提出<strong>国际需求方程式</strong>：国际交换比例应使一国全部出口品恰好能够支付全部进口品。比较成本决定交换界限，相互需求决定具体交换条件。<span class="source">【07·第20–22页】</span></p>
+<h3>4. 马歇尔：交换曲线——均衡交换比例如何形成？</h3>
+<p>马歇尔将两国相互需求关系图形化。<span class="source">【09·第30页】</span></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>图中要素</th>
+<th>经济含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>横轴</td>
+<td>E国产品数量</td>
+</tr>
+<tr>
+<td>纵轴</td>
+<td>G国产品数量</td>
+</tr>
+<tr>
+<td>OE曲线</td>
+<td>E国在不同交换条件下愿意出口本国产品、换取G国产品的组合</td>
+</tr>
+<tr>
+<td>OG曲线</td>
+<td>G国愿意提供本国产品、换取E国产品的组合</td>
+</tr>
+<tr>
+<td>交点A</td>
+<td>两国交换意愿一致，形成均衡贸易量和交换比例</td>
+</tr>
+</tbody>
+</table></div>
+<p class="memory"><strong>读图结论</strong>　交点A确定两国实际交换的数量组合，原点与A点连线的斜率表示相应的交换比例。</p>
+<p class="flow"><strong>整条理论线速记：斯密看绝对成本 → 李嘉图看相对成本 → 穆勒看相互需求 → 马歇尔看交换均衡。</strong></p>
+<h2>三、跨章比较与考前速记</h2>
+<h3>1. 六个维度贯通全课</h3>
+<p><strong>优先掌握</strong>　抓住同一问题在不同学派中的答案变化，而不是孤立背诵人物。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>理论演进</th>
+<th>考前辨析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>财富</td>
+<td>重商主义重金银和贸易顺差，重农主义重农业纯产品，斯密重劳动和分工，新古典重资源配置</td>
+<td>财富的表现形式不等于财富的真正来源</td>
+</tr>
+<tr>
+<td>价值</td>
+<td>古典经济学重劳动和生产费用，边际主义重主观边际效用，马歇尔重供求均衡</td>
+<td>使用价值不等于交换价值，总效用不等于边际效用</td>
+</tr>
+<tr>
+<td>分配</td>
+<td>重农主义按纯产品划分阶级，李嘉图关注工资、利润和地租，穆勒强调分配制度可以改变，新古典侧重要素配置</td>
+<td>分配效率与分配公平是不同问题</td>
+</tr>
+<tr>
+<td>危机</td>
+<td>萨伊否认普遍过剩，马尔萨斯承认有效需求不足，西斯蒙第强调制度矛盾，凯恩斯解释非自愿失业</td>
+<td>局部滞销不等于普遍生产过剩</td>
+</tr>
+<tr>
+<td>国家与市场</td>
+<td>重商主义主张国家干预，古典和新古典强调自由竞争，凯恩斯强调宏观调控，新古典综合主张混合经济</td>
+<td>干预的目的、对象和理论依据并不相同</td>
+</tr>
+<tr>
+<td>研究方法</td>
+<td>古典重生产和分配，边际主义重增量与最优化，马歇尔重局部均衡，瓦尔拉斯重一般均衡，凯恩斯重总量分析</td>
+<td>局部与一般、个量与总量、静态与动态不能混同</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="type">【课件】</span>综合<span class="source">【01·第26–30页】</span><span class="source">【02·第38–41页】</span><span class="source">【03·第22、24页】</span><span class="source">【04·第21、23、32页】</span><span class="source">【05·第11、21–22页】</span><span class="source">【07·第37页】</span><span class="source">【08·第3–8、35页】</span><span class="source">【13·第13、18页】</span>。</p>
+<h3>2. 六组容易混淆的概念</h3>
+<p class="label"><strong>① 早期重商主义与晚期重商主义</strong></p>
+<p>早期是货币差额论，禁止货币输出，晚期是贸易差额论，允许货币输出以换回更多货币。二者共同追求金银积累，区别在于实现手段。<span class="source">【02·第41页】</span></p>
+<p class="label"><strong>② 斯密的劳动价值论与生产费用论</strong></p>
+<p>简单商品生产条件下，斯密强调耗费劳动，资本主义条件下，又以工资、利润和地租解释价格构成。劳动的耗费、劳动的支配量和收入构成不能直接画等号。<span class="source">【03·第24页】</span></p>
+<p class="label"><strong>③ 马歇尔的短期与长期均衡</strong></p>
+<p>暂时均衡中供给量固定，需求决定价格，短期可以调整用工和设备利用率，长期生产设备等也可以调整，长久运动中知识、人口和资本发生变化，供给作用更加突出。<span class="source">【09·第21页】</span></p>
+<p class="label"><strong>④ 局部均衡与一般均衡</strong></p>
+<p>马歇尔暂时固定其他条件，研究一个市场，瓦尔拉斯强调各市场相互联系，所有商品市场同时实现供求相等。<span class="source">【08·第35页】</span></p>
+<p class="label"><strong>⑤ 马尔萨斯与凯恩斯的有效需求</strong></p>
+<p>马尔萨斯强调购买愿望必须有购买能力支持，凯恩斯进一步把有效需求纳入决定产量和就业的宏观理论。</p>
+<ul>
+<li>消费倾向偏低 → 消费需求不足。</li>
+<li>资本边际效率偏低 → 投资需求不足。</li>
+<li>流动性偏好增强 → 在货币供给等条件不变时，利率面临上升压力 → 投资受到抑制。</li>
+</ul>
+<p class="flow">三条机制汇合为：<strong>有效需求不足 → 产出下降 → 非自愿失业增加。</strong></p>
+<p><span class="source">【05·第11页】</span><span class="source">【13·第13、18页】</span><span class="source">【14·第3页】</span></p>
+<p class="label"><strong>⑥ 新古典学派、新古典综合派与新古典宏观经济学</strong></p>
+<p>前者以马歇尔等人的价格和资源配置理论为代表，新古典综合派结合传统微观与凯恩斯宏观，后来的新古典宏观经济学强调预期和市场出清。三者名称相近，但产生时期、研究对象和政策结论不同。<span class="source">【01·第25页】</span><span class="source">【14·第20、52–53页】</span></p>
+<h3>3. 考前最后一分钟速记</h3>
+<p><strong>理解即可</strong>　全课研究主题的变化，反映了不同时期社会现实问题的变化。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>时期</th>
+<th>核心现实问题</th>
+<th>理论重心</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16世纪至19世纪初</td>
+<td>怎样富国裕民</td>
+<td>财富生产与经济发展</td>
+</tr>
+<tr>
+<td>19世纪至20世纪初</td>
+<td>为什么收入分配不均</td>
+<td>价值论与分配论</td>
+</tr>
+<tr>
+<td>20世纪30—60年代</td>
+<td>为什么出现大规模失业</td>
+<td>有效需求与宏观调控</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="source">【01·第26–29页】</span></p>
+<p><strong>背景拓展</strong>　这些主题并非相互取代，而是不断叠加。现代经济学仍需同时处理增长、效率、公平、就业和经济稳定问题。</p>
+<h2>四、课堂设问与解答</h2>
+<h3>1.<span class="source">【02·第47页】</span>蒙克莱田是否具有重农主义倾向？</h3>
+<p class="label"><strong>结论：有重视农业的思想倾向，但仍属于重商主义。</strong></p>
+<p><span class="type">【课件】</span>蒙克莱田重视农民和农业，同时坚持财富就是货币、对外贸易是财富源泉，强调商人作用和政府干预。</p>
+<p><span class="type">【据此推论】</span>重农主义的核心是农业能够创造纯产品。蒙克莱田虽然认识到农业的重要性，却没有以农业纯产品理论取代重商主义财富观，因此不能将他直接归入重农学派。<span class="source">【04·第21、23页】</span></p>
+<h3>2.<span class="source">【05·第12页】</span>怎样评价马尔萨斯对中国发展的两项预判？</h3>
+<p class="label"><strong>第一项：廉价而丰富的劳动力将推动中国外销制造业发展。</strong></p>
+<p><span class="type">【据此推论】</span>这一预判的主要方向具有合理性。丰富的劳动力能够降低劳动密集型产品的生产成本，结合国际市场需求，促进出口制造业发展。</p>
+<p>但劳动力成本不是唯一条件，交通运输、技术进步、资本积累和制度环境同样重要。</p>
+<p><span class="type">【课外补充】</span>中国后来形成规模庞大的出口制造业，印证了其主要判断，但进口商品还包括能源、原材料、设备和中间产品，因此其关于进口主要是奢侈品的附带判断存在明显局限。</p>
+<p class="label"><strong>第二项：劳动力转向制造业和外贸可能导致食品短缺。</strong></p>
+<p><span class="type">【据此推论】</span>这一预判揭示了真实风险，但不是必然结果。</p>
+<p>农业劳动力减少，在其他条件不变时可能导致粮食减产，然而，农业机械化、良种推广和生产技术进步能够提高单位劳动产量，国际贸易也可以补充国内供给。</p>
+<p>马尔萨斯低估了技术进步和生产率提高对资源约束的缓解作用。其判断应理解为有条件的风险预警，而不是工业化必然导致饥荒。<span class="source">【05·第7、12页】</span></p>
+<h3>3.<span class="source">【07·第32页】</span>完善的私有财产制度与完善的共产主义制度孰优孰劣？</h3>
+<p class="label"><strong>结论：按照约翰·穆勒的观点，当时无法作出最终判断。</strong></p>
+<p>穆勒认为，在生活资料得到保障以后，人们会越来越重视个人自由和自主。评价两种制度应当考察哪一种更能保障人的独立、自主和自由行动。</p>
+<p>他既承认现实资本主义存在分配不公，也没有断言共产主义必然优越。比较对象是两种制度各自完善后的状态，判断标准则是人的自由与发展。<span class="source">【07·第32、37页】</span></p>
+<h3>4.<span class="source">【08·第24页】</span>为什么决定物品价值的是边际效用？</h3>
+<p><span class="type">【课件】</span>森林中的农民拥有五袋用途不同但品质相同的谷物。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>谷物用途</th>
+<th style="text-align:right">效用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>维持基本生活</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>改善生活</td>
+<td style="text-align:right">8</td>
+</tr>
+<tr>
+<td>饲养家禽</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td>酿酒</td>
+<td style="text-align:right">4</td>
+</tr>
+<tr>
+<td>饲养鹦鹉</td>
+<td style="text-align:right">1</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><strong>结论：边际效用决定的是增加或失去一单位物品所带来的主观满足变化。</strong></p>
+<p>如果失去任意一袋谷物，农民都会优先保留重要用途，放弃饲养鹦鹉。因此，损失的是效用1，而不是最大效用10，也不是平均效用5.8。</p>
+<p>如果只剩四袋，再减少一袋就要放弃酿酒，边际效用上升为4。这说明物品越稀缺，其边际效用通常越高。这里的效用数值并不直接等于市场价格。</p>
+<h3>5.<span class="source">【08·第26页】</span>个人主观评价不同，为什么市场上会形成统一价格？</h3>
+<p class="label"><strong>结论：个人评价是交换的基础，市场竞争使不同评价形成客观交换价格。</strong></p>
+<p><span class="type">【据此推论】</span>假设三个买者对同一商品的最高愿付价格分别为100元、80元和60元，而卖者最低愿售价格为70元。前两位可能参与交易，第三位通常退出。</p>
+<p>在同质商品、信息较充分和竞争充分等条件下，买卖双方不断调整报价，高价卖者面临竞争，低价商品受到争购，价格逐渐趋于一致。</p>
+<p>统一的是市场成交价格，而不是所有人的主观效用。</p>
+<h3>6.<span class="source">【14·第20页】</span>为什么说萨缪尔森实现了第三次大综合？</h3>
+<p class="label"><strong>结论：因为他把传统微观经济学与凯恩斯宏观经济学纳入同一理论体系。</strong></p>
+<p>传统理论主要研究个量问题，以充分就业为分析前提，凯恩斯主义研究总量问题，允许经济在不同就业水平上达到均衡。</p>
+<p>萨缪尔森认为二者能够相互补充：私人部门主要依靠市场机制配置资源，公共部门通过宏观调控促进充分就业和经济稳定，由此形成适应混合经济的新古典综合体系。<span class="source">【14·第7、20页】</span></p>
+<p>其核心不是简单地在政府和市场之间折中，而是说明二者分别解决什么经济问题。</p>
+<h3>7.<span class="source">【14·第21页】</span>什么是经济学？经济学的动态性体现在哪里？</h3>
+<p class="label"><strong>第一问：什么是经济学？</strong></p>
+<p class="label">经济学研究社会如何利用有限资源满足不同需要，具体回答四个基本问题：</p>
+<ol>
+<li>生产什么——产品种类。</li>
+<li>生产多少——生产规模。</li>
+<li>如何生产——技术和要素组合。</li>
+<li>为谁生产——产品与收入分配。</li>
+</ol>
+<p class="label"><strong>第二问：什么是经济学的动态性？</strong></p>
+<p>静态分析主要研究既定条件下的均衡状态，比较静态分析比较条件变化前后的均衡结果，动态分析则进一步研究由一个均衡走向另一个均衡的调整过程、实现可能性和稳定条件。</p>
+<p class="label"><span class="type">【据此推论】</span>例如，市场需求增加后：</p>
+<ul>
+<li>比较静态分析关心新的均衡价格和产量是多少。</li>
+<li>动态分析关心企业怎样扩大生产、价格如何调整，以及市场能否最终达到新均衡。</li>
+</ul>
+<p>受到扰动后，如果经济变量逐渐趋近均衡，属于稳定均衡，如果偏离程度不断扩大，则属于不稳定均衡。</p>
+<p class="memory"><strong>一句速记：静态看均衡，比较静态看前后，动态看路径、能否到达和是否稳定。</strong></p>
+</article><article id="q"><header><div class="kicker">第 07 篇　　 / 　　08 第45页、13 第19页</div><h1>课件原题与完整参考答案</h1><p class="lede">边际革命与古典经济学比较两题，凯恩斯专题六题。</p></header><h2>一、原题数量与完成情况核对</h2>
+<p>本分册仅收录课件正式布置的思考题和课后作业，不重复其他分册中的课堂设问。题目按照原始课件顺序排列，保留原题措辞、标点及问句组合。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>题目来源</th>
+<th>原题编号</th>
+<th style="text-align:right">原题数</th>
+<th style="text-align:right">已答数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="source">【08·第45页】</span>课后思考作业</td>
+<td>08-1、08-2</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td><span class="source">【13·第19页】</span>思考题</td>
+<td>13-1至13-6</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td><strong>08两题、13六题</strong></td>
+<td style="text-align:right"><strong>8</strong></td>
+<td style="text-align:right"><strong>8</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>原题总数</strong>　8道，全部保留原文。</li>
+<li><strong>完整作答</strong>　8道，各题包含的连续小问均已分别回答。</li>
+<li><strong>年份辨析</strong>　瓦尔拉斯《纯粹经济学要义》在 08 第5页标为1873年，第31页标为1874年至1877年。两处记载不同，答题时可写“19世纪70年代”。</li>
+<li><strong>现实资料时限</strong>　13-5采用国家发展改革委2024年7月12日、2025年9月30日公布的材料，13-6以2026年10月13日国际货币基金组织《世界经济展望》为分析时点。</li>
+</ul>
+<p class="label"><strong>出处标记说明：</strong></p>
+<ul>
+<li><span class="type">【课件】</span>：原始课件明确提供的内容。</li>
+<li><span class="type">【据此推论】</span>：根据课件理论及相关事实形成的逻辑推导、个人评价和现实分析。</li>
+<li><span class="type">【课外补充】</span>：标准宏观经济学模型及题目所需的官方现实资料。</li>
+</ul>
+<div class="qnav"><a href="#q08-1"><b>08-1</b>简述边际革命<span>69</span></a><a href="#q08-2"><b>08-2</b>古典与新古典的异同<span>70</span></a><a href="#q13-1"><b>13-1</b>人生经历与个人评价<span>72</span></a><a href="#q13-2"><b>13-2</b>主要著作与代表作<span>74</span></a><a href="#q13-3"><b>13-3</b>学术思想的转折<span>76</span></a><a href="#q13-4"><b>13-4</b>《通论》框架与宏观模型<span>77</span></a><a href="#q13-5"><b>13-5</b>中国政策案例<span>83</span></a><a href="#q13-6"><b>13-6</b>全球经济形势与理论边界<span>85</span></a></div><section class="question" id="q08-1"><button class="show" type="button" aria-expanded="true">收起答案</button><div class="qid">08-1　边际学派 · 课后思考作业</div><h3>简述经济学思想史中的边际革命</h3><div class="answer"><p class="label"><strong>题目出处</strong>　<span class="source">【08·第45页】</span></p>
+<p class="label"><strong>答案出处</strong>　<span class="source">【08·第2、4–8、24、26页】</span><span class="source">【09·第21、31页】</span></p>
+<p class="label"><strong>完整参考答案</strong></p>
+<p>边际革命是指19世纪70年代，经济学家将边际分析方法引入经济学研究，以边际效用理论重新解释价值形成，并推动经济学研究方法、研究对象和理论体系发生重大转变的一场经济思想革命。它标志着古典经济学向新古典经济学的转变。</p>
+<p>边际革命的兴起具有一定的理论背景。以约翰·穆勒为代表的英国古典经济学侧重于生产、成本和价值问题，对消费者行为以及需求在价格决定中的作用缺乏充分分析。随着经济学的发展，传统理论的局限逐渐显现，数学方法的发展也为新的经济分析提供了条件。</p>
+<p>边际革命的三位主要代表人物及其开山著作是：奥地利的门格尔及其《国民经济学原理》、英国的杰文斯及其《政治经济学理论》、法国的瓦尔拉斯及其《纯粹经济学要义》。</p>
+<p>边际革命的主要内容表现为：第一，在研究方法上，引入边际分析及微积分思想，研究经济变量发生微小变化时产生的经济效果。第二，在价值理论上，由古典经济学主要强调客观生产条件，转向重视消费者的主观评价，认为物品的价值取决于其边际效用，而不是总效用或平均效用。第三，在研究对象上，由重视财富生产及其制度条件，转向研究既定制度下消费者和生产者如何实现目标最大化，以及稀缺资源如何得到有效配置。</p>
+<p>边际革命推动了新古典经济学的形成，为现代微观经济学奠定了重要基础。它不仅是研究方法和价值理论的革命，而且由于收入分配理论及政策主张发生变化，也具有政策革命的意义。</p>
+<p class="label"><strong>依据与推导</strong></p>
+<p><span class="type">【课件】</span>边际革命的主要变化可以归纳为以下四个方面。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>古典经济学的主要倾向</th>
+<th>边际主义的主要变化</th>
+<th>出处</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>研究方法</td>
+<td>侧重生产、分配及其规律的分析</td>
+<td>引入边际分析和微积分思想</td>
+<td><span class="source">【08·第4页】</span></td>
+</tr>
+<tr>
+<td>价值理论</td>
+<td>客观价值论</td>
+<td>主观价值论、边际效用论</td>
+<td><span class="source">【08·第8页】</span></td>
+</tr>
+<tr>
+<td>研究重点</td>
+<td>价值的决定因素</td>
+<td>经济主体实现目标最大化的条件</td>
+<td><span class="source">【08·第8页】</span></td>
+</tr>
+<tr>
+<td>研究视角</td>
+<td>财富产生及制度问题</td>
+<td>既定制度下的稀缺资源配置</td>
+<td><span class="source">【08·第4页】</span></td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="type">【课件】</span>以五袋谷物为例，农民依次将谷物用于维持生活、改善生活、饲养家禽、酿酒和养鹦鹉，对应效用分别为10、8、6、4、1。<span class="source">【08·第24页】</span></p>
+<p><span class="type">【据此推论】</span>如果五袋谷物品质相同，农民失去其中任何一袋，都可以重新安排剩余谷物的用途，最终放弃最不重要的养鹦鹉用途。因此，在现有数量下，一袋谷物的边际效用为1。这说明决定其主观价值的是边际效用，而不是最大的效用10。</p>
+<p>不同消费者的主观评价再通过市场交换和竞争形成市场价格，个人效用数值不能直接等同于市场价格。<span class="source">【08·第26页】</span></p>
+<p class="memory"><strong>一句速记</strong>　19世纪70年代，门格尔、杰文斯、瓦尔拉斯以边际分析和主观效用论推动经济学由财富与价值研究转向最优化和资源配置研究。</p>
+</div></section><section class="question" id="q08-2"><button class="show" type="button" aria-expanded="true">收起答案</button><div class="qid">08-2　边际学派 · 课后思考作业</div><h3>你认为古典经济学和新古典经济学有何异同点呢？</h3><div class="answer"><p class="label"><strong>题目出处</strong>　<span class="source">【08·第45页】</span></p>
+<p class="label"><strong>答案出处</strong>　<span class="source">【08·第2–4、8页】</span><span class="source">【09·第2–3、21、31页】</span></p>
+<p class="label"><strong>完整参考答案</strong></p>
+<p class="label"><strong>（1）古典经济学与新古典经济学的共同点</strong></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>古典经济学</th>
+<th>新古典经济学</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>经济行为</td>
+<td>强调个人行为具有自利性</td>
+<td>继承自利行为假设，强调目标最大化</td>
+</tr>
+<tr>
+<td>利益关系</td>
+<td>倾向于认为个人利益与社会利益可以协调</td>
+<td>继承利益和谐的基本观点</td>
+</tr>
+<tr>
+<td>政府作用</td>
+<td>主张最低限度的政府干预</td>
+<td>总体上继承有限政府干预的主张</td>
+</tr>
+<tr>
+<td>财富来源</td>
+<td>土地、劳动、资本及各种经济活动均可增加财富</td>
+<td>承认多种生产要素和经济活动的作用</td>
+</tr>
+<tr>
+<td>市场规律</td>
+<td>认为市场运行具有客观规律</td>
+<td>进一步运用均衡分析研究市场规律</td>
+</tr>
+<tr>
+<td>市场政策</td>
+<td>主张自由竞争，反对垄断</td>
+<td>同样重视自由竞争，反对垄断</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><strong>（2）古典经济学与新古典经济学的不同点</strong></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>古典经济学</th>
+<th>新古典经济学</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>研究对象</td>
+<td>财富的生产、增长、分配及其制度条件</td>
+<td>既定制度下稀缺资源的有效配置</td>
+</tr>
+<tr>
+<td>研究方法</td>
+<td>侧重抽象分析、生产分析及因果关系研究</td>
+<td>广泛运用边际分析、数学方法和均衡分析</td>
+</tr>
+<tr>
+<td>价值理论</td>
+<td>主要属于客观价值论，强调劳动、生产成本等因素</td>
+<td>早期强调主观效用，后来发展为供求综合分析</td>
+</tr>
+<tr>
+<td>研究重点</td>
+<td>财富来源及价值的决定因素</td>
+<td>消费者效用最大化和生产者利润最大化</td>
+</tr>
+<tr>
+<td>价格分析</td>
+<td>更重视生产成本和供给方面</td>
+<td>更加重视需求，并分析供给与需求的相互作用</td>
+</tr>
+<tr>
+<td>分配理论</td>
+<td>重视工资、利润、地租及社会阶级之间的分配关系</td>
+<td>更重视生产要素及其边际贡献</td>
+</tr>
+<tr>
+<td>政策主张</td>
+<td>主张自由竞争，具有相应的收入分配主张</td>
+<td>继承自由竞争思想，但收入分配理论及政策有所变化</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><strong>（3）连贯论述</strong></p>
+<p>我认为，古典经济学和新古典经济学之间既存在明显的继承关系，也存在重要的理论创新。广义的新古典经济学是指19世纪70年代边际革命以后形成和发展起来的多个经济学派，狭义上则主要指以马歇尔为代表的英国剑桥学派。</p>
+<p>二者的共同点主要表现在：都承认经济行为具有自利性，认为个人追求自身利益有可能促进社会利益的改善，都相信市场运行具有一定规律，主张自由竞争、反对垄断，并倾向于限制政府对经济活动的过度干预，同时都承认多种经济资源和经济活动能够促进社会财富增长。</p>
+<p>二者的区别主要表现在研究方法、研究对象和价值理论方面。古典经济学主要研究财富的生产、增长和分配，重视生产成本等客观因素对价值的决定作用。新古典经济学则引入边际分析和均衡分析，将研究重点转向既定制度下稀缺资源的有效配置，强调消费者效用最大化和生产者利润最大化，并更加重视主观效用及需求因素。</p>
+<p>以马歇尔为例，他既继承了古典经济学的生产成本理论，又吸收了边际学派的边际效用理论，认为商品价格由供给和需求共同决定。因此，新古典经济学不是对古典经济学的完全否定，而是在继承基础上的发展和创新。</p>
+<p class="label"><strong>依据与推导</strong></p>
+<p><span class="type">【课件】</span>共同点主要来自<span class="source">【08·第3页】</span><span class="source">【09·第3页】</span>，研究方法和研究对象的区别来自<span class="source">【08·第4页】</span>，价值理论和政策方面的区别来自<span class="source">【08·第8页】</span>。</p>
+<p class="label"><span class="type">【据此推论】</span>马歇尔的理论最能体现二者的继承与发展关系：</p>
+<p class="flow">古典经济学的生产成本理论 → 解释供给方面<br/>
+边际主义的边际效用理论 → 解释需求方面<br/>
+两者相互作用 → 形成均衡价格</p>
+<p>马歇尔还强调时间因素的影响。一般而言，考察时间越短，供给调整越困难，需求对价格的影响越突出，考察时间越长，生产条件与成本调整越充分，供给因素的重要性越明显。<span class="source">【09·第21、31页】</span></p>
+<p><span class="source">【08·第43页】</span>以生产要素边际贡献解释收入分配，是新古典分配理论的重要发展，但不能将所有古典经济学家或新古典经济学家的具体观点完全等同。</p>
+<p class="memory"><strong>一句速记</strong>　共同点是自利、和谐、竞争和有限干预，不同点是从财富生产转向资源配置、从客观价值转向边际效用与供求均衡，马歇尔完成继承与综合。</p>
+</div></section><section class="question" id="q13-1"><button class="show" type="button" aria-expanded="true">收起答案</button><div class="qid">13-1　凯恩斯 · 思考题</div><h3>凯恩斯的人生经历你能概括出来吗？你认为凯恩斯的这些经历中最令你佩服的是那点？</h3><div class="answer"><p class="label"><strong>题目出处</strong>　<span class="source">【13·第19页】</span></p>
+<p class="label"><strong>答案出处</strong>　<span class="source">【13·第3–11页】</span></p>
+<p class="label"><strong>完整参考答案</strong></p>
+<p class="label"><strong>（1）凯恩斯人生经历概括</strong></p>
+<p>约翰·梅纳德·凯恩斯是英国著名经济学家、凯恩斯主义经济学的创始人，也是现代西方宏观经济学理论体系的奠基者。他的一生兼具学术研究、政府任职、公共政策实践和国际经济事务参与等多重经历。</p>
+<p class="label"><strong>凯恩斯人生经历与思想发展纵向年表</strong></p>
+<div class="scroller compact"><table>
+<thead>
+<tr>
+<th>年份或阶段</th>
+<th>关键经历</th>
+<th>著作</th>
+<th>观点发生了什么变化</th>
+<th>证据页</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1883年6月5日</td>
+<td>出生于英国剑桥市，成长于具有良好教育条件的家庭</td>
+<td>—</td>
+<td>奠定早期教育基础</td>
+<td><span class="source">【13·第3页】</span></td>
+</tr>
+<tr>
+<td>1902年</td>
+<td>从伊顿公学毕业后进入剑桥大学学习数学</td>
+<td>—</td>
+<td>接受数学训练</td>
+<td><span class="source">【13·第3页】</span></td>
+</tr>
+<tr>
+<td>1905年</td>
+<td>毕业后在剑桥大学师从马歇尔</td>
+<td>—</td>
+<td>接受马歇尔的新古典经济学体系</td>
+<td><span class="source">【13·第3、9页】</span></td>
+</tr>
+<tr>
+<td>1906年</td>
+<td>进入英国政府印度事务部任职</td>
+<td>—</td>
+<td>接触现实财政和货币问题</td>
+<td><span class="source">【13·第4页】</span></td>
+</tr>
+<tr>
+<td>1908年</td>
+<td>开始在剑桥大学任教</td>
+<td>—</td>
+<td>从事经济学教学与研究</td>
+<td><span class="source">【13·第4页】</span></td>
+</tr>
+<tr>
+<td>1911年起</td>
+<td>长期担任《经济学杂志》主编</td>
+<td>—</td>
+<td>深入参与英国经济学界的学术活动</td>
+<td><span class="source">【13·第4–5页】</span></td>
+</tr>
+<tr>
+<td>1913—1914年</td>
+<td>参与印度通货与财政事务</td>
+<td>《印度的通货与金融》</td>
+<td>主要研究货币金融问题</td>
+<td><span class="source">【13·第4、6页】</span></td>
+</tr>
+<tr>
+<td>第一次世界大战期间</td>
+<td>在英国财政部任职</td>
+<td>—</td>
+<td>参与国家财政实践</td>
+<td><span class="source">【13·第4页】</span></td>
+</tr>
+<tr>
+<td>1919年</td>
+<td>参加巴黎和会，因反对向德国索取过重赔款而辞职</td>
+<td>《凡尔赛和约的经济后果》</td>
+<td>从经济后果角度批评现实政策</td>
+<td><span class="source">【13·第4、6页】</span></td>
+</tr>
+<tr>
+<td>1921—1923年</td>
+<td>继续学术研究</td>
+<td>《概率论》《货币改革论》</td>
+<td>重视货币管理和物价稳定</td>
+<td><span class="source">【13·第6–7、9页】</span></td>
+</tr>
+<tr>
+<td>1926年</td>
+<td>公开反思自由放任政策</td>
+<td>《自由放任主义的终结》</td>
+<td>逐渐转向国家干预经济</td>
+<td><span class="source">【13·第7页】</span></td>
+</tr>
+<tr>
+<td>1929年</td>
+<td>支持通过公共工程减少失业</td>
+<td>《劳合·乔治能胜任吗？对自由党誓言的审查》</td>
+<td>认识到公共支出的直接及间接就业作用</td>
+<td><span class="source">【13·第7、10页】</span></td>
+</tr>
+<tr>
+<td>1930年</td>
+<td>参与政府经济咨询工作</td>
+<td>《货币论》</td>
+<td>进一步研究储蓄、投资和货币问题</td>
+<td><span class="source">【13·第4、8页】</span></td>
+</tr>
+<tr>
+<td>1936年</td>
+<td>建立独立的宏观经济理论体系</td>
+<td>《就业、利息和货币通论》</td>
+<td>以有效需求解释产量和就业水平</td>
+<td><span class="source">【13·第8、10–11页】</span></td>
+</tr>
+<tr>
+<td>第二次世界大战期间</td>
+<td>参与英国财政政策制定</td>
+<td>《如何筹措战费：J.M.凯恩斯为财政大臣提出的基本计划》</td>
+<td>将经济理论运用于战时财政</td>
+<td><span class="source">【13·第5、8页】</span></td>
+</tr>
+<tr>
+<td>1941年</td>
+<td>出任英格兰银行董事</td>
+<td>—</td>
+<td>参与重要金融事务</td>
+<td><span class="source">【13·第5页】</span></td>
+</tr>
+<tr>
+<td>1944年</td>
+<td>率英国代表团参加布雷顿森林国际货币金融会议</td>
+<td>—</td>
+<td>参与战后国际货币金融制度建设</td>
+<td><span class="source">【13·第5页】</span></td>
+</tr>
+<tr>
+<td>1945年</td>
+<td>作为英国首席代表参加对美借款谈判</td>
+<td>—</td>
+<td>参与战后国际经济事务</td>
+<td><span class="source">【13·第5页】</span></td>
+</tr>
+<tr>
+<td>1946年</td>
+<td>参加相关国际金融机构成立后的首次会议，4月21日逝世</td>
+<td>—</td>
+<td>结束其学术和公共政策生涯</td>
+<td><span class="source">【13·第5页】</span></td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><strong>可直接书写的经历概括：</strong></p>
+<p>凯恩斯于1883年出生于英国剑桥，早年进入剑桥大学学习数学，后来师从马歇尔，接受新古典经济学教育。毕业后，他先后在英国政府印度事务部、剑桥大学和英国财政部工作，既从事经济学研究，又积极参与经济政策实践。</p>
+<p>1919年，凯恩斯作为英国财政部代表参加巴黎和会，因反对向德国索取过重赔款而辞职，并发表《凡尔赛和约的经济后果》，由此成名。20世纪20年代以后，面对英国长期萧条和严重失业，他逐渐反思传统自由放任思想，主张政府干预经济。1936年，他出版《就业、利息和货币通论》，创立了以有效需求理论为核心的宏观经济学体系，引发了凯恩斯革命。</p>
+<p>第二次世界大战期间及战后，他继续参与英国财政事务和国际经济制度建设。1944年，他率领英国代表团参加布雷顿森林会议，1946年逝世。</p>
+<p class="label"><strong>（2）最令我佩服的经历及原因——个人评价示范</strong></p>
+<p>凯恩斯的人生经历中，最令我佩服的是他在1919年巴黎和会上坚持自己的经济判断，因反对向德国索取过重赔款而辞职，并通过著作公开表达自己的观点。</p>
+<p>我认为，这一经历体现了凯恩斯独立思考、坚持学术原则和勇于承担社会责任的精神。他并没有因为自己担任政府代表，就无条件服从当时占据优势的政治意见，而是从经济恢复、国际贸易和欧洲长期稳定的角度分析赔款政策可能产生的后果。</p>
+<p>更值得肯定的是，他能够把经济学知识运用于现实问题，并愿意为自己的判断承担个人职业上的代价。这说明优秀的经济学家不仅要具备理论研究能力，还应具有独立判断现实问题的勇气和对社会长期利益负责的态度。</p>
+<p class="label"><strong>依据与推导</strong></p>
+<p><span class="type">【课件】</span>1919年参加巴黎和会、反对过重赔款、辞职及发表相关著作，均见<span class="source">【13·第4、6页】</span>。</p>
+<p class="label"><span class="type">【据此推论】</span>这一经历值得佩服的原因可以形成完整的评价链条：</p>
+<p class="flow">现实政策存在争议 → 运用经济学分析长期后果 → 坚持独立判断 → 辞职并公开论证 → 体现学术勇气与社会责任。</p>
+<p>个人评价属于开放性问题，关键在于以具体史实支撑评价，而不是简单赞美其学术地位。</p>
+<p class="memory"><strong>一句速记</strong>　剑桥求学、政府任职、巴黎辞职、反思放任、《通论》革命、参与战后重建，最令人佩服的是坚持独立判断并承担社会责任。</p>
+</div></section><section class="question" id="q13-2"><button class="show" type="button" aria-expanded="true">收起答案</button><div class="qid">13-2　凯恩斯 · 思考题</div><h3>凯恩斯的主要著作有哪些？其中最著名的是什么？</h3><div class="answer"><p class="label"><strong>题目出处</strong>　<span class="source">【13·第19页】</span></p>
+<p class="label"><strong>答案出处</strong>　<span class="source">【13·第3、6–8、11–13页】</span></p>
+<p class="label"><strong>完整参考答案</strong></p>
+<p class="label"><strong>（1）凯恩斯的主要著作有哪些？</strong></p>
+<p>凯恩斯一生著述丰富，其研究内容涉及货币金融、概率理论、国际经济关系、失业问题、财政政策和宏观经济理论等多个领域。按照课件所列时间，其主要著作及重要文章如下。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>年份</th>
+<th>主要著作或文章</th>
+<th>主要内容及地位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1913年</td>
+<td>《印度的通货与金融》</td>
+<td>第一部经济学著作，研究印度货币金融制度</td>
+</tr>
+<tr>
+<td>1919年</td>
+<td>《凡尔赛和约的经济后果》</td>
+<td>批评对德国索取过重赔款的计划，是其早期成名作</td>
+</tr>
+<tr>
+<td>1921年</td>
+<td>《概率论》</td>
+<td>研究概率理论及相关逻辑问题</td>
+</tr>
+<tr>
+<td>1923年</td>
+<td>《货币改革论》</td>
+<td>反对通货紧缩，主张管理通货、稳定物价</td>
+</tr>
+<tr>
+<td>1926年</td>
+<td>《自由放任主义的终结》</td>
+<td>反思自由放任主义，强调对经济进行明智管理</td>
+</tr>
+<tr>
+<td>1929年</td>
+<td>《劳合·乔治能胜任吗？对自由党誓言的审查》</td>
+<td>与亨德森合写，论证公共工程增加就业的作用</td>
+</tr>
+<tr>
+<td>1930年</td>
+<td>《货币论》</td>
+<td>研究货币、储蓄与投资的关系，属于重要过渡性著作</td>
+</tr>
+<tr>
+<td>1932年（课件列示）</td>
+<td>《劝说集》</td>
+<td>反映其对现实经济问题和经济政策的思考</td>
+</tr>
+<tr>
+<td>1936年</td>
+<td><strong>《就业、利息和货币通论》</strong></td>
+<td>建立以有效需求理论为核心的宏观经济理论体系</td>
+</tr>
+<tr>
+<td>1940年</td>
+<td>《如何筹措战费：J.M.凯恩斯为财政大臣提出的基本计划》</td>
+<td>研究英国战时财政与战争经费筹措问题</td>
+</tr>
+</tbody>
+</table></div>
+<p>以上书名和年份按照<span class="source">【13·第6–8页】</span>整理。</p>
+<p>凯恩斯早期的著作主要集中于货币金融和现实经济政策问题，如《印度的通货与金融》《凡尔赛和约的经济后果》和《货币改革论》。随着英国经济萧条和失业问题日益突出，他逐渐将研究重点转向政府干预、储蓄与投资关系以及就业水平的决定问题，先后发表《自由放任主义的终结》《货币论》等著作，最终形成了自己的宏观经济理论体系。</p>
+<p class="label"><strong>（2）其中最著名的是什么？</strong></p>
+<p>凯恩斯最著名、最具有代表性的著作是1936年出版的<strong>《就业、利息和货币通论》</strong>，简称《通论》。</p>
+<p>该书突破了传统经济学关于市场能够自动实现充分就业的观点，提出有效需求理论，认为资本主义经济即使达到均衡状态，也可能存在大量非自愿失业。消费需求和投资需求的不足，会使社会实际产量和就业水平低于充分就业水平。</p>
+<p>在此基础上，凯恩斯主张政府运用财政政策和货币政策调节社会总需求，特别是在经济萧条时期，通过扩大公共支出和投资来增加产量与就业。</p>
+<p>《通论》的出版引起了经济学理论和政策思想的重大变化，被称为“凯恩斯革命”，为现代宏观经济学的形成和发展奠定了重要基础。</p>
+<p class="label"><strong>依据与推导</strong></p>
+<p><span class="type">【课件】</span>《货币论》虽然对储蓄与投资的关系提出了新见解，但尚未解决就业水平的决定问题。《通论》则在就业、利息、工资和货币理论等方面突破了传统经济学。<span class="source">【13·第8页】</span></p>
+<p class="label"><span class="type">【据此推论】</span>三部容易混淆的著作应当明确区分：</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>著作</th>
+<th>最重要的定位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>《凡尔赛和约的经济后果》</td>
+<td>早期成名作</td>
+</tr>
+<tr>
+<td>《货币论》</td>
+<td>从货币理论走向宏观就业理论的过渡性著作</td>
+</tr>
+<tr>
+<td>《就业、利息和货币通论》</td>
+<td>最著名的代表作，凯恩斯革命的标志</td>
+</tr>
+</tbody>
+</table></div>
+<p class="memory"><strong>一句速记</strong>　《和约》使凯恩斯成名，《货币论》体现理论过渡，1936年《通论》奠定其宏观经济学奠基者的地位。</p>
+</div></section><section class="question" id="q13-3"><button class="show" type="button" aria-expanded="true">收起答案</button><div class="qid">13-3　凯恩斯 · 思考题</div><h3>凯恩斯的学术思想你认为经历了什么样的转折？</h3><div class="answer"><p class="label"><strong>题目出处</strong>　<span class="source">【13·第19页】</span></p>
+<p class="label"><strong>答案出处</strong>　<span class="source">【13·第7–11、13–18页】</span><span class="source">【14·第3页】</span></p>
+<p class="label"><strong>完整参考答案</strong></p>
+<p>我认为，凯恩斯的学术思想经历了从马歇尔新古典经济学的追随者到独立宏观经济学理论体系创立者的转变。这一转变主要表现为从强调货币和物价稳定转向研究产量与就业的决定，从相信传统市场调节机制转向主张政府积极干预经济。</p>
+<p><strong>第一，早期是马歇尔经济学的追随者阶段。</strong>凯恩斯早年师从马歇尔，接受了新古典经济学的基本理论，并试图将其运用于货币领域。第一次世界大战以后，英国出现长期经济萧条和严重失业。他最初认为，通货紧缩和物价不稳定是经济失调的重要原因，可以通过中央银行调节利率，使投资与储蓄趋于均衡，从而稳定物价、缓解失业。</p>
+<p><strong>第二，20世纪20年代中后期逐渐反思自由放任主义。</strong>面对英国经济持续低迷的现实，凯恩斯开始怀疑仅仅依靠市场自发调节和货币政策能否解决失业问题。1926年，他发表《自由放任主义的终结》，强调国家对经济进行明智管理的必要性。1929年，他支持通过公共工程减少失业，认识到公共支出不仅能够直接创造就业，还可以通过增加居民收入和消费间接扩大就业。</p>
+<p><strong>第三，20世纪30年代形成独立的理论体系。</strong>世界经济大危机进一步暴露了传统经济学在解释长期失业方面的局限。凯恩斯逐渐将研究重点从货币、利率和物价转向收入、产量与就业的决定。1936年出版的《就业、利息和货币通论》提出有效需求理论，认为市场经济可能长期处于低于充分就业的均衡状态，因此需要政府通过财政政策等手段扩大有效需求。</p>
+<p>这一转折不仅改变了凯恩斯个人的研究方向，也推动了现代宏观经济学的形成。</p>
+<p class="label"><strong>依据与推导</strong></p>
+<p><span class="type">【课件】</span>课件将其思想发展明确划分为“马歇尔的追随者阶段”和“自身体系的形成”两个主要阶段。<span class="source">【13·第9–10页】</span></p>
+<p>为便于理解，可以进一步将中间的政策转向单独列出。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>主要现实问题</th>
+<th>理论认识</th>
+<th>政策主张</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>早期追随阶段</td>
+<td>通货紧缩、物价波动</td>
+<td>重视货币、利率和物价稳定</td>
+<td>主要依靠货币政策</td>
+</tr>
+<tr>
+<td>20世纪20年代中后期</td>
+<td>英国长期萧条、失业严重</td>
+<td>开始怀疑自由放任政策</td>
+<td>国家干预、公共工程</td>
+</tr>
+<tr>
+<td>1930年代体系形成阶段</td>
+<td>世界经济大危机、大规模失业</td>
+<td>有效需求决定产量和就业</td>
+<td>积极财政政策与宏观调控</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><strong>其中最关键的理论转折，是对储蓄与投资均衡关系的重新认识。</strong></p>
+<p><span class="type">【课件】</span>在《货币论》中，凯恩斯主要从储蓄与投资关系出发研究利率和物价问题，此后，他转而将储蓄与投资的均衡关系用于解释产量和就业水平的决定。<span class="source">【13·第10页】</span></p>
+<p><span class="type">【据此推论】</span>如果居民增加储蓄而企业没有相应增加投资，社会计划支出就可能不足。企业由于产品销售困难而减少生产和雇佣，最终收入下降，储蓄也随之调整。由此可见，储蓄与投资可以在较低收入和就业水平上实现均衡，均衡并不必然意味着充分就业。</p>
+<p>这也是凯恩斯突破传统理论的关键所在。他并非完全否定货币政策，而是认识到在严重萧条时期，单靠货币政策可能不足以恢复充分就业。</p>
+<p class="memory"><strong>一句速记</strong>　从马歇尔的追随者到凯恩斯主义创立者，从货币物价转向产量就业，从自由放任转向政府干预，关键是重新解释储蓄与投资均衡。</p>
+</div></section><section class="question" id="q13-4"><button class="show" type="button" aria-expanded="true">收起答案</button><div class="qid">13-4　凯恩斯 · 思考题</div><h3>凯恩斯的《通论》的主要理论框架是什么呢？用宏观经济学的知识应该如何表述和概括呢？</h3><div class="answer"><p class="label"><strong>题目出处</strong>　<span class="source">【13·第19页】</span></p>
+<p class="label"><strong>答案出处</strong>　<span class="source">【13·第10、12–18页】</span><span class="source">【14·第3、8–9页】</span></p>
+<p class="label"><strong>完整参考答案</strong></p>
+<p class="label"><strong>（1）凯恩斯《通论》的主要理论框架是什么？</strong></p>
+<p>凯恩斯的《就业、利息和货币通论》以有效需求理论为核心，主要包括有效需求理论、乘数理论、利息理论和工资理论，以及相应的经济政策主张。其主要研究目的是解释市场经济中产量和就业水平如何决定，以及为什么会出现持续的大规模非自愿失业。</p>
+<p>凯恩斯认为，有效需求是指社会总供给价格与总需求价格达到均衡时的社会总需求。就业水平取决于有效需求的大小，而有效需求主要由消费需求和投资需求构成。在自由放任条件下，由于消费倾向、资本边际效率和流动性偏好等因素的作用，社会有效需求可能不足。</p>
+<p>首先，随着收入增加，消费虽然也会增加，但消费增加的幅度通常小于收入增加的幅度，因而产生需要由投资弥补的需求缺口。其次，随着投资增加，资本边际效率可能递减，企业预期收益下降，从而削弱投资意愿。最后，人们具有流动性偏好，在货币供给既定的情况下，持有货币的愿望增强可能推动利率上升，进一步抑制投资。</p>
+<p>当投资需求不足以弥补收入与消费之间的差额时，就会出现有效需求不足，企业减少生产和雇佣，社会经济可能在低于充分就业的水平上达到均衡，形成非自愿失业。</p>
+<p>因此，凯恩斯主张政府积极干预经济，通过扩大公共投资、增加财政支出和适当调节利率来扩大有效需求，并利用乘数效应增加国民收入和就业，实现经济稳定。</p>
+<p class="label"><strong>《通论》主要理论框架总览</strong></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>理论组成</th>
+<th>主要回答的问题</th>
+<th>核心结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有效需求理论</td>
+<td>为什么会出现持续失业</td>
+<td>有效需求不足使经济可能停留在低于充分就业的均衡</td>
+</tr>
+<tr>
+<td>乘数理论</td>
+<td>为什么增加投资能够带来更多收入</td>
+<td>初始支出通过收入和消费的连续增加产生放大效应</td>
+</tr>
+<tr>
+<td>利息理论</td>
+<td>利率如何决定并影响投资</td>
+<td>货币供求及流动性偏好影响利率，利率进一步影响投资</td>
+</tr>
+<tr>
+<td>工资理论</td>
+<td>为什么降低工资不能保证充分就业</td>
+<td>普遍降低货币工资可能压低收入和消费，未必扩大总就业</td>
+</tr>
+<tr>
+<td>经济政策主张</td>
+<td>如何缓解经济萧条和失业</td>
+<td>政府通过财政政策、货币政策调节有效需求</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="type">【课件】</span>第12页分为四项，表中将利息与工资分列。<span class="source">【13·第12页】</span>有效需求及三个基本心理因素见<span class="source">【13·第13–18页】</span>。</p>
+<p><span class="type">【课外补充】</span>表中关于普遍降低货币工资可能影响消费和就业的解释，是对凯恩斯工资理论的补充概括。</p>
+<p class="label"><strong>有效需求不足的形成机制</strong></p>
+<p class="label">根据<span class="source">【13·第18页】</span>原图结构整理：</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-label="消费和投资需求不足导致有效需求不足，非自愿失业增加" style="display:block;width:100%;height:auto;max-width:720px;margin:auto"><rect width="720" height="300" fill="#faf8f3"/><g font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#1b3234"><rect x="15" y="18" width="216" height="68" rx="7" fill="#e1eee7"/><text x="123" y="59" font-size="18" text-anchor="middle" font-weight="700" fill="#14564e">边际消费倾向偏低</text><rect x="15" y="116" width="216" height="68" rx="7" fill="#e1eee7"/><text x="123" y="157" font-size="18" text-anchor="middle" font-weight="700" fill="#14564e">资本边际效率偏低</text><rect x="15" y="214" width="216" height="68" rx="7" fill="#e1eee7"/><text x="123" y="242" font-size="18" text-anchor="middle" font-weight="700" fill="#14564e">流动性偏好增强</text><text x="123" y="268" font-size="16" text-anchor="middle" font-weight="400" fill="#1b3234">货币供给不变，利率上升</text><rect x="277" y="24" width="146" height="56" rx="7" fill="#f8e6d7"/><text x="350" y="59" font-size="18" text-anchor="middle" font-weight="700" fill="#1b3234">消费需求不足</text><rect x="277" y="171" width="146" height="56" rx="7" fill="#f8e6d7"/><text x="350" y="206" font-size="18" text-anchor="middle" font-weight="700" fill="#1b3234">投资需求不足</text><path d="M231 52H269" stroke="#14564e" stroke-width="2.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M276 52l-10 -5v10Z" fill="#14564e"/><path d="M231 150H253V199H269" stroke="#14564e" stroke-width="2.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M276 199l-10 -5v10Z" fill="#14564e"/><path d="M231 248H253V199" stroke="#14564e" stroke-width="2.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><circle cx="253" cy="199" r="3.5" fill="#14564e"/><path d="M423 52H457V126H486" stroke="#14564e" stroke-width="2.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M494 126l-10 -5v10Z" fill="#14564e"/><path d="M423 199H457V126" stroke="#14564e" stroke-width="2.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><circle cx="457" cy="126" r="3.5" fill="#14564e"/><rect x="495" y="96" width="208" height="60" rx="7" fill="#14564e"/><text x="599" y="133" font-size="19" text-anchor="middle" font-weight="700" fill="#ffffff">有效需求不足</text><path d="M599 156V211" stroke="#14564e" stroke-width="2.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M599 219l-5 -10h10Z" fill="#14564e"/><rect x="495" y="220" width="208" height="60" rx="7" fill="#b85830"/><text x="599" y="257" font-size="19" text-anchor="middle" font-weight="700" fill="#ffffff">非自愿失业增加</text></g></svg><figcaption><strong>有效需求与就业</strong>其他条件不变，货币供给给定。沿消费和投资两条渠道读图。</figcaption></figure>
+<p class="memory"><strong>读图结论</strong>　消费倾向主要影响消费需求，资本边际效率和流动性偏好主要影响投资需求，消费与投资需求不足共同造成有效需求不足，最终导致产量下降和非自愿失业。</p>
+<p>这里的“灵活偏好”与“流动性偏好”是同一理论概念在不同课件中的表述。<span class="source">【13·第13–18页】</span><span class="source">【14·第3页】</span></p>
+<hr/>
+<p class="label"><strong>（2）用宏观经济学的知识应该如何表述和概括？</strong></p>
+<p>从现代宏观经济学的角度看，凯恩斯的理论可以概括为以总需求决定短期均衡产出和就业的国民收入决定理论。在价格相对稳定、社会存在闲置生产能力和非自愿失业的条件下，企业主要根据市场需求决定生产规模，因而总需求的变化会导致实际产出和就业水平发生变化。</p>
+<p>当消费和投资需求不足时，均衡国民收入可能低于充分就业国民收入。此时，政府可以通过增加财政支出、扩大公共投资等方式提高总需求，并通过乘数效应带动国民收入和就业进一步增加。</p>
+<p>运用后来发展起来的IS–LM模型，还可以将凯恩斯的理论概括为产品市场和货币市场共同决定均衡收入与利率的理论，从而分析财政政策和货币政策对国民收入及就业的影响。</p>
+<p class="label"><strong>① 两部门国民收入决定模型</strong></p>
+<p><span class="type">【课外补充】</span>假设经济中只有居民和企业，不考虑政府与对外贸易。</p>
+<p class="label">国民收入均衡条件为：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi><mo>=</mo><mi>C</mi><mo>+</mo><mi>I</mi></mrow></math></div>
+<p class="label">其中：</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>符号</th>
+<th>经济含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi></mrow></math></td>
+<td>国民收入或总产出</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi></mrow></math></td>
+<td>消费支出</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi></mrow></math></td>
+<td>计划投资支出</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>S</mi></mrow></math></td>
+<td>储蓄</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label">由于收入在消费和储蓄之间分配：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi><mo>=</mo><mi>C</mi><mo>+</mo><mi>S</mi></mrow></math></div>
+<p class="label">因此，产品市场均衡时：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>+</mo><mi>S</mi><mo>=</mo><mi>C</mi><mo>+</mo><mi>I</mi></mrow></math></div>
+<p class="label">得到：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>S</mi><mo>=</mo><mi>I</mi></mrow></math></div>
+<p><strong>经济含义</strong>　计划储蓄与计划投资相等是该简化模型中的产品市场均衡条件，但这种均衡并不一定对应充分就业。</p>
+<p>例如，企业投资意愿下降，产品销售不足，企业削减生产，国民收入下降，进而使储蓄减少。最终储蓄与投资可能重新相等，但经济已经停留在较低收入和就业水平。</p>
+<hr/>
+<p class="label"><strong>② 消费函数与有效需求不足</strong></p>
+<p class="label"><span class="type">【课外补充】</span>采用简单的线性消费函数：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>C</mi><mo>=</mo><msub><mi>C</mi><mn>0</mn></msub><mo>+</mo><mi>c</mi><mi>Y</mi></mrow></math></div>
+<p class="label">其中：</p>
+<ul>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>C</mi><mn>0</mn></msub></mrow></math>表示自发消费，即不随当期收入变化的消费部分。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi></mrow></math>表示边际消费倾向。</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0</mn><mo>&lt;</mo><mi>c</mi><mo>&lt;</mo><mn>1</mn></mrow></math>，表示新增收入只有一部分转化为新增消费。</li>
+</ul>
+<p class="label">边际消费倾向的定义为：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>C</mi></mrow><mrow><mi>Δ</mi><mi>Y</mi></mrow></mfrac></mrow></math></div>
+<p class="label">假设居民收入增加100元，消费增加80元，则：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mo>=</mo><mfrac><mrow><mn>80</mn></mrow><mrow><mn>100</mn></mrow></mfrac><mo>=</mo><mn>0.8</mn></mrow></math></div>
+<p>剩余20元转化为新增储蓄。如果没有相应的新增投资等支出弥补这一差额，就可能形成需求不足。</p>
+<p class="label">将消费函数代入两部门均衡方程：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi><mo>=</mo><msub><mi>C</mi><mn>0</mn></msub><mo>+</mo><mi>c</mi><mi>Y</mi><mo>+</mo><mi>I</mi></mrow></math></div>
+<p class="label">整理得：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi><mo>−</mo><mi>c</mi><mi>Y</mi><mo>=</mo><msub><mi>C</mi><mn>0</mn></msub><mo>+</mo><mi>I</mi></mrow></math></div>
+<p class="label">因此：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi><mo>=</mo><mfrac><mrow><msub><mi>C</mi><mn>0</mn></msub><mo>+</mo><mi>I</mi></mrow><mrow><mn>1</mn><mo>−</mo><mi>c</mi></mrow></mfrac></mrow></math></div>
+<p><strong>经济含义</strong>　在其他条件不变时，自发消费和投资减少，均衡国民收入就会下降，进而可能影响就业。</p>
+<p>需要注意，线性消费函数假设边际消费倾向为常数，是一种简化表达，课件所讲的边际消费倾向递减属于更一般的理论描述。</p>
+<hr/>
+<p class="label"><strong>③ 乘数理论与政府财政政策</strong></p>
+<p><span class="type">【课件】</span>凯恩斯在支持公共工程时已经认识到，公共工程不仅直接增加就业，还可以通过工人收入增加，间接扩大其他部门的就业。<span class="source">【13·第10页】</span></p>
+<p class="label"><span class="type">【课外补充】</span>加入政府部门。假设税收为零，投资外生且固定，价格不变，暂不考虑对外贸易及利率反馈：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi><mo>=</mo><mi>C</mi><mo>+</mo><mi>I</mi><mo>+</mo><mi>G</mi></mrow></math></div>
+<p>其中，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>G</mi></mrow></math>表示政府购买支出。</p>
+<p class="label">代入消费函数：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi><mo>=</mo><msub><mi>C</mi><mn>0</mn></msub><mo>+</mo><mi>c</mi><mi>Y</mi><mo>+</mo><mi>I</mi><mo>+</mo><mi>G</mi></mrow></math></div>
+<p class="label">整理得到均衡国民收入：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi><mo>=</mo><mfrac><mrow><msub><mi>C</mi><mn>0</mn></msub><mo>+</mo><mi>I</mi><mo>+</mo><mi>G</mi></mrow><mrow><mn>1</mn><mo>−</mo><mi>c</mi></mrow></mfrac></mrow></math></div>
+<p class="label">政府购买支出乘数为：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>k</mi><mi>G</mi></msub><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>Y</mi></mrow><mrow><mi>Δ</mi><mi>G</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>1</mn><mo>−</mo><mi>c</mi></mrow></mfrac></mrow></math></div>
+<p class="label">假设边际消费倾向为0.8，政府增加100亿元购买支出，则：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>k</mi><mi>G</mi></msub><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>1</mn><mo>−</mo><mn>0.8</mn></mrow></mfrac><mo>=</mo><mn>5</mn></mrow></math></div>
+<p class="label">在上述简化条件下：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Δ</mi><mi>Y</mi><mo>=</mo><mn>5</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>500</mn><mtext>亿元</mtext></mrow></math></div>
+<p class="label">其传导过程为：</p>
+<p class="flow">政府增加100亿元支出 → 第一轮收入增加100亿元 → 第二轮消费增加80亿元 → 第三轮消费增加64亿元 → 各轮新增消费逐轮递减 → 累计收入增量趋近500亿元。</p>
+<p><strong>经济含义</strong>　初始财政支出可以通过收入和消费之间的循环产生放大效应，这就是乘数作用。</p>
+<p>上述数字只是理论演算，不代表现实中的财政支出一定能够产生5倍效果。税收、进口、利率上升、挤出效应及生产能力约束都会影响实际乘数。</p>
+<hr/>
+<p class="label"><strong>④ 利息理论与投资决定</strong></p>
+<p><span class="type">【课件】</span>资本边际效率与市场利率共同影响企业的投资意愿，利率则受到货币供求和流动性偏好的影响。<span class="source">【13·第15–16页】</span></p>
+<p class="label"><span class="type">【课外补充】</span>可以将计划投资函数简化为：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>I</mi><mo>=</mo><msub><mi>I</mi><mn>0</mn></msub><mo>−</mo><mi>b</mi><mi>r</mi><mo>,</mo><mspace width="2em"></mspace><mi>b</mi><mo>&gt;</mo><mn>0</mn></mrow></math></div>
+<p>其中，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>I</mi><mn>0</mn></msub></mrow></math>表示自发投资，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>r</mi></mrow></math>表示利率，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>b</mi></mrow></math>表示投资对于利率变化的敏感程度。</p>
+<p class="label">其他条件不变时：</p>
+<ul>
+<li>利率上升，投资减少。</li>
+<li>利率下降，投资增加。</li>
+<li>企业预期收益恶化，即使利率下降，投资也可能不明显增加。</li>
+</ul>
+<p class="label">资本边际效率与利率的比较关系如下：</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较关系</th>
+<th>企业投资意愿</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>资本边际效率高于市场利率</td>
+<td>具有扩大投资的动力</td>
+</tr>
+<tr>
+<td>资本边际效率等于市场利率</td>
+<td>接近边际投资均衡状态</td>
+</tr>
+<tr>
+<td>资本边际效率低于市场利率</td>
+<td>新增投资受到抑制</td>
+</tr>
+</tbody>
+</table></div>
+<p>这说明，在经济严重萧条、企业家信心不足时，单纯依靠降息可能难以充分恢复投资需求，财政政策因而具有重要作用。</p>
+<hr/>
+<p class="label"><strong>⑤ IS–LM模型对凯恩斯理论的进一步概括</strong></p>
+<p><span class="type">【课件】</span>IS–LM模型是英国经济学家希克斯在《通论》出版以后提出的简化概括，用于分析产品市场与货币市场如何共同决定收入和利率。<span class="source">【14·第8–9页】</span></p>
+<p class="label"><strong>特别注意：IS–LM模型不是凯恩斯1936年《通论》原著中的模型图。</strong></p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较项目</th>
+<th>IS曲线</th>
+<th>LM曲线</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对应市场</td>
+<td>产品市场</td>
+<td>货币市场</td>
+</tr>
+<tr>
+<td>均衡条件</td>
+<td>计划总支出等于产出</td>
+<td>货币供给等于货币需求</td>
+</tr>
+<tr>
+<td>主要变量</td>
+<td>投资、储蓄、收入、利率</td>
+<td>货币供给、货币需求、收入、利率</td>
+</tr>
+<tr>
+<td>一般形状</td>
+<td>向右下方倾斜</td>
+<td>向右上方倾斜</td>
+</tr>
+<tr>
+<td>经济含义</td>
+<td>利率下降促进投资和收入增加</td>
+<td>收入增加使交易性货币需求增加，利率上升</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label">在简化的封闭经济模型中：</p>
+<p class="label"><strong>IS曲线：</strong></p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi><mo>=</mo><mi>C</mi><mo stretchy="false">(</mo><mi>Y</mi><mo>−</mo><mi>T</mi><mo stretchy="false">)</mo><mo>+</mo><mi>I</mi><mo stretchy="false">(</mo><mi>r</mi><mo stretchy="false">)</mo><mo>+</mo><mi>G</mi></mrow></math></div>
+<p class="label"><strong>LM曲线：</strong></p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><mrow><mi>M</mi></mrow><mrow><mi>P</mi></mrow></mfrac><mo>=</mo><mi>L</mi><mo stretchy="false">(</mo><mi>Y</mi><mo>,</mo><mi>r</mi><mo stretchy="false">)</mo></mrow></math></div>
+<p>其中，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>T</mi></mrow></math>为税收，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>M</mi></mrow></math>为名义货币供给，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>P</mi></mrow></math>为价格水平，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi></mrow></math>为实际货币需求。</p>
+<p class="label"><strong>IS–LM模型示意图</strong></p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" width="720" height="296" viewBox="0 0 720 296" role="img" aria-label="IS 与 LM 相交于 E，产品和货币市场同时均衡" style="display:block;width:100%;height:auto;max-width:720px;margin:auto"><rect width="720" height="296" fill="#faf8f3"/><g font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#1b3234"><path d="M70 37V246H402" stroke="#1b3234" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M65 38L70 27L75 38Z M401 241L412 246L401 251Z" fill="#1b3234"/><text x="70" y="21" font-size="16" text-anchor="middle" font-weight="400" fill="#1b3234">利率 r（%）</text><text x="406" y="274" font-size="16" text-anchor="end" font-weight="400" fill="#1b3234">收入 Y</text><text x="57" y="267" font-size="16" text-anchor="middle" font-weight="400" fill="#1b3234">0</text><path d="M70 142H222V246" stroke="#5f7770" stroke-width="1.6" fill="none" stroke-dasharray="5 5" stroke-linejoin="round"/><path d="M92 64L352 220" stroke="#14564e" stroke-width="3.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><path d="M92 220L352 64" stroke="#b85830" stroke-width="3.2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><circle cx="222" cy="142" r="8" fill="#faf8f3"/><circle cx="222" cy="142" r="5.5" fill="#1b3234"/><text x="222" y="124" font-size="19" text-anchor="middle" font-weight="700" fill="#1b3234">E</text><text x="51" y="148" font-size="18" text-anchor="middle" font-weight="400" fill="#1b3234">r₀</text><text x="222" y="269" font-size="18" text-anchor="middle" font-weight="400" fill="#1b3234">Y₀</text><text x="373" y="66" font-size="19" text-anchor="middle" font-weight="700" fill="#b85830">LM</text><text x="370" y="225" font-size="19" text-anchor="middle" font-weight="700" fill="#14564e">IS</text><rect x="432" y="29" width="269" height="237" rx="7" fill="#edf1eb"/><text x="452" y="61" font-size="17" text-anchor="start" font-weight="700" fill="#14564e">IS　产品市场均衡</text><text x="452" y="88" font-size="16" text-anchor="start" font-weight="400" fill="#1b3234">利率下降，投资与收入增加</text><text x="452" y="126" font-size="17" text-anchor="start" font-weight="700" fill="#b85830">LM　货币市场均衡</text><text x="452" y="153" font-size="16" text-anchor="start" font-weight="400" fill="#1b3234">收入增加，均衡利率上升</text><path d="M452 174H681" stroke="#cbd8d1" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/><text x="452" y="206" font-size="17" text-anchor="start" font-weight="700" fill="#1b3234">E　两个市场同时均衡</text><text x="452" y="237" font-size="16" text-anchor="start" font-weight="400" fill="#1b3234">均衡收入 Y₀，均衡利率 r₀</text></g></svg><figcaption><strong>产品市场与货币市场的共同均衡</strong>短期价格给定，E 点不一定对应充分就业。</figcaption></figure>
+<p class="memory"><strong>读图结论</strong>　横轴表示国民收入，纵轴表示利率，IS与LM曲线的交点E表示产品市场和货币市场同时达到均衡，对应均衡收入和均衡利率，但该收入水平不一定实现充分就业。</p>
+<p class="label">在通常的曲线斜率和价格既定条件下：</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>政策</th>
+<th>曲线变化</th>
+<th>一般结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>扩张性财政政策</td>
+<td>IS曲线右移</td>
+<td>收入增加，利率上升</td>
+</tr>
+<tr>
+<td>扩张性货币政策</td>
+<td>LM曲线右移</td>
+<td>收入增加，利率下降</td>
+</tr>
+</tbody>
+</table></div>
+<p class="label"><strong>依据与推导</strong></p>
+<p><span class="type">【课件】</span>《通论》原有的理论逻辑是：三个基本心理因素影响消费和投资，消费与投资共同影响有效需求，有效需求决定产量和就业水平。<span class="source">【13·第12–18页】</span></p>
+<p><span class="type">【课件】</span>政府实行宏观调控，特别是发挥财政政策的作用，是针对有效需求不足提出的政策结论。<span class="source">【14·第3页】</span></p>
+<p><span class="type">【课外补充】</span>消费函数、国民收入决定模型和乘数公式，是现代宏观经济学对上述理论机制的数学表达，IS–LM模型则是后来经济学家对凯恩斯理论的进一步概括。</p>
+<p class="label"><strong>本题最完整的逻辑链条为：</strong></p>
+<p class="flow">三个基本心理因素 → 消费需求和投资需求不足 → 有效需求不足 → 均衡产量低于充分就业产量 → 非自愿失业 → 政府扩大有效需求 → 乘数效应 → 收入与就业增加。</p>
+<p class="memory"><strong>一句速记</strong>　三大心理因素影响消费和投资，两类需求决定有效需求，有效需求决定产量就业，政府通过财政政策和乘数机制弥补需求不足，后来由IS–LM模型加以概括。</p>
+</div></section><section class="question" id="q13-5"><button class="show" type="button" aria-expanded="true">收起答案</button><div class="qid">13-5　凯恩斯 · 思考题</div><h3>我国是否相信凯恩斯的主要经济学思想？凯恩斯的观点在我国有无具体应用？如果有，你能举出一些例子吗？</h3><div class="answer"><p class="label"><strong>题目出处</strong>　<span class="source">【13·第19页】</span></p>
+<p class="label"><strong>答案出处</strong>　<span class="source">【13·第10、13–18页】</span><span class="source">【14·第3页】</span>，国家发展改革委2024年7月12日、2025年9月30日公布的官方材料。</p>
+<p class="label"><strong>完整参考答案（观点题示范）</strong></p>
+<p class="label"><strong>（1）我国是否相信凯恩斯的主要经济学思想？</strong></p>
+<p>我认为，我国在经济建设和宏观调控实践中吸收和借鉴了凯恩斯经济学中关于有效需求、政府干预和逆周期调节等具有现实意义的观点，但不能简单认为我国完全接受或照搬凯恩斯主义的全部理论。</p>
+<p>我国实行社会主义市场经济，强调充分发挥市场机制的作用，同时更好发挥政府作用。当经济面临需求不足、投资意愿下降和就业压力时，政府可以通过积极的财政政策、适当的货币政策以及扩大内需等措施稳定经济运行。这与凯恩斯强调政府调节有效需求的思想具有相通之处。</p>
+<p class="label"><strong>（2）凯恩斯的观点在我国有无具体应用？</strong></p>
+<p>有。凯恩斯认为，当私人消费和投资不足以维持充分就业时，政府可以通过增加公共支出、扩大公共投资和促进居民消费来弥补需求缺口。我国在宏观经济调控中实施的公共基础设施建设、扩大财政支出、促进消费和支持设备更新等政策，都可以从有效需求理论和乘数理论的角度加以解释。</p>
+<p class="label"><strong>（3）具体应用有哪些？</strong></p>
+<p class="label"><strong>案例一：2023年增发国债，支持灾后恢复重建和防灾减灾工程。</strong></p>
+<p>据<a href="https://www.ndrc.gov.cn/fggz/202407/t20240712_1391622_ext.html">国家发展改革委，2024年7月12日</a>公布的材料，2023年我国增发国债1万亿元，支持1.5万个项目，涉及防洪、排涝、灾后重建等领域。截至该次通报时，相关项目已全部开工。</p>
+<p>这一政策可以从凯恩斯的公共工程理论和乘数理论加以解释。政府通过国债筹集资金，支持公共工程建设，可以直接增加建筑施工、设备采购等方面的需求，同时带动相关行业生产和就业。劳动者收入增加以后，又可能进一步扩大消费，从而产生间接需求和乘数效应。此外，这些工程还具有改善基础设施、提高防灾能力的长期作用。</p>
+<p class="label"><strong>案例二：2025年实施消费品以旧换新政策。</strong></p>
+<p>据<a href="https://www.ndrc.gov.cn/fggz/202509/t20250930_1400842.html">国家发展改革委，2025年9月30日</a>公布的材料，2025年全年消费品以旧换新中央资金3000亿元已全部下达。</p>
+<p>这一政策可以从凯恩斯的消费需求理论加以解释。政府通过财政资金支持消费品更新，降低居民购买相关商品的实际负担，有助于释放潜在消费需求。消费扩大可能进一步增加企业订单，带动生产、投资和就业，从而促进经济循环。</p>
+<p>但是，这些政策的效果还取决于居民收入预期、企业投资信心、财政承受能力等因素。因此，我国对相关理论的运用是结合自身经济发展实际进行的选择性借鉴，而不是对凯恩斯主义的机械照搬。</p>
+<p class="label"><strong>依据与推导</strong></p>
+<p><span class="type">【课件】</span>凯恩斯认为，有效需求不足可能造成非自愿失业，政府可以通过财政支出和公共工程增加收入及就业。<span class="source">【13·第10、13–18页】</span><span class="source">【14·第3页】</span></p>
+<p><span class="type">【课外补充】</span>两项政策的事实与理论对应关系如下。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>增发国债支持公共工程</th>
+<th>消费品以旧换新</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>政策时间</td>
+<td>2023年增发国债</td>
+<td>2025年实施支持政策</td>
+</tr>
+<tr>
+<td>官方资料日期</td>
+<td>2024年7月12日</td>
+<td>2025年9月30日</td>
+</tr>
+<tr>
+<td>资金规模</td>
+<td>1万亿元</td>
+<td>3000亿元</td>
+</tr>
+<tr>
+<td>政策作用对象</td>
+<td>公共工程及相关建设项目</td>
+<td>居民消费品更新</td>
+</tr>
+<tr>
+<td>对应凯恩斯理论</td>
+<td>公共投资、乘数理论</td>
+<td>消费需求、有效需求理论</td>
+</tr>
+<tr>
+<td>主要传导机制</td>
+<td>公共投资增加，带动生产和就业</td>
+<td>降低购买成本，促进消费及企业生产</td>
+</tr>
+<tr>
+<td>政策其他目标</td>
+<td>防灾减灾、灾后重建、改善基础设施</td>
+<td>消费升级、产品更新</td>
+</tr>
+<tr>
+<td>数据使用边界</td>
+<td>全部开工不等于全部竣工</td>
+<td>资金下达不等于实际新增消费</td>
+</tr>
+</tbody>
+</table></div>
+<p>必须区分政策事实与理论推断。1万亿元是增发国债规模，不是已经实现的国民收入增量，3000亿元是中央资金规模，不是新增消费额。两项政策的实际乘数和就业效果仍需专门的实证研究才能确定。</p>
+<p class="memory"><strong>一句速记</strong>　我国选择性借鉴凯恩斯的需求管理思想，增发国债从投资端扩大需求，以旧换新从消费端扩大需求，使用政策工具不等于接受整套理论。</p>
+</div></section><section class="question" id="q13-6"><button class="show" type="button" aria-expanded="true">收起答案</button><div class="qid">13-6　凯恩斯 · 思考题</div><h3>你认为目前全球经济形势和凯恩斯理论的观点有联系吗？什么联系呢？</h3><div class="answer"><p class="label"><strong>题目出处</strong>　<span class="source">【13·第19页】</span></p>
+<p class="label"><strong>答案出处</strong>　<span class="source">【13·第13–18页】</span><span class="source">【14·第3、8–9页】</span>，国际货币基金组织2026年10月13日《世界经济展望》。</p>
+<p class="label"><strong>分析时点：2026年10月13日。</strong></p>
+<p class="label"><strong>完整参考答案（观点题示范）</strong></p>
+<p class="label"><strong>（1）目前全球经济形势和凯恩斯理论的观点有联系吗？</strong></p>
+<p>我认为，目前全球经济形势与凯恩斯经济理论之间存在密切联系。凯恩斯关于有效需求不足、预期变化、投资波动、非自愿失业和政府宏观调控的理论，仍然是分析现代经济波动的重要工具。但是，当前全球经济所面临的问题具有复杂性，不能仅仅依靠凯恩斯的需求管理理论解释所有经济现象。</p>
+<p>根据<a href="https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026">国际货币基金组织2026年10月13日发布的《世界经济展望》</a>，全球经济增长率预计2026年为3.1%，2027年为3.4%，全球总体通胀率预计分别为4.7%和4.1%。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align:right">2026年预测</th>
+<th style="text-align:right">2027年预测</th>
+<th>预测变化方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>全球经济增长率</td>
+<td style="text-align:right">3.1%</td>
+<td style="text-align:right">3.4%</td>
+<td>上升0.3个百分点</td>
+</tr>
+<tr>
+<td>全球总体通胀率</td>
+<td style="text-align:right">4.7%</td>
+<td style="text-align:right">4.1%</td>
+<td>下降0.6个百分点</td>
+</tr>
+</tbody>
+</table></div>
+<p>这些预测表明，该期报告预计全球经济增长有所加快、总体通胀有所回落。但这属于预测而非已经实现的经济结果，也不能仅凭经济增长率就断言全球存在有效需求不足。</p>
+<p class="label"><strong>（2）具体存在什么联系？</strong></p>
+<p class="label"><strong>第一，凯恩斯的有效需求理论能够解释需求冲击引起的经济波动。</strong></p>
+<p>当经济面临较大不确定性时，居民可能由于担心未来收入下降而增加预防性储蓄、减少当期消费，企业也可能因为预期利润下降而减少投资。消费需求和投资需求同时减弱，就可能造成有效需求不足，使企业减少生产和雇佣，引起经济增长放缓及失业增加。这与凯恩斯关于低于充分就业均衡的理论具有一致性。</p>
+<p class="label"><strong>第二，凯恩斯的投资理论和流动性偏好理论能够解释预期及金融条件对经济的影响。</strong></p>
+<p>如果企业对未来收益缺乏信心，资本边际效率就可能下降，如果居民和企业更加偏好持有流动性资产，在货币供给等其他条件不变时，利率可能面临上升压力。融资成本上升与预期收益下降相结合，会削弱企业投资意愿，进一步影响总需求和经济增长。</p>
+<p class="label"><strong>第三，凯恩斯的宏观调控思想能够为应对经济下行提供政策依据。</strong></p>
+<p>在经济存在明显需求不足、生产能力闲置和失业压力的情况下，政府可以根据财政空间适度扩大公共投资、完善社会保障、支持居民消费，并配合适当的货币政策稳定市场预期。通过财政支出的乘数作用，可以促进收入、消费和就业恢复。</p>
+<p class="label"><strong>第四，当前全球经济形势也说明凯恩斯需求管理理论存在适用边界。</strong></p>
+<p>如果经济增长放缓主要是由能源价格上涨、关键原材料短缺、供应链受阻等供给冲击造成的，那么单纯扩大总需求并不能直接增加短缺的供给，反而可能加剧通货膨胀。同时，政府债务水平、财政赤字、融资成本和偿债能力也会限制财政扩张的空间。</p>
+<p>因此，我认为，凯恩斯理论对于解释需求不足和制定逆周期调节政策仍具有重要意义，但现代经济政策必须区分需求冲击与供给冲击，结合各国财政空间、通胀压力及经济结构，综合运用需求管理、供给改善和长期结构性政策。</p>
+<p class="label"><strong>依据与推导</strong></p>
+<p class="label"><strong>① 从凯恩斯理论解释需求冲击</strong></p>
+<p><span class="type">【课件】</span>消费倾向、资本边际效率和流动性偏好是影响有效需求的重要因素。<span class="source">【13·第13–18页】</span></p>
+<p><span class="type">【据此推论】</span>这些理论可以与现实经济波动建立以下联系。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>凯恩斯理论</th>
+<th>现实中可能出现的经济现象</th>
+<th>作用机制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>消费倾向</td>
+<td>居民对未来收入缺乏信心</td>
+<td>增加储蓄、减少消费</td>
+</tr>
+<tr>
+<td>资本边际效率</td>
+<td>企业预期利润下降</td>
+<td>新增投资意愿减弱</td>
+</tr>
+<tr>
+<td>流动性偏好</td>
+<td>市场不确定性增加</td>
+<td>持有流动性资产的愿望增强</td>
+</tr>
+<tr>
+<td>有效需求理论</td>
+<td>企业订单减少、销售困难</td>
+<td>减少生产和雇佣</td>
+</tr>
+<tr>
+<td>乘数理论</td>
+<td>初始支出下降</td>
+<td>通过收入和消费循环扩大经济波动</td>
+</tr>
+<tr>
+<td>宏观调控理论</td>
+<td>经济出现明显需求缺口</td>
+<td>政府实施逆周期调节</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>读表结论</strong>　凯恩斯理论的重要贡献，是把居民消费、企业预期、金融条件和宏观经济波动联系起来，而不是简单地将经济衰退归因于某一个市场的失衡。</p>
+<p class="label"><strong>② 区分需求冲击和供给冲击</strong></p>
+<p><span class="type">【课外补充】</span>现代宏观经济学通常利用总需求与总供给分析区分不同性质的经济冲击。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>比较维度</th>
+<th>负向需求冲击</th>
+<th>负向供给冲击</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主要原因</td>
+<td>消费下降、投资减少、信心减弱</td>
+<td>能源涨价、生产成本上升、供应受阻</td>
+</tr>
+<tr>
+<td>总需求或总供给变化</td>
+<td>总需求减少</td>
+<td>短期总供给减少</td>
+</tr>
+<tr>
+<td>产出变化</td>
+<td>下降</td>
+<td>下降</td>
+</tr>
+<tr>
+<td>一般价格变化方向</td>
+<td>价格下行压力增加</td>
+<td>价格上行压力增加</td>
+</tr>
+<tr>
+<td>就业影响</td>
+<td>可能减少</td>
+<td>可能减少</td>
+</tr>
+<tr>
+<td>凯恩斯需求管理的作用</td>
+<td>在存在闲置产能时通常较有针对性</td>
+<td>单独使用可能加剧通胀</td>
+</tr>
+<tr>
+<td>政策重点</td>
+<td>稳定需求、促进投资和消费</td>
+<td>改善供给、缓解成本压力、稳定预期</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>读表结论</strong>　经济增长放缓可能来自需求不足，也可能来自供给受限，二者都可能降低产出，却对价格产生不同方向的影响，因此不能采取完全相同的政策。</p>
+<p class="label"><strong>③ 为什么必须考虑财政空间？</strong></p>
+<p><span class="type">【据此推论】</span>凯恩斯主张政府在经济萧条时期扩大有效需求，但这不意味着政府可以无限制地扩大财政赤字。</p>
+<p class="label">财政空间主要受到以下因素影响：</p>
+<ul>
+<li>政府现有债务规模及其可持续性，</li>
+<li>财政收入、赤字与偿债能力，</li>
+<li>政府融资成本和市场利率，</li>
+<li>通货膨胀压力，</li>
+<li>公共支出的实际效率。</li>
+</ul>
+<p>如果一个国家存在较大负产出缺口、闲置生产能力较多且债务负担可控，扩大财政支出可能具有较好的稳定作用。相反，如果一个国家通胀压力较大、债务负担较重或者生产能力已经接近上限，大规模财政刺激就可能推高价格和融资成本，甚至削弱未来的财政调节能力。</p>
+<p class="label"><strong>④ 为什么不能仅凭全球增长率判断有效需求不足？</strong></p>
+<p>判断有效需求是否不足，需要比较实际产出与潜在产出，而不仅仅观察经济增长速度。</p>
+<p class="label"><span class="type">【课外补充】</span>产出缺口可以表示为：</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mtext>产出缺口率</mtext><mo>=</mo><mfrac><mrow><mi>Y</mi><mo>−</mo><msup><mi>Y</mi><mo>*</mo></msup></mrow><mrow><msup><mi>Y</mi><mo>*</mo></msup></mrow></mfrac><mo>×</mo><mn>100</mn><mi>%</mi></mrow></math></div>
+<p>其中，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Y</mi></mrow></math>表示实际产出，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>Y</mi><mo>*</mo></msup></mrow></math>表示潜在产出。</p>
+<ul>
+<li>当实际产出低于潜在产出时，存在负产出缺口，可能伴随需求不足和资源闲置。</li>
+<li>当实际产出接近潜在产出时，即使经济增长速度不高，也未必存在明显的需求不足。</li>
+<li>当实际产出超过可持续的潜在产出时，进一步扩大需求可能增加通胀压力。</li>
+</ul>
+<p>国际货币基金组织给出的全球增长率与总体通胀率预测，可以作为分析经济形势的背景，但不能单独证明各国均存在负产出缺口。还需要结合失业率、产能利用率、核心通胀、消费投资及财政状况等指标进行判断。</p>
+<p class="memory"><strong>一句速记</strong>　凯恩斯能够解释需求不足、预期恶化和投资下降引起的经济波动，但面对供给冲击、通胀压力和财政约束，必须先判断冲击性质，再决定是否扩大需求。</p>
+</div></section></article></main><script>const nodes=[...document.querySelectorAll('.question')],btn=document.querySelector('#toggle'),side=document.querySelector('aside');
+ function setQ(q,on){q.classList.toggle('folded',!on);let b=q.querySelector('button');b.textContent=on?'收起答案':'查看答案';b.setAttribute('aria-expanded',on);btn.textContent=nodes.some(q=>q.classList.contains('folded'))?'显示所有答案':'隐藏所有答案'}
+ nodes.forEach(q=>q.querySelector('button').onclick=()=>setQ(q,q.classList.contains('folded')));
+ btn.onclick=()=>{const on=nodes.some(q=>q.classList.contains('folded'));nodes.forEach(q=>setQ(q,on));side.classList.remove('open');location.hash='q08-1';document.getElementById('q08-1').scrollIntoView()};
+ document.querySelector('#print').onclick=()=>window.print();document.querySelector('#nav').onclick=()=>side.classList.toggle('open');side.querySelectorAll('a').forEach(x=>x.onclick=()=>side.classList.remove('open'));
+ const items=[...side.querySelectorAll('a')];function anchor(){let id='front';for(let node of document.querySelectorAll('article,.question'))if(node.getBoundingClientRect().top<=120)id=node.id;for(let link of items)link.classList.toggle('active',link.hash==='#'+id)}
+ window.addEventListener('scroll',anchor,{passive:true});anchor()</script></body></html>
